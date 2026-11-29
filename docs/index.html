@@ -53,7 +53,8 @@ details.help{margin-top:14px}details.help summary{cursor:pointer;font-weight:600
 <li><b>Kacheln</b>: Rendite in Prozent seit Start, bereinigt um Einzahlungen. „Du“ ist dein Depot (so, wie du es zuletzt gemeldet hast), „Welt-ETF“ der Vergleichswert.</li>
 <li><b>Verlauf</b>: Die Tasten wählen den Zeitraum, Antippen zeigt die Werte. Alle Linien starten bei 0 %. Deine Linie ist gestrichelt, weil du nur einmal am Tag meldest. ▲ Kauf, ▼ Verkauf, graue Punkte Einzahlungen. Der untere Streifen zeigt, wie weit Claude vor (grün) oder hinter (rot) dem Welt-ETF liegt.</li>
 <li><b>Positionen</b>: „±“ ist die Veränderung seit Kauf. Der Balken zeigt das Gewicht im Depot. „Stop“ heißt: Verkauf, wenn der Kurs so viel unter dem Kaufkurs liegt (fest) oder unter dem höchsten Kurs seit Aktivierung (mitlaufend). „Puffer“ ist der Abstand des Kurses bis zum Stop, unter 5 % wird er rot und du bekommst eine Telegram-Warnung (STOP-NAEHE, einmal pro Tag und Titel).</li>
-<li><b>Risiko</b>: Größter Rückgang ist der stärkste Verlust vom Hoch bis zum Tief. Beta 1 bedeutet: schwankt wie der Welt-ETF, über 1 stärker.</li>
+<li><b>Risiko</b>: Der Satz oben fasst zusammen, ob Claude für seine Rendite mehr oder weniger Risiko trägt als der Welt-ETF. „Größter Rückgang“ ist der stärkste Verlust vom Hoch bis zum Tief, „aktuell unter dem Hoch“ der Abstand zum bisher besten Stand. Schwankung ist die Streuung der Tagesrenditen aufs Jahr gerechnet (ab 20 Handelstagen). Beta 1 heißt: schwankt wie der Welt-ETF.</li>
+<li><b>Wo steckt das Risiko?</b>: Konzentration (größte Positionen), Anteil mit und ohne Stop, Verlust bis zum Stop und ein vereinfachter Stresstest, bei dem alle Positionen gleich stark fallen.</li>
 <li><b>Offene Aufträge</b>: „≤“ kauft, wenn der Kurs auf die Grenze fällt. „≥“ verkauft, wenn er sie erreicht.</li></ul>
 <h3>Befehle (als Issue mit Titel „Order“)</h3><ul>
 <li><code>KERN;ANTEIL;0,3</code>: Die Zahl ist der Anteil der Wochenrate für die Kern-ETFs. 0,3 sind 30 %, 0,5 sind 50 %, 1 ist alles. Der Rest bleibt Cash.</li>
@@ -74,7 +75,10 @@ details.help{margin-top:14px}details.help summary{cursor:pointer;font-weight:600
 <div class="leg"><span><i style="background:var(--c1)"></i>Claude</span><span><i style="background:var(--c2)"></i>Welt-ETF</span><span><i style="background:var(--c3)"></i>Du (gestrichelt)</span><span style="color:var(--gain)">▲ Kauf</span><span style="color:var(--loss)">▼ Verkauf</span><span>● Einzahlung</span></div></div>
 <h2>Positionen</h2><div class="cards" id="pos"></div>
 <h2>Watchlist</h2><div class="cards" id="wl"></div>
-<h2>Risiko</h2><div class="wrap"><table id="risk"></table></div>
+<h2>Risiko</h2><div class="card" id="rfazit"></div>
+<div class="wrap" style="margin-top:10px"><table id="risk"></table></div>
+<p class="mute">Alle Zahlen beruhen auf den bisherigen Handelstagen und sind noch wenig aussagekräftig. „Du“ zählt nur Tage mit Meldung.</p>
+<h2>Wo steckt das Risiko?</h2><div class="wrap"><table id="risk2"></table></div>
 <h2>Aufteilung</h2><div class="card" id="alloc"></div>
 <h2>Beitrag je Position</h2><div class="wrap"><table id="ctb"></table></div>
 <h2>Entscheidungen im Vergleich</h2><div class="wrap"><table id="org"></table></div>
@@ -155,6 +159,18 @@ function freshness(updated){
  else if(live){el.className='chip ok';el.textContent='aktuell ('+age+')'}
  else{el.className='chip';el.textContent='Börse zu, Stand vor '+age}
 }
+const esc2=t=>String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const wkd=a=>a.filter(x=>{const g=new Date(x.date+'T12:00:00').getDay();return g>=1&&g<=5});
+const dayR=a=>{const w=wkd(a),r=[];for(let i=1;i<w.length;i++)r.push({date:w[i].date,r:(w[i].v/w[i-1].v-1)*100});return r};
+const sd=r=>{const m=r.reduce((s,x)=>s+x,0)/r.length;return Math.sqrt(r.reduce((s,x)=>s+(x-m)*(x-m),0)/r.length)};
+const dm=s=>s.slice(8)+'.'+s.slice(5,7)+'.';
+function stat(a){
+ if(a.length<2)return null;
+ let peak=a[0].v,mdd=0,md=a[0].date;
+ for(const x of a){if(x.v>peak)peak=x.v;const dd=x.v/peak-1;if(dd<mdd){mdd=dd;md=x.date}}
+ const hi=Math.max(...a.map(x=>x.v)),last=a[a.length-1].v;
+ return{ret:(last/a[0].v-1)*100,mdd:mdd*100,md,now:(last/hi-1)*100};
+}
 fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
  document.getElementById('upd').textContent='Stand: '+d.updated;
  freshness(d.updated);
@@ -185,11 +201,50 @@ fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
  let t='<tr><th>Datum</th><th>Art</th><th>Titel</th><th>Stück</th><th>Kurs €</th><th>Hinweis</th></tr>';
  d.trades.forEach(r=>{t+='<tr><td>'+r.date+'</td><td>'+r.side+'</td><td>'+r.name+'</td><td>'+f(r.qty,r.qty%1?2:0)+'</td><td>'+f(r.price)+'</td><td>'+(r.note||'')+'</td></tr>'});
  document.getElementById('trd').innerHTML=t;
- const R=d.risk||{};let k='<tr><th>Kennzahl</th><th>Claude</th><th>Welt-ETF</th></tr>';
- k+='<tr><td>Größter Rückgang</td><td>'+pc(R.mdd)+'</td><td>'+pc(R.mdd_b)+'</td></tr>';
- k+='<tr><td>Schwankung (p. a.)</td><td>'+(R.vol==null?'ab 20 Handelstagen':f(R.vol,1)+' %')+'</td><td></td></tr>';
- k+='<tr><td>Beta zum Welt-ETF</td><td>'+(R.beta==null?'ab 20 Handelstagen':f(R.beta))+'</td><td>1,00</td></tr>';
+ const sC=stat(C),sB=stat(B),sU=U.length>1?stat(U):null,rC=dayR(C),rB=dayR(B);
+ const bm=new Map(rB.map(x=>[x.date,x.r])),pair=rC.filter(x=>bm.has(x.date));
+ const ext=(r,f)=>r.length?r.reduce((a,b)=>f(a.r,b.r)?a:b):null;
+ const dayCell=(r,f)=>{const e=ext(r,f);return e?pc(e.r)+' <span class="mute">'+dm(e.date)+'</span>':'–'};
+ const volOf=r=>r.length>=20?f(sd(r.map(x=>x.r))*Math.sqrt(252),1)+' %':'ab 20 Handelstagen';
+ let beta='ab 20 Handelstagen';
+ if(pair.length>=20){const a=pair.map(x=>x.r),b=pair.map(x=>bm.get(x.date)),ma=a.reduce((s,x)=>s+x,0)/a.length,mb=b.reduce((s,x)=>s+x,0)/b.length;
+  let cv=0,vb=0;for(let i=0;i<a.length;i++){cv+=(a[i]-ma)*(b[i]-mb);vb+=(b[i]-mb)*(b[i]-mb)}beta=vb>0?f(cv/vb):'–'}
+ const ahead=pair.filter(x=>x.r>bm.get(x.date)).length;
+ const mc=x=>x?pc(x.mdd)+' <span class="mute">'+dm(x.md)+'</span>':'–';
+ let k='<tr><th>Kennzahl</th><th>Claude</th><th>Du</th><th>Welt-ETF</th></tr>';
+ k+='<tr><td>Rendite seit Start</td><td>'+pc(sC&&sC.ret)+'</td><td>'+pc(sU&&sU.ret)+'</td><td>'+pc(sB&&sB.ret)+'</td></tr>';
+ k+='<tr><td>Größter Rückgang</td><td>'+mc(sC)+'</td><td>'+mc(sU)+'</td><td>'+mc(sB)+'</td></tr>';
+ k+='<tr><td>Aktuell unter dem Hoch</td><td>'+pc(sC&&sC.now)+'</td><td>'+pc(sU&&sU.now)+'</td><td>'+pc(sB&&sB.now)+'</td></tr>';
+ k+='<tr><td>Schlechtester Tag</td><td>'+dayCell(rC,(a,b)=>a<b)+'</td><td>–</td><td>'+dayCell(rB,(a,b)=>a<b)+'</td></tr>';
+ k+='<tr><td>Bester Tag</td><td>'+dayCell(rC,(a,b)=>a>b)+'</td><td>–</td><td>'+dayCell(rB,(a,b)=>a>b)+'</td></tr>';
+ k+='<tr><td>Schwankung pro Jahr</td><td>'+volOf(rC)+'</td><td>–</td><td>'+volOf(rB)+'</td></tr>';
+ k+='<tr><td>Tage vor dem Welt-ETF</td><td>'+(pair.length?ahead+' von '+pair.length:'–')+'</td><td>–</td><td>–</td></tr>';
+ k+='<tr><td>Beta zum Welt-ETF</td><td>'+beta+'</td><td>–</td><td>1,00</td></tr>';
  document.getElementById('risk').innerHTML=k;
+ let fz='Noch zu wenige Daten.';
+ if(sC&&sB){
+  const better=sC.ret>sB.ret,riskier=Math.abs(sC.mdd)>Math.abs(sB.mdd);
+  const txt=better?(riskier?'Mehr Rendite, aber auch ein größerer Rückgang als beim Welt-ETF.':'Mehr Rendite bei weniger Risiko als der Welt-ETF.'):(riskier?'Bisher mehr Risiko für weniger Rendite als der Welt-ETF.':'Weniger Risiko, aber auch weniger Rendite als der Welt-ETF.');
+  fz='<b>'+txt+'</b><div class="mute" style="margin-top:4px">Claude '+pc(sC.ret)+' bei größtem Rückgang '+pc(sC.mdd)+', Welt-ETF '+pc(sB.ret)+' bei '+pc(sB.mdd)+(sU?', Du '+pc(sU.ret)+' bei '+pc(sU.mdd):'')+'. Basis: '+C.length+' Messpunkte seit '+dm(C[0].date)+'</div>';
+ }
+ document.getElementById('rfazit').innerHTML=fz;
+ const P2=d.positions||[],byW=[...P2].sort((a,b)=>b.weight-a.weight),top3=byW.slice(0,3),top3w=top3.reduce((s,x)=>s+x.weight,0);
+ const withStop=P2.filter(x=>x.stop_price!=null),wStop=withStop.reduce((s,x)=>s+x.weight,0),cashW=d.cash/d.value*100,noStop=Math.max(0,100-cashW-wStop);
+ const lossStop=withStop.reduce((s,x)=>s+x.qty*(x.price-x.stop_price),0);
+ const tight=[...withStop].sort((a,b)=>a.stop_dist-b.stop_dist)[0];
+ const inv=(100-cashW)/100;
+ let k2='<tr><th>Kennzahl</th><th>Wert</th></tr>';
+ k2+='<tr><td>Größte Position</td><td>'+(byW[0]?esc2(byW[0].name)+' '+f(byW[0].weight,1)+' %':'–')+'</td></tr>';
+ k2+='<tr><td>Die 3 größten zusammen</td><td>'+f(top3w,1)+' %</td></tr>';
+ k2+='<tr><td>Anzahl Positionen</td><td>'+P2.length+'</td></tr>';
+ k2+='<tr><td>Mit Stop gesichert</td><td>'+f(wStop,1)+' %</td></tr>';
+ k2+='<tr><td>Ohne Stop (ETFs, Gold)</td><td>'+f(noStop,1)+' %</td></tr>';
+ k2+='<tr><td>Cash-Polster</td><td>'+f(cashW,1)+' %</td></tr>';
+ k2+='<tr><td>Verlust, wenn alle Stops auslösen</td><td>−'+f(lossStop)+' € (−'+f(lossStop/d.value*100)+' % des Depots)</td></tr>';
+ k2+='<tr><td>Engster Stop-Puffer</td><td>'+(tight?esc2(tight.name)+' '+f(tight.stop_dist,1)+' %':'–')+'</td></tr>';
+ k2+='<tr><td>Stresstest: alles −10 %</td><td>−'+f(inv*10)+' % (−'+f(d.value*inv*0.10,0)+' €)</td></tr>';
+ k2+='<tr><td>Stresstest: alles −20 %</td><td>−'+f(inv*20)+' % (−'+f(d.value*inv*0.20,0)+' €)</td></tr>';
+ document.getElementById('risk2').innerHTML=k2;
  const bars=(m,t)=>'<div class="mute" style="margin-top:6px">'+t+'</div>'+Object.entries(m).sort((a,b)=>b[1]-a[1]).map(([n,v])=>'<div style="display:flex;align-items:center;gap:8px;margin:3px 0"><span style="width:120px">'+n+'</span><div style="flex:1;background:var(--line);border-radius:4px;height:8px"><div style="width:'+Math.min(v,100)+'%;height:8px;border-radius:4px;background:var(--c1)"></div></div><span style="width:52px;text-align:right">'+f(v,1)+' %</span></div>').join('');
  document.getElementById('alloc').innerHTML=bars((d.alloc||{}).region||{},'Nach Region')+bars((d.alloc||{}).sector||{},'Nach Branche')+'<p class="mute">Breite ETFs zähle ich als eigene Gruppe, nicht aufgeschlüsselt.</p>';
  let c='<tr><th>Titel</th><th>Gewinn/Verlust €</th><th>Beitrag (Punkte)</th></tr>';
