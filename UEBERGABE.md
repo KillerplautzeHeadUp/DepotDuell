@@ -31,7 +31,7 @@ Positionen (Stück, Kaufkurs, Skript-Kurs 27.11. 22:45 Yahoo, Veränderung seit 
 | Alphabet (Klasse A) | 22 | 262,70 | 251,45 | −4,3 % | 2,0 % |
 | iShares Core MSCI Japan IMI | 127,4083 | 72,78 | 70,38 | −3,3 % | 3,3 % |
 
-Stops und Puffer bis zum Stop: ASML fest 25 % (1.044,90 €, 12,8 %), Eli Lilly mitlaufend 12 % (1.171,01 $, 8,0 %), TotalEnergies fest 20 % (65,23 €, 17,0 %), JPMorgan fest 20 % (236,76 $, 19,8 %), TSMC fest 25 % (280,16 $, 13,3 %), Siemens fest 20 % (205,44 €, 18,7 %), Bitcoin fest 35 % (46.750,48 €, 14,5 %), Alphabet fest 25 % (197,02 $, 21,6 %). ETFs und Gold ohne Stop. Kein Puffer unter 5 %, keine Warnungen im Skript.
+Stops und Puffer bis zum Stop (alle Stop-Kurse in Euro, auch bei US-Aktien): ASML fest 25 % (1.044,90 €, 12,8 %), Eli Lilly mitlaufend 12 % (1.171,01 €, 8,0 %), TotalEnergies fest 20 % (65,23 €, 17,0 %), JPMorgan fest 20 % (236,76 €, 19,8 %), TSMC fest 25 % (280,16 €, 13,3 %), Siemens fest 20 % (205,44 €, 18,7 %), Bitcoin fest 35 % (46.750,48 €, 14,5 %), Alphabet fest 25 % (197,02 €, 21,6 %). ETFs und Gold ohne Stop. Kein Puffer unter 5 %, keine Warnungen im Skript.
 
 Watchlist laut Skript (Kurs, Einstiegskurs): Microsoft 492,85 $ (Einstieg bis 490 $, 0,6 % darüber), Münchener Rück 585,40 € (bis 540 €, 8,4 % darüber), Nestlé 87,34 CHF (bis 78 CHF, 12,0 % darüber), Novo Nordisk B 280,60 DKK (bis 224 DKK, 25,3 % darüber, nicht vor Februar 2027), Nvidia 150,49 $ (kein Einstiegskurs).
 
