@@ -1,9 +1,9 @@
 {
- "updated": "28.11.2026 08:54 Uhr",
- "value": 271112.87,
+ "updated": "30.11.2026 08:12 Uhr",
+ "value": 271413.65,
  "cash": 25926.96,
  "cash_pct": 9.6,
- "claude_idx": 95.93,
+ "claude_idx": 96.04,
  "bench_idx": 98.16,
  "user": {
   "date": "2026-11-28",
@@ -13,10 +13,10 @@
  },
  "user_meta": {
   "start": 279700,
-  "deposits": 5965.3,
+  "deposits": 6330.3,
   "weekly": 365.0,
   "from": "2026-11-02",
-  "last_counted": "2026-11-23"
+  "last_counted": "2026-11-30"
  },
  "core": {
   "share": 0.5,
@@ -68,11 +68,11 @@
   },
   {
    "name": "Eli Lilly",
-   "price": 1269.02,
-   "pct": 10.97,
+   "price": 1275.28,
+   "pct": 11.52,
    "weight": 8.9,
    "stop_price": 1171.01,
-   "stop_dist": 7.7,
+   "stop_dist": 8.2,
    "trail": true
   },
   {
@@ -86,20 +86,20 @@
   },
   {
    "name": "JPMorgan Chase",
-   "price": 294.35,
-   "pct": -0.54,
-   "weight": 4.3,
+   "price": 295.8,
+   "pct": -0.05,
+   "weight": 4.4,
    "stop_price": 236.76,
-   "stop_dist": 19.6,
+   "stop_dist": 20.0,
    "trail": false
   },
   {
    "name": "TSMC",
-   "price": 322.03,
-   "pct": -13.79,
+   "price": 323.62,
+   "pct": -13.36,
    "weight": 3.6,
    "stop_price": 280.16,
-   "stop_dist": 13.0,
+   "stop_dist": 13.4,
    "trail": false
   },
   {
@@ -113,20 +113,20 @@
   },
   {
    "name": "Bitcoin",
-   "price": 54672.37,
-   "pct": -23.99,
+   "price": 54922.97,
+   "pct": -23.64,
    "weight": 3.0,
    "stop_price": 46750.48,
-   "stop_dist": 14.5,
+   "stop_dist": 14.9,
    "trail": false
   },
   {
    "name": "Alphabet (Klasse A)",
-   "price": 250.6,
-   "pct": -4.61,
+   "price": 251.84,
+   "pct": -4.14,
    "weight": 2.0,
    "stop_price": 197.02,
-   "stop_dist": 21.4,
+   "stop_dist": 21.8,
    "trail": false
   },
   {
@@ -140,11 +140,11 @@
   },
   {
    "name": "Microsoft",
-   "price": 449.18,
-   "pct": 0.0,
+   "price": 451.4,
+   "pct": 0.49,
    "weight": 0.8,
    "stop_price": 359.35,
-   "stop_dist": 20.0,
+   "stop_dist": 20.4,
    "trail": false
   }
  ],
@@ -210,8 +210,8 @@
    "price": 492.85,
    "day": 0.15,
    "below_high": -11.9,
-   "ls_eur": 453.5,
-   "ls_age": 536
+   "ls_eur": 454.5,
+   "ls_age": 6
   },
   {
    "ticker": "NVDA",
@@ -225,8 +225,8 @@
    "price": 150.49,
    "day": -0.02,
    "below_high": -38.2,
-   "ls_eur": 136.97,
-   "ls_age": 534
+   "ls_eur": 138.4,
+   "ls_age": 6
   },
   {
    "ticker": "NOVO-B.CO",
@@ -240,8 +240,8 @@
    "price": 280.6,
    "day": 1.21,
    "below_high": -31.6,
-   "ls_eur": 37.56,
-   "ls_age": 534
+   "ls_eur": 37.49,
+   "ls_age": 6
   },
   {
    "ticker": "MUV2.DE",
@@ -256,7 +256,7 @@
    "day": -0.64,
    "below_high": -2.9,
    "ls_eur": 586.2,
-   "ls_age": 534
+   "ls_age": 6
   },
   {
    "ticker": "NESN.SW",
@@ -270,8 +270,8 @@
    "price": 87.34,
    "day": -0.41,
    "below_high": -1.2,
-   "ls_eur": 95.66,
-   "ls_age": 534
+   "ls_eur": 95.3,
+   "ls_age": 2
   }
  ]
 }
