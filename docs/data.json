@@ -1,6 +1,6 @@
 {
- "updated": "30.11.2026 19:55 Uhr",
- "value": 274727.55,
+ "updated": "30.11.2026 20:58 Uhr",
+ "value": 274931.15,
  "cash": 25926.96,
  "reserve": 30000,
  "rate": 365,
@@ -175,8 +175,8 @@
   },
   {
    "date": "2026-11-30",
-   "value": 274727.55,
-   "idx": 97.21,
+   "value": 274931.15,
+   "idx": 97.28,
    "bench": 99.31
   }
  ],
@@ -316,7 +316,7 @@
    "trail": false,
    "stop_price": null,
    "stop_dist": null,
-   "weight": 25.8
+   "weight": 25.7
   },
   {
    "name": "iShares Core MSCI EM IMI",
@@ -370,25 +370,25 @@
    "trail": false,
    "stop_price": 1044.9,
    "stop_dist": 14.5,
-   "weight": 8.5
+   "weight": 8.4
   },
   {
    "name": "Eli Lilly",
    "ticker": "LLY",
    "qty": 19,
    "buy": 1143.57,
-   "price": 1277.09,
-   "pct": 11.68,
-   "value": 24264.69,
+   "price": 1287.05,
+   "pct": 12.55,
+   "value": 24453.95,
    "stop": 0.12,
-   "gain": 2536.86,
+   "gain": 2726.12,
    "region": "USA",
    "sector": "Gesundheit",
    "origin": "eigene Recherche",
    "trail": true,
    "stop_price": 1171.01,
-   "stop_dist": 8.3,
-   "weight": 8.8
+   "stop_dist": 9.0,
+   "weight": 8.9
   },
   {
    "name": "TotalEnergies",
@@ -413,17 +413,17 @@
    "ticker": "JPM",
    "qty": 40,
    "buy": 295.95,
-   "price": 297.58,
-   "pct": 0.55,
-   "value": 11903.37,
+   "price": 298.04,
+   "pct": 0.71,
+   "value": 11921.53,
    "stop": 0.2,
-   "gain": 65.37,
+   "gain": 83.53,
    "region": "USA",
    "sector": "Finanzen",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 236.76,
-   "stop_dist": 20.4,
+   "stop_dist": 20.6,
    "weight": 4.3
   },
   {
@@ -431,17 +431,17 @@
    "ticker": "TSM",
    "qty": 30,
    "buy": 373.54,
-   "price": 335.8,
-   "pct": -10.1,
-   "value": 10074.12,
+   "price": 336.63,
+   "pct": -9.88,
+   "value": 10098.91,
    "stop": 0.25,
-   "gain": -1132.08,
+   "gain": -1107.29,
    "region": "Asien",
    "sector": "Technologie",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 280.16,
-   "stop_dist": 16.6,
+   "stop_dist": 16.8,
    "weight": 3.7
   },
   {
@@ -467,17 +467,17 @@
    "ticker": "BTC-EUR",
    "qty": 0.15,
    "buy": 71923.82,
-   "price": 53596.73,
-   "pct": -25.48,
-   "value": 8039.51,
+   "price": 53349.99,
+   "pct": -25.82,
+   "value": 8002.5,
    "stop": 0.35,
-   "gain": -2749.06,
+   "gain": -2786.07,
    "region": "Global",
    "sector": "Krypto",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 46750.48,
-   "stop_dist": 12.8,
+   "stop_dist": 12.4,
    "weight": 2.9
   },
   {
@@ -485,17 +485,17 @@
    "ticker": "GOOGL",
    "qty": 22,
    "buy": 262.7,
-   "price": 268.1,
-   "pct": 2.06,
-   "value": 5898.25,
+   "price": 268.4,
+   "pct": 2.17,
+   "value": 5904.78,
    "stop": 0.25,
-   "gain": 118.85,
+   "gain": 125.38,
    "region": "USA",
    "sector": "Technologie",
    "origin": "durch Nutzerthema angestoßen",
    "trail": false,
    "stop_price": 197.02,
-   "stop_dist": 26.5,
+   "stop_dist": 26.6,
    "weight": 2.1
   },
   {
@@ -521,17 +521,17 @@
    "ticker": "MSFT",
    "qty": 5.0,
    "buy": 449.1835,
-   "price": 447.97,
-   "pct": -0.27,
-   "value": 2239.87,
+   "price": 448.35,
+   "pct": -0.19,
+   "value": 2241.74,
    "stop": 0.2,
-   "gain": -6.05,
+   "gain": -4.18,
    "region": "Sonstige",
    "sector": "Sonstige",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 359.35,
-   "stop_dist": 19.8,
+   "stop_dist": 19.9,
    "weight": 0.8
   }
  ],
@@ -786,21 +786,21 @@
  "alloc": {
   "region": {
    "Cash": 9.4,
-   "Welt": 25.8,
+   "Welt": 25.7,
    "Schwellenländer": 10.1,
    "Global": 10.9,
-   "Europa": 20.7,
-   "USA": 15.2,
+   "Europa": 20.6,
+   "USA": 15.3,
    "Asien": 3.7,
    "Japan": 3.3,
    "Sonstige": 0.8
   },
   "sector": {
    "Cash": 9.4,
-   "ETF breit": 39.2,
+   "ETF breit": 39.1,
    "Gold": 8.0,
-   "Technologie": 14.3,
-   "Gesundheit": 8.8,
+   "Technologie": 14.2,
+   "Gesundheit": 8.9,
    "Energie": 8.1,
    "Finanzen": 4.3,
    "Industrie": 4.1,
@@ -817,12 +817,12 @@
    "ccy": "USD",
    "entry": 490.0,
    "entry_note": "Kursgrenze für Tranche 1. Erst kaufen, wenn sich der Nasdaq stabilisiert (5 Handelstage nicht unter dem Tief vom 20.11.). Tranche 1 etwa 1 % des Depots, Tranche 2 nach der Fed-Entscheidung im Dezember.",
-   "to_entry": -0.5,
-   "price": 487.77,
-   "day": -1.66,
-   "below_high": -12.8,
-   "ls_eur": 448.0,
-   "ls_age": 3
+   "to_entry": -0.4,
+   "price": 488.13,
+   "day": -1.58,
+   "below_high": -12.7,
+   "ls_eur": 448.32,
+   "ls_age": 4
   },
   {
    "ticker": "NVDA",
@@ -833,11 +833,11 @@
    "entry": null,
    "entry_note": "Kein Einstiegskurs. Nicht dem Kurssprung hinterherlaufen. Neu bewerten, wenn die Untersuchungen abgeschlossen sind oder der Kurs deutlich zurückkommt.",
    "to_entry": null,
-   "price": 150.86,
-   "day": 0.71,
+   "price": 150.99,
+   "day": 0.79,
    "below_high": -38.0,
-   "ls_eur": 138.62,
-   "ls_age": 7
+   "ls_eur": 138.78,
+   "ls_age": 3
   },
   {
    "ticker": "NOVO-B.CO",
@@ -851,8 +851,8 @@
    "price": 280.25,
    "day": -0.12,
    "below_high": -31.6,
-   "ls_eur": 37.47,
-   "ls_age": 5
+   "ls_eur": 37.59,
+   "ls_age": 6
   },
   {
    "ticker": "MUV2.DE",
@@ -866,8 +866,8 @@
    "price": 583.4,
    "day": -0.31,
    "below_high": -3.2,
-   "ls_eur": 585.3,
-   "ls_age": 3
+   "ls_eur": 585.6,
+   "ls_age": 7
   },
   {
    "ticker": "NESN.SW",
@@ -881,8 +881,8 @@
    "price": 86.82,
    "day": -0.89,
    "below_high": -1.8,
-   "ls_eur": 94.92,
-   "ls_age": 3
+   "ls_eur": 94.84,
+   "ls_age": 2
   }
  ],
  "origin": [
@@ -890,15 +890,15 @@
    "name": "eigene Recherche",
    "n": 12,
    "cost": 250861,
-   "gain": -7958.58,
-   "pct": -3.17
+   "gain": -7761.51,
+   "pct": -3.09
   },
   {
    "name": "durch Nutzerthema angestoßen",
    "n": 1,
    "cost": 5779,
-   "gain": 118.85,
-   "pct": 2.06
+   "gain": 125.38,
+   "pct": 2.17
   }
  ],
  "intraday": [
@@ -1345,6 +1345,11 @@
   {
    "t": "2026-11-30 19:55",
    "v": 97.21,
+   "b": 99.31
+  },
+  {
+   "t": "2026-11-30 20:58",
+   "v": 97.28,
    "b": 99.31
   }
  ],
