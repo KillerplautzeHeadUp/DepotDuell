@@ -1,6 +1,6 @@
 {
- "updated": "30.11.2026 18:56 Uhr",
- "value": 274931.85,
+ "updated": "30.11.2026 19:55 Uhr",
+ "value": 274727.55,
  "cash": 25926.96,
  "reserve": 30000,
  "rate": 365,
@@ -175,8 +175,8 @@
   },
   {
    "date": "2026-11-30",
-   "value": 274931.85,
-   "idx": 97.28,
+   "value": 274727.55,
+   "idx": 97.21,
    "bench": 99.31
   }
  ],
@@ -316,7 +316,7 @@
    "trail": false,
    "stop_price": null,
    "stop_dist": null,
-   "weight": 25.7
+   "weight": 25.8
   },
   {
    "name": "iShares Core MSCI EM IMI",
@@ -370,18 +370,18 @@
    "trail": false,
    "stop_price": 1044.9,
    "stop_dist": 14.5,
-   "weight": 8.4
+   "weight": 8.5
   },
   {
    "name": "Eli Lilly",
    "ticker": "LLY",
    "qty": 19,
    "buy": 1143.57,
-   "price": 1276.55,
-   "pct": 11.63,
-   "value": 24254.36,
+   "price": 1277.09,
+   "pct": 11.68,
+   "value": 24264.69,
    "stop": 0.12,
-   "gain": 2526.53,
+   "gain": 2536.86,
    "region": "USA",
    "sector": "Gesundheit",
    "origin": "eigene Recherche",
@@ -413,17 +413,17 @@
    "ticker": "JPM",
    "qty": 40,
    "buy": 295.95,
-   "price": 298.77,
-   "pct": 0.95,
-   "value": 11950.73,
+   "price": 297.58,
+   "pct": 0.55,
+   "value": 11903.37,
    "stop": 0.2,
-   "gain": 112.73,
+   "gain": 65.37,
    "region": "USA",
    "sector": "Finanzen",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 236.76,
-   "stop_dist": 20.8,
+   "stop_dist": 20.4,
    "weight": 4.3
   },
   {
@@ -431,17 +431,17 @@
    "ticker": "TSM",
    "qty": 30,
    "buy": 373.54,
-   "price": 337.37,
-   "pct": -9.68,
-   "value": 10121.21,
+   "price": 335.8,
+   "pct": -10.1,
+   "value": 10074.12,
    "stop": 0.25,
-   "gain": -1084.99,
+   "gain": -1132.08,
    "region": "Asien",
    "sector": "Technologie",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 280.16,
-   "stop_dist": 17.0,
+   "stop_dist": 16.6,
    "weight": 3.7
   },
   {
@@ -467,35 +467,35 @@
    "ticker": "BTC-EUR",
    "qty": 0.15,
    "buy": 71923.82,
-   "price": 54175.46,
-   "pct": -24.68,
-   "value": 8126.32,
+   "price": 53596.73,
+   "pct": -25.48,
+   "value": 8039.51,
    "stop": 0.35,
-   "gain": -2662.25,
+   "gain": -2749.06,
    "region": "Global",
    "sector": "Krypto",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 46750.48,
-   "stop_dist": 13.7,
-   "weight": 3.0
+   "stop_dist": 12.8,
+   "weight": 2.9
   },
   {
    "name": "Alphabet (Klasse A)",
    "ticker": "GOOGL",
    "qty": 22,
    "buy": 262.7,
-   "price": 268.58,
-   "pct": 2.24,
-   "value": 5908.85,
+   "price": 268.1,
+   "pct": 2.06,
+   "value": 5898.25,
    "stop": 0.25,
-   "gain": 129.45,
+   "gain": 118.85,
    "region": "USA",
    "sector": "Technologie",
    "origin": "durch Nutzerthema angestoßen",
    "trail": false,
    "stop_price": 197.02,
-   "stop_dist": 26.6,
+   "stop_dist": 26.5,
    "weight": 2.1
   },
   {
@@ -521,17 +521,17 @@
    "ticker": "MSFT",
    "qty": 5.0,
    "buy": 449.1835,
-   "price": 452.53,
-   "pct": 0.74,
-   "value": 2262.64,
+   "price": 447.97,
+   "pct": -0.27,
+   "value": 2239.87,
    "stop": 0.2,
-   "gain": 16.73,
+   "gain": -6.05,
    "region": "Sonstige",
    "sector": "Sonstige",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 359.35,
-   "stop_dist": 20.6,
+   "stop_dist": 19.8,
    "weight": 0.8
   }
  ],
@@ -786,10 +786,10 @@
  "alloc": {
   "region": {
    "Cash": 9.4,
-   "Welt": 25.7,
+   "Welt": 25.8,
    "Schwellenländer": 10.1,
-   "Global": 11.0,
-   "Europa": 20.6,
+   "Global": 10.9,
+   "Europa": 20.7,
    "USA": 15.2,
    "Asien": 3.7,
    "Japan": 3.3,
@@ -797,14 +797,14 @@
   },
   "sector": {
    "Cash": 9.4,
-   "ETF breit": 39.1,
+   "ETF breit": 39.2,
    "Gold": 8.0,
-   "Technologie": 14.2,
+   "Technologie": 14.3,
    "Gesundheit": 8.8,
    "Energie": 8.1,
    "Finanzen": 4.3,
    "Industrie": 4.1,
-   "Krypto": 3.0,
+   "Krypto": 2.9,
    "Sonstige": 0.8
   }
  },
@@ -817,12 +817,12 @@
    "ccy": "USD",
    "entry": 490.0,
    "entry_note": "Kursgrenze für Tranche 1. Erst kaufen, wenn sich der Nasdaq stabilisiert (5 Handelstage nicht unter dem Tief vom 20.11.). Tranche 1 etwa 1 % des Depots, Tranche 2 nach der Fed-Entscheidung im Dezember.",
-   "to_entry": 0.4,
-   "price": 492.0,
-   "day": -0.8,
-   "below_high": -12.0,
-   "ls_eur": 451.95,
-   "ls_age": 4
+   "to_entry": -0.5,
+   "price": 487.77,
+   "day": -1.66,
+   "below_high": -12.8,
+   "ls_eur": 448.0,
+   "ls_age": 3
   },
   {
    "ticker": "NVDA",
@@ -833,11 +833,11 @@
    "entry": null,
    "entry_note": "Kein Einstiegskurs. Nicht dem Kurssprung hinterherlaufen. Neu bewerten, wenn die Untersuchungen abgeschlossen sind oder der Kurs deutlich zurückkommt.",
    "to_entry": null,
-   "price": 151.31,
-   "day": 1.01,
-   "below_high": -37.8,
-   "ls_eur": 138.98,
-   "ls_age": 3
+   "price": 150.86,
+   "day": 0.71,
+   "below_high": -38.0,
+   "ls_eur": 138.62,
+   "ls_age": 7
   },
   {
    "ticker": "NOVO-B.CO",
@@ -851,7 +851,7 @@
    "price": 280.25,
    "day": -0.12,
    "below_high": -31.6,
-   "ls_eur": 37.5,
+   "ls_eur": 37.47,
    "ls_age": 5
   },
   {
@@ -866,8 +866,8 @@
    "price": 583.4,
    "day": -0.31,
    "below_high": -3.2,
-   "ls_eur": 585.0,
-   "ls_age": 4
+   "ls_eur": 585.3,
+   "ls_age": 3
   },
   {
    "ticker": "NESN.SW",
@@ -881,7 +881,7 @@
    "price": 86.82,
    "day": -0.89,
    "below_high": -1.8,
-   "ls_eur": 95.08,
+   "ls_eur": 94.92,
    "ls_age": 3
   }
  ],
@@ -890,15 +890,15 @@
    "name": "eigene Recherche",
    "n": 12,
    "cost": 250861,
-   "gain": -7764.87,
-   "pct": -3.1
+   "gain": -7958.58,
+   "pct": -3.17
   },
   {
    "name": "durch Nutzerthema angestoßen",
    "n": 1,
    "cost": 5779,
-   "gain": 129.45,
-   "pct": 2.24
+   "gain": 118.85,
+   "pct": 2.06
   }
  ],
  "intraday": [
@@ -1340,6 +1340,11 @@
   {
    "t": "2026-11-30 18:56",
    "v": 97.28,
+   "b": 99.31
+  },
+  {
+   "t": "2026-11-30 19:55",
+   "v": 97.21,
    "b": 99.31
   }
  ],

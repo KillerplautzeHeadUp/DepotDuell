@@ -1,9 +1,9 @@
 {
- "updated": "30.11.2026 18:56 Uhr",
- "value": 274931.85,
+ "updated": "30.11.2026 19:55 Uhr",
+ "value": 274727.55,
  "cash": 25926.96,
  "cash_pct": 9.4,
- "claude_idx": 97.28,
+ "claude_idx": 97.21,
  "bench_idx": 99.31,
  "user": {
   "date": "2026-11-28",
@@ -34,7 +34,7 @@
    "name": "iShares Core MSCI World",
    "price": 128.7,
    "pct": -0.51,
-   "weight": 25.7,
+   "weight": 25.8,
    "stop_price": null,
    "stop_dist": null,
    "trail": false
@@ -61,15 +61,15 @@
    "name": "ASML",
    "price": 1222.0,
    "pct": -12.29,
-   "weight": 8.4,
+   "weight": 8.5,
    "stop_price": 1044.9,
    "stop_dist": 14.5,
    "trail": false
   },
   {
    "name": "Eli Lilly",
-   "price": 1276.55,
-   "pct": 11.63,
+   "price": 1277.09,
+   "pct": 11.68,
    "weight": 8.8,
    "stop_price": 1171.01,
    "stop_dist": 8.3,
@@ -86,20 +86,20 @@
   },
   {
    "name": "JPMorgan Chase",
-   "price": 298.77,
-   "pct": 0.95,
+   "price": 297.58,
+   "pct": 0.55,
    "weight": 4.3,
    "stop_price": 236.76,
-   "stop_dist": 20.8,
+   "stop_dist": 20.4,
    "trail": false
   },
   {
    "name": "TSMC",
-   "price": 337.37,
-   "pct": -9.68,
+   "price": 335.8,
+   "pct": -10.1,
    "weight": 3.7,
    "stop_price": 280.16,
-   "stop_dist": 17.0,
+   "stop_dist": 16.6,
    "trail": false
   },
   {
@@ -113,20 +113,20 @@
   },
   {
    "name": "Bitcoin",
-   "price": 54175.46,
-   "pct": -24.68,
-   "weight": 3.0,
+   "price": 53596.73,
+   "pct": -25.48,
+   "weight": 2.9,
    "stop_price": 46750.48,
-   "stop_dist": 13.7,
+   "stop_dist": 12.8,
    "trail": false
   },
   {
    "name": "Alphabet (Klasse A)",
-   "price": 268.58,
-   "pct": 2.24,
+   "price": 268.1,
+   "pct": 2.06,
    "weight": 2.1,
    "stop_price": 197.02,
-   "stop_dist": 26.6,
+   "stop_dist": 26.5,
    "trail": false
   },
   {
@@ -140,11 +140,11 @@
   },
   {
    "name": "Microsoft",
-   "price": 452.53,
-   "pct": 0.74,
+   "price": 447.97,
+   "pct": -0.27,
    "weight": 0.8,
    "stop_price": 359.35,
-   "stop_dist": 20.6,
+   "stop_dist": 19.8,
    "trail": false
   }
  ],
@@ -206,12 +206,12 @@
    "ccy": "USD",
    "entry": 490.0,
    "entry_note": "Kursgrenze für Tranche 1. Erst kaufen, wenn sich der Nasdaq stabilisiert (5 Handelstage nicht unter dem Tief vom 20.11.). Tranche 1 etwa 1 % des Depots, Tranche 2 nach der Fed-Entscheidung im Dezember.",
-   "to_entry": 0.4,
-   "price": 492.0,
-   "day": -0.8,
-   "below_high": -12.0,
-   "ls_eur": 451.95,
-   "ls_age": 4
+   "to_entry": -0.5,
+   "price": 487.77,
+   "day": -1.66,
+   "below_high": -12.8,
+   "ls_eur": 448.0,
+   "ls_age": 3
   },
   {
    "ticker": "NVDA",
@@ -222,11 +222,11 @@
    "entry": null,
    "entry_note": "Kein Einstiegskurs. Nicht dem Kurssprung hinterherlaufen. Neu bewerten, wenn die Untersuchungen abgeschlossen sind oder der Kurs deutlich zurückkommt.",
    "to_entry": null,
-   "price": 151.31,
-   "day": 1.01,
-   "below_high": -37.8,
-   "ls_eur": 138.98,
-   "ls_age": 3
+   "price": 150.86,
+   "day": 0.71,
+   "below_high": -38.0,
+   "ls_eur": 138.62,
+   "ls_age": 7
   },
   {
    "ticker": "NOVO-B.CO",
@@ -240,7 +240,7 @@
    "price": 280.25,
    "day": -0.12,
    "below_high": -31.6,
-   "ls_eur": 37.5,
+   "ls_eur": 37.47,
    "ls_age": 5
   },
   {
@@ -255,8 +255,8 @@
    "price": 583.4,
    "day": -0.31,
    "below_high": -3.2,
-   "ls_eur": 585.0,
-   "ls_age": 4
+   "ls_eur": 585.3,
+   "ls_age": 3
   },
   {
    "ticker": "NESN.SW",
@@ -270,7 +270,7 @@
    "price": 86.82,
    "day": -0.89,
    "below_high": -1.8,
-   "ls_eur": 95.08,
+   "ls_eur": 94.92,
    "ls_age": 3
   }
  ]
