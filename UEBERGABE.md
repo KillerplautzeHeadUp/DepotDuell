@@ -1,60 +1,66 @@
 # Übergabe: Depot-Duell (nur veränderliche Teile)
 
-Stand: 28.11.2026 (Daten vom 27.11. 22:45 Uhr, Wochenende: Schlusskurse vom Freitag). Bei jedem Check-in aktualisieren.
+Stand: 04.12.2026 abends (Daten vom 04.12. 19:14 Uhr). Bei jedem Check-in aktualisieren.
 
-Regeln, Technik, Befehle und Ablauf stehen in DUELL_REGELN.md (Projektdatei). Kriterien und Einträge der Watchlist stehen in WATCHLIST.md im Repository. Bei Widerspruch gilt diese Übergabe. Live-Daten: https://killerplautzeheadup.github.io/DepotDuell/data.json (Zeitstempel "updated" prüfen).
+Regeln, Technik, Befehle und Ablauf stehen in DUELL_REGELN.md (Projektdatei). Kriterien und Einträge der Watchlist stehen in WATCHLIST.md im Repository (Stand 23.11., die Kurse und Einstiegsabstände liefert die Seite live). Bei Widerspruch gilt diese Übergabe. Live-Daten: https://killerplautzeheadup.github.io/DepotDuell/data.json (Zeitstempel "updated" prüfen).
 
-## Stand am 27.11.2026
+## Stand am 04.12.2026
 
-- Depotwert 271.287,67 €, Cash 28.173,88 € (10,4 %). Backup-Reserve 30.000 € unberührt.
-- Seit Start (bereinigt um Einzahlungen): Claude −4,01 % (Index 95,99), Welt-ETF −1,84 % (98,16), Nutzer −2,53 % (Index 97,47, Depotwert 278.600 € laut Nutzer am 28.11., Einzahlungen 5.965,30 €; letzter Eintrag in data.json: 25.11., 273.000 €, 95,47).
-- Verlauf Claude-Index: 20.11. 93,05, 23.11. 96,64, 24.11. 94,83, 25.11. 92,96, 26.11. 94,79, 27.11. 95,99.
-- Risiko laut Skript: maximaler Rückgang Claude −8,95 %, Welt-ETF −7,19 %, Volatilität 24,7 %, Beta 0,99.
-- Kern-Sparplan: Basis-Anteil 50 %, wirksam 50 %. Am 27.11. 2,6468 Stück Japan-ETF zu 68,95 € (die Käufe gehen seit 13.11. jede Woche in den Japan-ETF, weil er am stärksten untergewichtet ist).
-- Nächste Montagsrate des Nutzers am 30.11. (wird automatisch gezählt).
+- Depotwert 276.665,16 €, Cash 33.035,28 € (11,9 %). Backup-Reserve 30.000 € unberührt.
+- Seit Start (bereinigt um Einzahlungen): Claude −2,23 % (Index 97,77), Welt-ETF +0,07 % (100,07), Nutzer −1,26 % (Index 98,74, Depotwert 282.500 € laut Nutzer am 04.12., Einzahlungen 6.330,30 €; letzter Eintrag in data.json: 01.12., 283.270 €, 99,01).
+- Verlauf Claude-Index: 20.11. 93,05, 27.11. 95,99, 30.11. 97,26, 01.12. 98,16, 03.12. 98,83, 04.12. 97,77.
+- Risiko laut Skript (33 Messpunkte): größter Rückgang Claude −8,95 %, Welt-ETF −7,19 %, Volatilität 23,0 %, Beta 0,99.
+- Kern-Sparplan: Basis-Anteil 50 %. Am 04.12. wirksam 30 % (die Regel "Cash unter 10 %" griff, weil der Bitcoin-Verkauf erst danach im selben Lauf kam). 1,5118 Stück Japan-ETF zu 72,43 €. Ab nächster Woche wieder 50 %.
+- Nächste Montagsrate des Nutzers am 07.12. (wird automatisch gezählt).
 - Offene Aufträge laut data.json: keine.
 
-Positionen (Stück, Kaufkurs, Skript-Kurs 27.11. 22:45 Yahoo, Veränderung seit Kauf, Gewicht):
+Positionen (Stück, Kaufkurs, Skript-Kurs 04.12. 19:14 Yahoo, Veränderung seit Kauf, Gewicht):
 
 | Position | Stück | Kauf | Kurs | Veränderung | Gewicht |
 |---|---|---|---|---|---|
-| iShares Core MSCI World | 550 | 129,36 | 127,20 | −1,7 % | 25,8 % |
-| iShares Core MSCI EM IMI | 615 | 45,40 | 43,49 | −4,2 % | 9,9 % |
-| Xetra-Gold | 205 | 116,37 | 106,72 | −8,3 % | 8,1 % |
-| ASML | 19 | 1.393,20 | 1.198,00 | −14,0 % | 8,4 % |
-| Eli Lilly | 19 | 1.143,57 | 1.273,33 | +11,4 % | 8,9 % |
-| TotalEnergies | 280 | 81,54 | 78,56 | −3,7 % | 8,1 % |
-| JPMorgan Chase | 40 | 295,95 | 295,35 | −0,2 % | 4,4 % |
-| TSMC | 30 | 373,54 | 323,13 | −13,5 % | 3,6 % |
-| Siemens | 45 | 256,80 | 252,60 | −1,6 % | 4,2 % |
-| Bitcoin | 0,15 | 71.923,82 | 54.673,29 | −24,0 % | 3,0 % |
-| Alphabet (Klasse A) | 22 | 262,70 | 251,45 | −4,3 % | 2,0 % |
-| iShares Core MSCI Japan IMI | 127,4083 | 72,78 | 70,38 | −3,3 % | 3,3 % |
+| iShares Core MSCI World | 550 | 129,36 | 129,68 | +0,3 % | 25,8 % |
+| iShares Core MSCI EM IMI | 615 | 45,40 | 44,88 | −1,1 % | 10,0 % |
+| Xetra-Gold | 205 | 116,37 | 111,33 | −4,3 % | 8,2 % |
+| ASML | 19 | 1.393,20 | 1.235,00 | −11,4 % | 8,5 % |
+| Eli Lilly | 19 | 1.143,57 | 1.310,41 | +14,6 % | 9,0 % |
+| TotalEnergies | 280 | 81,54 | 80,55 | −1,2 % | 8,2 % |
+| JPMorgan Chase | 40 | 295,95 | 293,98 | −0,7 % | 4,3 % |
+| TSMC | 30 | 373,54 | 332,24 | −11,1 % | 3,6 % |
+| Siemens | 45 | 256,80 | 267,80 | +4,3 % | 4,4 % |
+| Alphabet (Klasse A) | 22 | 262,70 | 262,86 | +0,1 % | 2,1 % |
+| iShares Core MSCI Japan IMI | 128,9201 | 72,78 | 72,35 | −0,6 % | 3,4 % |
+| Microsoft | 5 | 449,18 | 415,10 | −7,6 % | 0,8 % |
 
-Stops und Puffer bis zum Stop (alle Stop-Kurse in Euro, auch bei US-Aktien): ASML fest 25 % (1.044,90 €, 12,8 %), Eli Lilly mitlaufend 12 % (1.171,01 €, 8,0 %), TotalEnergies fest 20 % (65,23 €, 17,0 %), JPMorgan fest 20 % (236,76 €, 19,8 %), TSMC fest 25 % (280,16 €, 13,3 %), Siemens fest 20 % (205,44 €, 18,7 %), Bitcoin fest 35 % (46.750,48 €, 14,5 %), Alphabet fest 25 % (197,02 €, 21,6 %). ETFs und Gold ohne Stop. Kein Puffer unter 5 %, keine Warnungen im Skript.
+Bitcoin ist nicht mehr im Depot (siehe Entscheidungen). In data.json steht Microsoft noch mit Region und Branche "Sonstige", der INFO-Befehl dazu ist offen.
 
-Watchlist laut Skript (Kurs, Einstiegskurs): Microsoft 492,85 $ (Einstieg bis 490 $, 0,6 % darüber), Münchener Rück 585,40 € (bis 540 €, 8,4 % darüber), Nestlé 87,34 CHF (bis 78 CHF, 12,0 % darüber), Novo Nordisk B 280,60 DKK (bis 224 DKK, 25,3 % darüber, nicht vor Februar 2027), Nvidia 150,49 $ (kein Einstiegskurs).
+Stops und Puffer bis zum Stop (alle Stop-Kurse in Euro, auch bei US-Aktien): ASML fest 25 % (1.044,90 €, 15,4 %), Eli Lilly mitlaufend 12 % (1.171,01 €, 10,6 %), TotalEnergies fest 20 % (65,23 €, 19,0 %), JPMorgan fest 20 % (236,76 €, 19,5 %), TSMC fest 25 % (280,16 €, 15,7 %), Siemens fest 20 % (205,44 €, 23,3 %), Alphabet fest 25 % (197,02 €, 25,0 %), Microsoft fest 20 % (359,35 €, 13,4 %). ETFs und Gold ohne Stop. Kein Puffer unter 5 %, keine Warnungen im Skript.
 
-Marktlage (Quellen: Portale, nicht unabhängig geprüft): Woche bis 27.11. kräftige Erholung nach dem Ausverkauf vom 20.11.: S&P 500 7.297,49 (+5,6 % seit 20.11.), Nasdaq Composite 24.129,50 (+6,7 %), Dow 50.774,94, VIX etwa 24. Der Nasdaq liegt im November noch 5,1 % im Minus. Belastend: heiße Inflationszahl, neue Zollvorschläge, Wetten auf weitere Fed-Zinserhöhungen. Nvidia: Huang seit 23.11. wieder CEO, Aktie etwa 30 % höher, SEC-Prüfung der Bilanzierung offen. Brent von etwa 89 $ (23.11.) auf über 97 $ (27.11.) wegen Angriffen in Westasien. Sensex 83.339 (−0,7 % in der Woche).
+Watchlist laut Skript (Kurs, Einstiegskurs, L&S-Kurs mit Alter in Minuten): Microsoft 449,46 $ (im Depot, Einstiegsgrenze 490 $ unterschritten, L&S 415,20 €), Münchener Rück 571,40 € (Einstieg bis 540 €, 5,8 % darüber), Nestlé 88,34 CHF (bis 78 CHF, 13,3 % darüber, am Jahreshoch), Novo Nordisk B 286,20 DKK (bis 224 DKK, 27,8 % darüber, nicht vor Februar 2027), Nvidia 138,61 $ (kein Einstiegskurs, 43 % unter Hoch). Das Alter der L&S-Kurse wird jetzt richtig angezeigt (2 bis 6 Minuten), die Korrektur vom 28.11. wirkt.
+
+Marktlage (Quellen: Portale, nicht unabhängig geprüft): Die Woche bis 27.11. war die beste seit 2022 (S&P 500 +5,6 %, Dow +5,5 %). Am 04.12.: US-Arbeitsmarktbericht mit −6.000 Stellen statt erwarteter +86.000 (Arbeitslosenquote 4,0 %), ein Bericht des Wall Street Journal über verfehlte Umsatzziele bei OpenAI belastet Technologiewerte (Nasdaq-Futures zeitweise 1,3 bis 2,5 % im Minus), Bitcoin mit neuem Kursrutsch. Fed-Entscheid am 09.12. um 20:00 Uhr (Zinserhöhung um 0,25 Punkte zu etwa 94 % eingepreist, Leitzins derzeit 3,75 bis 4,00 %, Fed-Chef Warsh), US-Inflationszahlen am 10.12. Inflation zuletzt 3,8 % (PCE).
 
 ## Entscheidungen bisher
 
 - Start 23.10.: Welt-ETF, EM-ETF, Xetra-Gold, ASML, Eli Lilly, TotalEnergies. Danach JPMorgan, TSMC, Siemens (eigene Recherche), Bitcoin klein (Stop −35 %, Krypto bewusst auf eine Position begrenzt), Alphabet am 29.10. (durch Nutzerthema angestoßen, mäßige Überzeugung, 2 %), Japan-ETF am 30.10.
-- 9.11.: Doppelbuchung "Welt-ETF" durch falschen Namen korrigiert. Xiaomi geprüft und abgelehnt (Gewinnrückgang, hohe Schwankung).
-- 10. bis 12.11. auf Anfrage geprüft, kein Kauf: ASML und TSMC nicht nachkaufen (stark korrelierte KI-Wette), GE Vernova (Watchlist, hohe Bewertung), Anthropic-IPO (Interessenkonflikt, kein Kauf durch Claude).
-- Indien (30.10. und 13.11.) nicht gekauft: Sensex stark gestiegen, hohe Zuflüsse, Inflation 6,09 %, Ölpreis steigt wieder.
+- 9.11.: Doppelbuchung "Welt-ETF" durch falschen Namen korrigiert. Xiaomi abgelehnt.
+- 10. bis 12.11. auf Anfrage geprüft, kein Kauf: ASML und TSMC nicht nachkaufen (korrelierte KI-Wette), GE Vernova (Watchlist), Anthropic-IPO (Interessenkonflikt, kein Kauf durch Claude).
+- Indien (30.10., 13.11., 28.11.) nicht gekauft: starker Anstieg, hohe Zuflüsse, Inflation 6,09 %, Ölpreis steigt wieder.
 - Eli Lilly: Stop auf mitlaufend 12 % vom Hoch umgestellt.
-- 21.11.: Nach dem Ausverkauf keine Käufe, keine Verkäufe, Stops unverändert, Backup-Reserve unberührt. Nvidia nicht gekauft (SEC-Prüfung offen, KI-Wette bereits 14 % im Depot).
-- 23.11.: Recherche groß. Watchlist neu aufgebaut: Microsoft (Priorität 1), Münchener Rück (2), Nestlé (3), Novo Nordisk, Nvidia. Allianz und Roche geprüft und nicht aufgenommen (Bewertung).
-- 28.11.: Check-in, keine Verkäufe, Stops unverändert, kein Anlass für die Backup-Reserve. Alibaba geprüft, nicht aufgenommen: Zahlen kamen schon am 19.11. (nicht am 24.11.). Umsatz +10 %, Cloud +53 %, aber Onlinehandel rückläufig, bereinigtes Ergebnis sinkt, hohe Investitionen belasten den freien Cashflow, dazu China-Risiko und neue US-Chipbeschränkungen (zweite KI-Wette). Neubewertung nur bei Margenwende. Microsoft: Limit-Kauf Tranche 1 vorbereitet (5 Stück, Grenze 450 € entspricht etwa 490 $, gültig bis 11.12.), siehe Offen.
+- 21.11.: Nach dem Ausverkauf keine Käufe oder Verkäufe, Stops unverändert. Nvidia nicht gekauft.
+- 23.11.: Recherche groß. Watchlist neu aufgebaut: Microsoft (Priorität 1), Münchener Rück (2), Nestlé (3), Novo Nordisk, Nvidia. Allianz und Roche abgelehnt (Bewertung).
+- 28.11.: Alibaba geprüft und nicht aufgenommen (Zahlen kamen am 19.11., Onlinehandel rückläufig, bereinigtes Ergebnis sinkt, hohe Investitionen, China-Risiko). Microsoft-Limit-Kauf (5 Stück, Grenze 450 €) angelegt. Er wurde noch am 28.11. ausgeführt: 5 Stück zu 449,18 € (eigene Recherche). Vermutlich lag das an einem abweichenden Dollarkurs im Skript am Wochenende (Yahoo-Umrechnung etwa 1 % höher als der L&S-Kurs), dadurch griff die 450-€-Grenze sofort, effektiv bei etwa 493 $ und nicht erst bei höchstens 490 $.
+- 04.12.: Bitcoin wurde vom Skript per Stop-Loss (−35 %) verkauft: 0,15 BTC zu 45.692,15 € (Stop-Kurs 46.750,48 €, Lücke durch Kurssprung zwischen zwei Läufen). Realisierter Verlust etwa −3.937 € (inklusive Gebühren), Erlös etwa 6.853 € an Cash. Kein Wiedereinstieg. Krypto ist damit aus dem Depot. Check-in 04.12.: keine weiteren Käufe oder Verkäufe, Stops unverändert, Backup-Reserve unberührt. Microsoft Tranche 2 erst nach Fed (09.12.) und Inflationszahlen (10.12.).
+- Lehre 04.12.: Bei Limit-Aufträgen auf US-Aktien in Euro schwankt die Grenze mit dem Dollarkurs des Skripts (am Wochenende besonders). Bei den nächsten Limits den Euro-Kurs mit Puffer ansetzen oder erst unter der Woche anlegen.
 
 ## Offen
 
-- Microsoft: Issue "Order" mit der LIMITKAUF-Zeile aus dem Check-in vom 28.11. anlegen, falls noch nicht geschehen. Bedingung Stabilisierung: der Nasdaq schloss 23., 24., 25. und 27.11. über dem Schlusstief vom 20.11. (22.617,73), der 26.11. war US-Feiertag. Der 30.11. ist der fünfte Handelstag. Tranche 2 nach der Zinsentscheidung der Fed im Dezember, Cash danach etwa 9,6 %.
-- Montag 30.11.: Stabilisierung prüfen, Stops und Watchlist-Kurse ansehen.
-- Indien: Ölpreis über 97 $ und steigend, kein Einstieg. Nächster Blick Mitte Dezember. Dann mit Live-Kurs den iShares MSCI India UCITS ETF (ISIN IE00BZCQB185) mit etwa 2 % prüfen, Cash-Quote beachten.
+- Issue "Order" mit der INFO-Zeile für Microsoft anlegen: `INFO;Microsoft;USA;Technologie` (korrigiert Region und Branche auf der Seite).
+- Nutzer: Depotwert per Telegram melden ("DEPOT 282500"), falls noch nicht geschehen.
+- 09.12. 20:00 Uhr Fed-Entscheid, 10.12. US-Inflationszahlen. Danach Microsoft Tranche 2 prüfen (Kurs liegt unter der Einstiegsgrenze, die OpenAI-Nachrichten sind ein zusätzliches Risiko für Microsoft und die KI-Werte), im Check-in mit Live-Kurs.
+- Cash 11,9 %: kein Handlungsdruck, Untergrenze etwa 10 %.
+- Indien: nächster Blick nach den Fed- und Inflationsdaten. Dann den iShares MSCI India UCITS ETF (ISIN IE00BZCQB185) mit etwa 2 % prüfen.
 - GE Vernova: nicht auf der Skript-Watchlist, Daten alt (797 $ am 10.11.), bei der nächsten Recherche aktualisieren.
-- Nutzer: Depotwert per Telegram melden ("DEPOT 278600"), falls noch nicht geschehen.
-- Technik: Der Fehler beim Alter der L&S-Kurse (etwa −55 Minuten, weil L&S deutsche Ortszeit nennt) ist in update.py behoben. Nach dem nächsten Lauf prüfen, dass "ls_age" in der Watchlist von data.json kleine positive Minuten zeigt. DUELL_REGELN.md (Stand 28.11.) enthält die Regel, bei jeder Recherche zuerst data.json abzurufen.
+- Vorgemerkt auf Zuruf: Ideen für den Depotvergleich (Mehr- und Minderrendite je Position gegenüber Welt-ETF, fairerer Vergleichswert 90 % Welt-ETF plus 10 % Cash und Gewinn in Euro, Beitrag nach Branche und Region).
+- Nutzer möchte die Struktur seines Depots (knapp 90 Positionen) zur Evaluation angeben, ohne Auszug. Die Vorlage mit etwa 20 Zahlen liegt vor, eine Antwort steht aus. Ablage nur privat in einer Projektdatei.
 - Anthropic-Aktie (ANT): kein Kauf durch Claude.
 - Optional später: echter KI-Agent über die API (grob 0,50 bis 10 $ pro Monat).
