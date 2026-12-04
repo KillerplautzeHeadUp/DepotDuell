@@ -5,8 +5,8 @@
  "weekly_rate": 365,
  "savings_from": "2026-11-02",
  "fee": 1.0,
- "cash": 25926.96,
- "last_deposit": "2026-11-27",
+ "cash": 26182.46,
+ "last_deposit": "2026-12-04",
  "benchmark": {
   "name": "iShares Core MSCI World",
   "ticker": "EUNL.DE",
@@ -27,7 +27,7 @@
    "qty": 550.0,
    "buy": 129.3567,
    "stop": null,
-   "last": 130.965,
+   "last": 129.855,
    "cls": "etf",
    "since": "2026-10-23",
    "isin": "IE00B4L5Y983"
@@ -39,7 +39,7 @@
    "qty": 615,
    "buy": 45.4,
    "stop": null,
-   "last": 45.926,
+   "last": 44.721,
    "cls": "etf",
    "since": "2026-10-23",
    "isin": "IE00BKM4GZ66",
@@ -52,7 +52,7 @@
    "qty": 205,
    "buy": 116.37,
    "stop": null,
-   "last": 111.41,
+   "last": 108.16,
    "cls": "gold",
    "since": "2026-10-23",
    "isin": "DE000A0S9GB0",
@@ -65,7 +65,7 @@
    "qty": 19,
    "buy": 1393.2,
    "stop": 0.25,
-   "last": 1263.8,
+   "last": 1230.8,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "NL0010273215",
@@ -78,7 +78,7 @@
    "qty": 19,
    "buy": 1143.57,
    "stop": 0.12,
-   "last": 1274.3808,
+   "last": 1287.3242,
    "cls": "stock",
    "since": "2026-10-23",
    "trail": true,
@@ -93,7 +93,7 @@
    "qty": 280,
    "buy": 81.54,
    "stop": 0.2,
-   "last": 80.92,
+   "last": 81.43,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "FR0000120271"
@@ -105,7 +105,7 @@
    "qty": 40,
    "buy": 295.95,
    "stop": 0.2,
-   "last": 297.2416,
+   "last": 297.0022,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US46625H1005"
@@ -117,11 +117,11 @@
    "qty": 30,
    "buy": 373.54,
    "stop": 0.25,
-   "last": 349.7571,
+   "last": 348.0343,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US8740391003",
-   "dev_alert": "2026-11-30",
+   "dev_alert": "2026-12-04",
    "stop_alert": "2026-11-25"
   },
   {
@@ -131,7 +131,7 @@
    "qty": 45,
    "buy": 256.8,
    "stop": 0.2,
-   "last": 269.25,
+   "last": 263.65,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "DE0007236101",
@@ -144,9 +144,10 @@
    "qty": 0.15,
    "buy": 71923.82,
    "stop": 0.35,
-   "last": 49917.9219,
+   "last": 47168.8281,
    "cls": "crypto",
-   "since": "2026-10-24"
+   "since": "2026-10-24",
+   "stop_alert": "2026-12-04"
   },
   {
    "name": "Alphabet (Klasse A)",
@@ -155,7 +156,7 @@
    "qty": 22,
    "buy": 262.7,
    "stop": 0.25,
-   "last": 268.7177,
+   "last": 269.9776,
    "cls": "stock",
    "since": "2026-10-29",
    "isin": "US02079K3059",
@@ -166,10 +167,10 @@
    "ticker": "EUNN.DE",
    "isin": "IE00B4L5YX21",
    "ccy": "EUR",
-   "qty": 127.4083,
-   "buy": 72.7846,
+   "qty": 128.9201,
+   "buy": 72.7804,
    "stop": null,
-   "last": 73.06,
+   "last": 72.43,
    "cls": "etf",
    "since": "2026-10-30",
    "dev_alert": "2026-11-20"
@@ -181,7 +182,7 @@
    "qty": 5.0,
    "buy": 449.1835,
    "stop": 0.2,
-   "last": 432.6861,
+   "last": 432.3103,
    "cls": "stock",
    "since": "2026-11-28",
    "isin": "US5949181045"
@@ -376,6 +377,15 @@
    "price": 449.18,
    "fee": 1.0,
    "note": "Limit-Auftrag. eigene Recherche. Tranche 1 laut Watchlist, Kursgrenze 490 $ (etwa 450 €), Nasdaq seit 20.11. nicht unter dem Tief."
+  },
+  {
+   "date": "2026-12-04",
+   "side": "Kauf",
+   "name": "iShares Core MSCI Japan IMI",
+   "qty": 1.5118,
+   "price": 72.43,
+   "fee": 0,
+   "note": "Kern-Sparplan"
   }
  ],
  "deposits": [
@@ -413,9 +423,14 @@
    "date": "2026-11-27",
    "amount": 365,
    "note": "Wochenrate"
+  },
+  {
+   "date": "2026-12-04",
+   "amount": 365,
+   "note": "Wochenrate"
   }
  ],
- "last_fx": 1.0822510719299316,
+ "last_fx": 1.0804970264434814,
  "orders": [],
  "tax": {
   "year": 2026,
@@ -424,7 +439,7 @@
   "base": 34.72,
   "paid": 0.0
  },
- "div_checked": "2026-12-03",
+ "div_checked": "2026-12-04",
  "core": {
   "share": 0.5,
   "paused": false,
@@ -433,10 +448,10 @@
    "iShares Core MSCI EM IMI": 0.2,
    "iShares Core MSCI Japan IMI": 0.2
   },
-  "effective": 0.5,
-  "rule": "Basis"
+  "effective": 0.3,
+  "rule": "Cash-Quote unter 10 %"
  },
- "last_core": "2026-11-27",
+ "last_core": "2026-12-04",
  "last_report": "2026-11-27",
  "report_idx": 95.98,
  "watch_info": {
