@@ -1,10 +1,10 @@
 {
- "updated": "11.12.2026 03:16 Uhr",
- "value": 270989.64,
+ "updated": "11.12.2026 23:46 Uhr",
+ "value": 270065.92,
  "cash": 33217.78,
  "cash_pct": 12.3,
- "claude_idx": 95.64,
- "bench_idx": 97.96,
+ "claude_idx": 95.31,
+ "bench_idx": 97.72,
  "user": {
   "date": "2026-12-04",
   "idx": 98.74,
@@ -32,8 +32,8 @@
  "positions": [
   {
    "name": "iShares Core MSCI World",
-   "price": 126.94,
-   "pct": -1.86,
+   "price": 126.64,
+   "pct": -2.1,
    "weight": 25.8,
    "stop_price": null,
    "stop_dist": null,
@@ -41,8 +41,8 @@
   },
   {
    "name": "iShares Core MSCI EM IMI",
-   "price": 43.9,
-   "pct": -3.31,
+   "price": 43.94,
+   "pct": -3.21,
    "weight": 10.0,
    "stop_price": null,
    "stop_dist": null,
@@ -50,8 +50,8 @@
   },
   {
    "name": "Xetra-Gold",
-   "price": 111.26,
-   "pct": -4.39,
+   "price": 110.63,
+   "pct": -4.93,
    "weight": 8.4,
    "stop_price": null,
    "stop_dist": null,
@@ -59,71 +59,71 @@
   },
   {
    "name": "ASML",
-   "price": 1185.0,
-   "pct": -14.94,
-   "weight": 8.3,
+   "price": 1214.8,
+   "pct": -12.81,
+   "weight": 8.5,
    "stop_price": 1044.9,
-   "stop_dist": 11.8,
+   "stop_dist": 14.0,
    "trail": false
   },
   {
    "name": "Eli Lilly",
-   "price": 1271.07,
-   "pct": 11.15,
-   "weight": 8.9,
+   "price": 1274.08,
+   "pct": 11.41,
+   "weight": 9.0,
    "stop_price": 1171.01,
-   "stop_dist": 7.9,
+   "stop_dist": 8.1,
    "trail": true
   },
   {
    "name": "TotalEnergies",
-   "price": 79.77,
-   "pct": -2.17,
-   "weight": 8.2,
+   "price": 76.13,
+   "pct": -6.63,
+   "weight": 7.9,
    "stop_price": 65.23,
-   "stop_dist": 18.2,
+   "stop_dist": 14.3,
    "trail": false
   },
   {
    "name": "JPMorgan Chase",
-   "price": 281.29,
-   "pct": -4.95,
+   "price": 280.7,
+   "pct": -5.15,
    "weight": 4.2,
    "stop_price": 236.76,
-   "stop_dist": 15.8,
+   "stop_dist": 15.7,
    "trail": false
   },
   {
    "name": "TSMC",
-   "price": 300.85,
-   "pct": -19.46,
-   "weight": 3.3,
+   "price": 306.71,
+   "pct": -17.89,
+   "weight": 3.4,
    "stop_price": 280.16,
-   "stop_dist": 6.9,
+   "stop_dist": 8.7,
    "trail": false
   },
   {
    "name": "Siemens",
-   "price": 265.8,
-   "pct": 3.5,
-   "weight": 4.4,
+   "price": 260.1,
+   "pct": 1.29,
+   "weight": 4.3,
    "stop_price": 205.44,
-   "stop_dist": 22.7,
+   "stop_dist": 21.0,
    "trail": false
   },
   {
    "name": "Alphabet (Klasse A)",
-   "price": 252.34,
-   "pct": -3.94,
+   "price": 249.14,
+   "pct": -5.16,
    "weight": 2.0,
    "stop_price": 197.02,
-   "stop_dist": 21.9,
+   "stop_dist": 20.9,
    "trail": false
   },
   {
    "name": "iShares Core MSCI Japan IMI",
-   "price": 70.78,
-   "pct": -2.7,
+   "price": 70.24,
+   "pct": -3.44,
    "weight": 3.4,
    "stop_price": null,
    "stop_dist": null,
@@ -131,11 +131,11 @@
   },
   {
    "name": "Microsoft",
-   "price": 409.72,
-   "pct": -8.79,
+   "price": 407.66,
+   "pct": -9.24,
    "weight": 0.8,
    "stop_price": 359.35,
-   "stop_dist": 12.3,
+   "stop_dist": 11.9,
    "trail": false
   }
  ],
@@ -197,12 +197,12 @@
    "ccy": "USD",
    "entry": 490.0,
    "entry_note": "Kursgrenze für Tranche 1. Erst kaufen, wenn sich der Nasdaq stabilisiert (5 Handelstage nicht unter dem Tief vom 20.11.). Tranche 1 etwa 1 % des Depots, Tranche 2 nach der Fed-Entscheidung im Dezember.",
-   "to_entry": -9.9,
-   "price": 441.6,
-   "day": -3.72,
-   "below_high": -21.0,
-   "ls_eur": 410.15,
-   "ls_age": 256
+   "to_entry": -10.2,
+   "price": 439.91,
+   "day": 0.12,
+   "below_high": -21.3,
+   "ls_eur": 407.9,
+   "ls_age": 46
   },
   {
    "ticker": "NVDA",
@@ -213,11 +213,11 @@
    "entry": null,
    "entry_note": "Kein Einstiegskurs. Nicht dem Kurssprung hinterherlaufen. Neu bewerten, wenn die Untersuchungen abgeschlossen sind oder der Kurs deutlich zurückkommt.",
    "to_entry": null,
-   "price": 125.57,
-   "day": -8.28,
-   "below_high": -48.4,
-   "ls_eur": 116.69,
-   "ls_age": 256
+   "price": 127.53,
+   "day": 2.27,
+   "below_high": -47.6,
+   "ls_eur": 118.82,
+   "ls_age": 46
   },
   {
    "ticker": "NOVO-B.CO",
@@ -227,12 +227,12 @@
    "ccy": "DKK",
    "entry": 224.0,
    "entry_note": "Einstieg bei etwa 30 € (224 DKK, rund 15 % unter dem Kurs vom 20.11.). Nicht vor den Jahreszahlen im Februar 2027.",
-   "to_entry": 27.8,
-   "price": 286.2,
-   "day": 0.37,
-   "below_high": -30.2,
-   "ls_eur": 37.63,
-   "ls_age": 257
+   "to_entry": 27.9,
+   "price": 286.55,
+   "day": 0.12,
+   "below_high": -30.1,
+   "ls_eur": 37.87,
+   "ls_age": 48
   },
   {
    "ticker": "MUV2.DE",
@@ -242,12 +242,12 @@
    "ccy": "EUR",
    "entry": 540.0,
    "entry_note": "Rücksetzer von etwa 10 % abwarten. Vor einem Kauf die Preisentwicklung der Erneuerungsrunde zum 1.1. prüfen. Tranche etwa 1 % des Depots.",
-   "to_entry": 8.7,
-   "price": 587.2,
-   "day": 0.2,
-   "below_high": -2.6,
-   "ls_eur": 583.6,
-   "ls_age": 256
+   "to_entry": 7.0,
+   "price": 577.8,
+   "day": -1.7,
+   "below_high": -4.1,
+   "ls_eur": 575.8,
+   "ls_age": 46
   },
   {
    "ticker": "NESN.SW",
@@ -257,12 +257,12 @@
    "ccy": "CHF",
    "entry": 78.0,
    "entry_note": "Einstieg bei etwa 78 CHF (rund 84 €, nahe dem 50-Tage-Schnitt, KGV etwa 17 bis 18). Vorher kein Kauf. Jahreszahlen am 18.02.2027.",
-   "to_entry": 10.7,
-   "price": 86.37,
-   "day": -0.96,
-   "below_high": -3.0,
-   "ls_eur": 92.39,
-   "ls_age": 256
+   "to_entry": 11.9,
+   "price": 87.31,
+   "day": 0.98,
+   "below_high": -1.9,
+   "ls_eur": 93.53,
+   "ls_age": 48
   }
  ]
 }
