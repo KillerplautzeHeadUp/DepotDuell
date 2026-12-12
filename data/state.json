@@ -78,7 +78,7 @@
    "qty": 19,
    "buy": 1143.57,
    "stop": 0.12,
-   "last": 1274.0828,
+   "last": 1277.52,
    "cls": "stock",
    "since": "2026-10-23",
    "trail": true,
@@ -105,7 +105,7 @@
    "qty": 40,
    "buy": 295.95,
    "stop": 0.2,
-   "last": 280.6974,
+   "last": 281.4547,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US46625H1005"
@@ -117,7 +117,7 @@
    "qty": 30,
    "buy": 373.54,
    "stop": 0.25,
-   "last": 306.7099,
+   "last": 307.5373,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US8740391003",
@@ -144,7 +144,7 @@
    "qty": 22,
    "buy": 262.7,
    "stop": 0.25,
-   "last": 249.1433,
+   "last": 249.8154,
    "cls": "stock",
    "since": "2026-10-29",
    "isin": "US02079K3059",
@@ -170,7 +170,7 @@
    "qty": 5.0,
    "buy": 449.1835,
    "stop": 0.2,
-   "last": 407.6646,
+   "last": 408.7644,
    "cls": "stock",
    "since": "2026-11-28",
    "isin": "US5949181045",
@@ -443,7 +443,7 @@
    "note": "Wochenrate"
   }
  ],
- "last_fx": 1.079097867012024,
+ "last_fx": 1.0761945247650146,
  "orders": [],
  "tax": {
   "year": 2026,
@@ -452,7 +452,7 @@
   "base": -3901.03,
   "paid": 0.0
  },
- "div_checked": "2026-12-11",
+ "div_checked": "2026-12-12",
  "core": {
   "share": 0.5,
   "paused": false,
@@ -471,42 +471,42 @@
   "MSFT": {
    "name": "Microsoft",
    "isin": "US5949181045",
-   "reason": "Azure wächst 48 %, Auftragsbestand 677 Mrd $, KGV etwa 24 gegen 33 im 5-Jahres-Schnitt. Risiko: gleiche KI-Wette wie ASML, TSMC und Alphabet, dazu Konkurrenz durch Anthropic (Interessenkonflikt von Claude).",
+   "reason": "Azure +48 %, Auftragsbestand 677 Mrd $, KGV etwa 24. Risiken: OpenAI verfehlt Umsatzziel um knapp 20 %, EU stuft Azure als Gatekeeper ein, gleiche KI-Wette wie ASML TSMC Alphabet",
    "entry": 490.0,
-   "entry_note": "Kursgrenze für Tranche 1. Erst kaufen, wenn sich der Nasdaq stabilisiert (5 Handelstage nicht unter dem Tief vom 20.11.). Tranche 1 etwa 1 % des Depots, Tranche 2 nach der Fed-Entscheidung im Dezember.",
-   "added": "2026-11-23"
+   "entry_note": "Tranche 1 gekauft. Tranche 2 (etwa 1 % des Depots) erst bei stabilem Nasdaq und mit Live-Kurs, nicht aus der Backup-Reserve",
+   "added": "2026-12-12"
   },
   "NVDA": {
    "name": "Nvidia",
    "isin": "US67066G1040",
-   "reason": "Quartalsumsatz +103 %. Huang ist seit 23.11. wieder CEO, die Aktie sprang um etwa 30 % auf rund 165 $. Aber die interne Untersuchung läuft weiter und die SEC-Bilanzprüfung ist nach letztem Stand offen.",
+   "reason": "Hohes Umsatzwachstum. Risiken: SEC-Prüfung der Bilanzierung, Kontrollschwächen, möglicherweise wesentliche Strafen wegen Exportkontrollen, interne Untersuchung zu Huang",
    "entry": null,
-   "entry_note": "Kein Einstiegskurs. Nicht dem Kurssprung hinterherlaufen. Neu bewerten, wenn die Untersuchungen abgeschlossen sind oder der Kurs deutlich zurückkommt.",
-   "added": "2026-11-24"
+   "entry_note": "Kein Kauf, neu bewerten wenn die Untersuchungen abgeschlossen und Strafen bezifferbar sind",
+   "added": "2026-12-12"
   },
   "NOVO-B.CO": {
    "name": "Novo Nordisk B",
    "isin": "DK0062498333",
-   "reason": "KGV etwa 10, Dividende etwa 4,5 %, über 70 % unter dem Hoch. Aber Wegovy-Listenpreis in den USA ab Januar etwa 50 % niedriger, 2027 kaum Gewinnwachstum erwartet, Mehrheit der Analysten bei Halten.",
+   "reason": "Niedrige Bewertung, Wegovy-Tablette über Erwartung. Risiken: BofA Underperform am 01.12., niedrigere US-Preise ab Januar, kaum Gewinnwachstum, Wettbewerb durch Eli Lilly",
    "entry": 224.0,
-   "entry_note": "Einstieg bei etwa 30 € (224 DKK, rund 15 % unter dem Kurs vom 20.11.). Nicht vor den Jahreszahlen im Februar 2027.",
-   "added": "2026-11-23"
+   "entry_note": "Nicht vor den Jahreszahlen am 03.02.2027",
+   "added": "2026-12-12"
   },
   "MUV2.DE": {
    "name": "Münchener Rück",
    "isin": "DE0008430026",
-   "reason": "Rückversicherer mit KGV etwa 10 bis 11, Dividende etwa 4,5 %, Eigenkapitalrendite von etwa 22 % und kaum KI-Bezug. Aber Quartalsgewinn zuletzt minus 13 %, Preise in der Rückversicherung sinken, Kurs nahe dem Rekordhoch von 602,80 €.",
+   "reason": "KGV etwa 10 bis 11, Dividende etwa 4,5 %. Risiken: 2027-Gewinnziel nur 6,4 Mrd statt 6,6 Mrd, Preise in der Rückversicherung fallen, Kurs nahe Rekord",
    "entry": 540.0,
-   "entry_note": "Rücksetzer von etwa 10 % abwarten. Vor einem Kauf die Preisentwicklung der Erneuerungsrunde zum 1.1. prüfen. Tranche etwa 1 % des Depots.",
-   "added": "2026-11-24"
+   "entry_note": "Rücksetzer abwarten, vorher Erneuerungsrunde zum 1.1. prüfen, Tranche etwa 1 % des Depots",
+   "added": "2026-12-12"
   },
   "NESN.SW": {
    "name": "Nestlé",
    "isin": "CH0038863350",
-   "reason": "Basiskonsum mit Eigenkapitalrendite von etwa 26 %, Free-Cashflow-Rendite etwa 5,7 %, Dividende etwa 3,9 % und geringer Schwankung (Beta 0,5). Aber Aktie nach etwa 18 % Anstieg in 30 Tagen nahe dem Jahreshoch, KGV 2026e etwa 21, Umsatz leicht rückläufig.",
+   "reason": "Basiskonsum, Eigenkapitalrendite etwa 26 %, Dividende etwa 3,9 %, Beta 0,5. Risiken: nahe Jahreshoch, KGV etwa 21, Umsatz leicht rückläufig",
    "entry": 78.0,
-   "entry_note": "Einstieg bei etwa 78 CHF (rund 84 €, nahe dem 50-Tage-Schnitt, KGV etwa 17 bis 18). Vorher kein Kauf. Jahreszahlen am 18.02.2027.",
-   "added": "2026-11-24"
+   "entry_note": "Einstieg nur bei Rücksetzer, Jahreszahlen am 18.02.2027",
+   "added": "2026-12-12"
   }
  }
 }

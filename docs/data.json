@@ -1,6 +1,6 @@
 {
- "updated": "11.12.2026 23:46 Uhr",
- "value": 270065.92,
+ "updated": "12.12.2026 16:05 Uhr",
+ "value": 270206.63,
  "cash": 33217.78,
  "reserve": 30000,
  "rate": 365,
@@ -238,6 +238,12 @@
    "value": 270065.92,
    "idx": 95.31,
    "bench": 97.72
+  },
+  {
+   "date": "2026-12-12",
+   "value": 270206.63,
+   "idx": 95.36,
+   "bench": 97.72
   }
  ],
  "user": [
@@ -362,6 +368,12 @@
    "idx": 98.74,
    "value": 282500.0,
    "deposits": 6330.3
+  },
+  {
+   "date": "2026-12-12",
+   "idx": 99.05,
+   "value": 283737.0,
+   "deposits": 6695.3
   }
  ],
  "user_meta": {
@@ -449,17 +461,17 @@
    "ticker": "LLY",
    "qty": 19,
    "buy": 1143.57,
-   "price": 1274.08,
-   "pct": 11.41,
-   "value": 24207.57,
+   "price": 1277.52,
+   "pct": 11.71,
+   "value": 24272.88,
    "stop": 0.12,
-   "gain": 2479.74,
+   "gain": 2545.05,
    "region": "USA",
    "sector": "Gesundheit",
    "origin": "eigene Recherche",
    "trail": true,
    "stop_price": 1171.01,
-   "stop_dist": 8.1,
+   "stop_dist": 8.3,
    "weight": 9.0
   },
   {
@@ -485,17 +497,17 @@
    "ticker": "JPM",
    "qty": 40,
    "buy": 295.95,
-   "price": 280.7,
-   "pct": -5.15,
-   "value": 11227.9,
+   "price": 281.45,
+   "pct": -4.9,
+   "value": 11258.19,
    "stop": 0.2,
-   "gain": -610.1,
+   "gain": -579.81,
    "region": "USA",
    "sector": "Finanzen",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 236.76,
-   "stop_dist": 15.7,
+   "stop_dist": 15.9,
    "weight": 4.2
   },
   {
@@ -503,17 +515,17 @@
    "ticker": "TSM",
    "qty": 30,
    "buy": 373.54,
-   "price": 306.71,
-   "pct": -17.89,
-   "value": 9201.3,
+   "price": 307.54,
+   "pct": -17.67,
+   "value": 9226.12,
    "stop": 0.25,
-   "gain": -2004.9,
+   "gain": -1980.08,
    "region": "Asien",
    "sector": "Technologie",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 280.16,
-   "stop_dist": 8.7,
+   "stop_dist": 8.9,
    "weight": 3.4
   },
   {
@@ -539,17 +551,17 @@
    "ticker": "GOOGL",
    "qty": 22,
    "buy": 262.7,
-   "price": 249.14,
-   "pct": -5.16,
-   "value": 5481.15,
+   "price": 249.82,
+   "pct": -4.9,
+   "value": 5495.94,
    "stop": 0.25,
-   "gain": -298.25,
+   "gain": -283.46,
    "region": "USA",
    "sector": "Technologie",
    "origin": "durch Nutzerthema angestoßen",
    "trail": false,
    "stop_price": 197.02,
-   "stop_dist": 20.9,
+   "stop_dist": 21.1,
    "weight": 2.0
   },
   {
@@ -575,17 +587,17 @@
    "ticker": "MSFT",
    "qty": 5.0,
    "buy": 449.1835,
-   "price": 407.66,
-   "pct": -9.24,
-   "value": 2038.32,
+   "price": 408.76,
+   "pct": -9.0,
+   "value": 2043.82,
    "stop": 0.2,
-   "gain": -207.59,
+   "gain": -202.1,
    "region": "USA",
    "sector": "Technologie",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 359.35,
-   "stop_dist": 11.9,
+   "stop_dist": 12.1,
    "weight": 0.8
   }
  ],
@@ -868,10 +880,10 @@
   "rule": "Basis"
  },
  "risk": {
-  "n": 39,
+  "n": 40,
   "mdd": -8.95,
   "mdd_b": -7.19,
-  "vol": 21.5,
+  "vol": 21.2,
   "beta": 0.98
  },
  "alloc": {
@@ -901,76 +913,76 @@
    "ticker": "MSFT",
    "name": "Microsoft",
    "isin": "US5949181045",
-   "reason": "Azure wächst 48 %, Auftragsbestand 677 Mrd $, KGV etwa 24 gegen 33 im 5-Jahres-Schnitt. Risiko: gleiche KI-Wette wie ASML, TSMC und Alphabet, dazu Konkurrenz durch Anthropic (Interessenkonflikt von Claude).",
+   "reason": "Azure +48 %, Auftragsbestand 677 Mrd $, KGV etwa 24. Risiken: OpenAI verfehlt Umsatzziel um knapp 20 %, EU stuft Azure als Gatekeeper ein, gleiche KI-Wette wie ASML TSMC Alphabet",
    "ccy": "USD",
    "entry": 490.0,
-   "entry_note": "Kursgrenze für Tranche 1. Erst kaufen, wenn sich der Nasdaq stabilisiert (5 Handelstage nicht unter dem Tief vom 20.11.). Tranche 1 etwa 1 % des Depots, Tranche 2 nach der Fed-Entscheidung im Dezember.",
+   "entry_note": "Tranche 1 gekauft. Tranche 2 (etwa 1 % des Depots) erst bei stabilem Nasdaq und mit Live-Kurs, nicht aus der Backup-Reserve",
    "to_entry": -10.2,
    "price": 439.91,
    "day": 0.12,
    "below_high": -21.3,
    "ls_eur": 407.9,
-   "ls_age": 46
+   "ls_age": 187
   },
   {
    "ticker": "NVDA",
    "name": "Nvidia",
    "isin": "US67066G1040",
-   "reason": "Quartalsumsatz +103 %. Huang ist seit 23.11. wieder CEO, die Aktie sprang um etwa 30 % auf rund 165 $. Aber die interne Untersuchung läuft weiter und die SEC-Bilanzprüfung ist nach letztem Stand offen.",
+   "reason": "Hohes Umsatzwachstum. Risiken: SEC-Prüfung der Bilanzierung, Kontrollschwächen, möglicherweise wesentliche Strafen wegen Exportkontrollen, interne Untersuchung zu Huang",
    "ccy": "USD",
    "entry": null,
-   "entry_note": "Kein Einstiegskurs. Nicht dem Kurssprung hinterherlaufen. Neu bewerten, wenn die Untersuchungen abgeschlossen sind oder der Kurs deutlich zurückkommt.",
+   "entry_note": "Kein Kauf, neu bewerten wenn die Untersuchungen abgeschlossen und Strafen bezifferbar sind",
    "to_entry": null,
    "price": 127.53,
    "day": 2.27,
    "below_high": -47.6,
-   "ls_eur": 118.82,
-   "ls_age": 46
+   "ls_eur": 118.28,
+   "ls_age": 185
   },
   {
    "ticker": "NOVO-B.CO",
    "name": "Novo Nordisk B",
    "isin": "DK0062498333",
-   "reason": "KGV etwa 10, Dividende etwa 4,5 %, über 70 % unter dem Hoch. Aber Wegovy-Listenpreis in den USA ab Januar etwa 50 % niedriger, 2027 kaum Gewinnwachstum erwartet, Mehrheit der Analysten bei Halten.",
+   "reason": "Niedrige Bewertung, Wegovy-Tablette über Erwartung. Risiken: BofA Underperform am 01.12., niedrigere US-Preise ab Januar, kaum Gewinnwachstum, Wettbewerb durch Eli Lilly",
    "ccy": "DKK",
    "entry": 224.0,
-   "entry_note": "Einstieg bei etwa 30 € (224 DKK, rund 15 % unter dem Kurs vom 20.11.). Nicht vor den Jahreszahlen im Februar 2027.",
+   "entry_note": "Nicht vor den Jahreszahlen am 03.02.2027",
    "to_entry": 27.9,
    "price": 286.55,
    "day": 0.12,
    "below_high": -30.1,
    "ls_eur": 37.87,
-   "ls_age": 48
+   "ls_age": 187
   },
   {
    "ticker": "MUV2.DE",
    "name": "Münchener Rück",
    "isin": "DE0008430026",
-   "reason": "Rückversicherer mit KGV etwa 10 bis 11, Dividende etwa 4,5 %, Eigenkapitalrendite von etwa 22 % und kaum KI-Bezug. Aber Quartalsgewinn zuletzt minus 13 %, Preise in der Rückversicherung sinken, Kurs nahe dem Rekordhoch von 602,80 €.",
+   "reason": "KGV etwa 10 bis 11, Dividende etwa 4,5 %. Risiken: 2027-Gewinnziel nur 6,4 Mrd statt 6,6 Mrd, Preise in der Rückversicherung fallen, Kurs nahe Rekord",
    "ccy": "EUR",
    "entry": 540.0,
-   "entry_note": "Rücksetzer von etwa 10 % abwarten. Vor einem Kauf die Preisentwicklung der Erneuerungsrunde zum 1.1. prüfen. Tranche etwa 1 % des Depots.",
+   "entry_note": "Rücksetzer abwarten, vorher Erneuerungsrunde zum 1.1. prüfen, Tranche etwa 1 % des Depots",
    "to_entry": 7.0,
    "price": 577.8,
    "day": -1.7,
    "below_high": -4.1,
    "ls_eur": 575.8,
-   "ls_age": 46
+   "ls_age": 187
   },
   {
    "ticker": "NESN.SW",
    "name": "Nestlé",
    "isin": "CH0038863350",
-   "reason": "Basiskonsum mit Eigenkapitalrendite von etwa 26 %, Free-Cashflow-Rendite etwa 5,7 %, Dividende etwa 3,9 % und geringer Schwankung (Beta 0,5). Aber Aktie nach etwa 18 % Anstieg in 30 Tagen nahe dem Jahreshoch, KGV 2026e etwa 21, Umsatz leicht rückläufig.",
+   "reason": "Basiskonsum, Eigenkapitalrendite etwa 26 %, Dividende etwa 3,9 %, Beta 0,5. Risiken: nahe Jahreshoch, KGV etwa 21, Umsatz leicht rückläufig",
    "ccy": "CHF",
    "entry": 78.0,
-   "entry_note": "Einstieg bei etwa 78 CHF (rund 84 €, nahe dem 50-Tage-Schnitt, KGV etwa 17 bis 18). Vorher kein Kauf. Jahreszahlen am 18.02.2027.",
+   "entry_note": "Einstieg nur bei Rücksetzer, Jahreszahlen am 18.02.2027",
    "to_entry": 11.9,
    "price": 87.31,
    "day": 0.98,
    "below_high": -1.9,
    "ls_eur": 93.53,
-   "ls_age": 48
+   "ls_age": 187
   }
  ],
  "origin": [
@@ -978,33 +990,18 @@
    "name": "eigene Recherche",
    "n": 11,
    "cost": 240364,
-   "gain": -8997.33,
-   "pct": -3.74
+   "gain": -8871.42,
+   "pct": -3.69
   },
   {
    "name": "durch Nutzerthema angestoßen",
    "n": 1,
    "cost": 5779,
-   "gain": -298.25,
-   "pct": -5.16
+   "gain": -283.46,
+   "pct": -4.9
   }
  ],
  "intraday": [
-  {
-   "t": "2026-12-04 10:08",
-   "v": 97.76,
-   "b": 100.2
-  },
-  {
-   "t": "2026-12-04 19:14",
-   "v": 97.77,
-   "b": 100.07
-  },
-  {
-   "t": "2026-12-04 21:45",
-   "v": 97.76,
-   "b": 100.07
-  },
   {
    "t": "2026-12-05 02:10",
    "v": 97.82,
@@ -1048,6 +1045,11 @@
   {
    "t": "2026-12-11 23:46",
    "v": 95.31,
+   "b": 97.72
+  },
+  {
+   "t": "2026-12-12 16:05",
+   "v": 95.36,
    "b": 97.72
   }
  ],
