@@ -6,8 +6,8 @@ Regeln, Technik, Befehle und Ablauf stehen in DUELL_REGELN.md (Projektdatei). Kr
 
 ## Stand am 11.12.2026 (Börsenschluss Freitag)
 
-- Depotwert 270.065,92 €, Cash 33.217,78 € (12,3 %). Backup-Reserve 30.000 € unberührt. Offen: ob die Reserve im Depotwert und in der Cash-Quote enthalten ist (Frage an den Nutzer, siehe Offen).
-- Seit Start (bereinigt um Einzahlungen): Claude −4,69 % (Index 95,31), Welt-ETF −2,28 % (97,72). Nutzer: letzter Eintrag 04.12., Index 98,74 (Depotwert 282.500 €, Einzahlungen damals 6.330,30 €). Aktueller Nutzerwert fehlt, Einzahlungen laut Skript jetzt 6.695,30 €.
+- Depotwert 270.065,92 €, Cash 33.217,78 € (12,3 %). Backup-Reserve 30.000 € unberührt und zusätzlich zum Depotwert (weder im Depotwert noch in der Cash-Quote enthalten, laut Nutzer am 12.12.).
+- Seit Start (bereinigt um Einzahlungen): Claude −4,69 % (Index 95,31), Welt-ETF −2,28 % (97,72). Nutzer: Depotwert 283.373 € (gemeldet am 12.12. im Chat, Telegram-Meldung `DEPOT 283373` gegebenenfalls noch nötig), Einzahlungen 6.695,30 €, Index 98,92 (−1,08 %). Der Nutzer liegt damit 3,6 Punkte vor Claude und 1,2 Punkte vor dem Welt-ETF. Vorheriger Eintrag 04.12.: 98,74.
 - Verlauf Claude-Index / Welt-ETF: 20.11. 93,05 / 94,69, 04.12. 97,76 / 100,07, 07.12. 96,81 / 98,58, 09.12. 96,73 / 99,02, 11.12. 95,31 / 97,72. Abstand zum Welt-ETF seit 04.12. etwa gleich geblieben (−2,3 auf −2,4 Punkte). Freitag 11.12.: Depot −1,1 %, Welt-ETF −0,8 %.
 - Risiko laut Skript (39 Messpunkte): größter Rückgang Claude −8,95 %, Welt-ETF −7,19 %, Volatilität 21,5 %, Beta 0,98.
 - Kern-Sparplan: Basis-Anteil 50 %, wirksam 50 %. Am 11.12. 2,5784 Stück Japan-ETF zu 70,78 €. Alle Sparplan-Käufe seit 06.11. gingen in den Japan-ETF. Ist-Gewichte im Kern: Welt 65,8 %, Schwellenländer 25,5 %, Japan 8,7 % (Ziel 60/20/20).
@@ -55,8 +55,8 @@ Marktlage (Quellen: Portale, nicht unabhängig geprüft): Fed hat am 09.12. den 
 
 ## Offen
 
-- Nutzer: aktuellen Depotwert per Telegram melden ("DEPOT <Wert>"), letzter Stand im Duell ist der 04.12.
-- Nutzer: klären, ob die Backup-Reserve (30.000 €) im Depotwert und in der Cash-Quote enthalten ist. Falls ja, wäre der freie Cash nur etwa 3.200 € (1,2 %) und die Untergrenze von 10 % unterschritten.
+- Nutzer: `DEPOT 283373` per Telegram senden, falls noch nicht geschehen (damit data.json den Wert hat).
+- In DUELL_REGELN.md festhalten: Backup-Reserve liegt zusätzlich zum Depotwert und ist nicht in der Cash-Quote.
 - DUELL_REGELN.md anpassen (Vorschläge): Basis-Anteil 50 % und die Regel, nach der der Sparplan Ziel-ETFs wählt (bisher nur Japan), ergänzen; Bitcoin und Twelve Data (nur noch für Krypto, keine Krypto-Position mehr) bereinigen; Lehre vom 04.12. (Limit-Aufträge US-Aktien in Euro) aufnehmen.
 - Microsoft Tranche 2 prüfen mit Live-Kurs (Kurs liegt unter der Einstiegsgrenze, Risiko KI-Werte).
 - Indien: bei einer Recherche den iShares MSCI India UCITS ETF (ISIN IE00BZCQB185) mit etwa 2 % prüfen, nur wenn Cash über etwa 11 % bleibt.
