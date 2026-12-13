@@ -1,6 +1,6 @@
 # Übergabe: Depot-Duell (nur veränderliche Teile)
 
-Stand: 12.12.2026 (Daten vom 11.12. 23:46 Uhr). Bei jedem Check-in aktualisieren.
+Stand: 13.12.2026 (Daten vom 11.12. 23:46 Uhr). Bei jedem Check-in aktualisieren.
 
 Regeln, Technik, Befehle und Ablauf stehen in DUELL_REGELN.md (Projektdatei). Kriterien und Einträge der Watchlist stehen in WATCHLIST.md im Repository (Stand 23.11., die Kurse und Einstiegsabstände liefert die Seite live). Bei Widerspruch gilt diese Übergabe. Live-Daten: https://killerplautzeheadup.github.io/DepotDuell/data.json (Zeitstempel "updated" prüfen).
 
@@ -53,6 +53,7 @@ Marktlage (Quellen: Portale, nicht unabhängig geprüft): Fed hat am 09.12. den 
 - Lehre 04.12.: Bei Limit-Aufträgen auf US-Aktien in Euro schwankt die Grenze mit dem Dollarkurs des Skripts (am Wochenende besonders). Bei den nächsten Limits den Euro-Kurs mit Puffer ansetzen oder erst unter der Woche anlegen.
 - 12.12. (Check-in, Börse geschlossen): keine Käufe, keine Verkäufe, Stops unverändert, Backup-Reserve unberührt. Microsoft Tranche 2 nicht ausgelöst: Fed und Inflation kamen wie erwartet, es gibt dadurch keine neue Information, das Depot hat bereits hohes Technologie-Gewicht (14,7 %) und Microsoft ist dieselbe KI-Wette wie ASML, TSMC und Alphabet. Neubewertung beim nächsten Check-in mit Live-Kurs. Indien: nicht gekauft, keine neue Datenbasis, und ein 2-%-Kauf (etwa 5.400 €) würde Cash auf etwa 10 % drücken. Eigene Recherche. Keine Order-Zeilen.
 - 12.12. Recherche klein (Quellen: Portale, Kurse nicht gegen Handelsplätze von Trade Republic geprüft), keine Käufe: Microsoft (Woche −8,7 %, OpenAI-Umsatzziel laut WSJ um knapp 20 % verfehlt, EU stuft Azure als Gatekeeper ein, Kurs etwa 440 $, Tranche 2 nicht ausgelöst, Nasdaq nicht stabilisiert), Münchener Rück (2027-Gewinnziel 6,4 Mrd statt 6,6 Mrd, Preise in der Rückversicherung fallen, Kurs 577,80 € gegen Einstieg 540 €), Nestlé (nahe Jahreshoch, Einstieg 78 CHF unverändert, Zahlen 18.02.2027), Novo Nordisk (BofA stuft am 01.12. auf Underperform, Kursziel 285 DKK, Wegovy-Tablette startet 21.12. in Dänemark, US-Start Januar, Einstieg 224 DKK unverändert, nicht vor Februar), Nvidia (SEC-Prüfung der Bilanzierung, interne Kontrollschwächen, verspäteter Quartalsbericht mit Warnung vor wesentlichen Strafen wegen Exportkontrollen, Kurs etwa 128 $: nicht kaufen). Keine neuen Ideen aufgenommen. Eigene Recherche.
+- 13.12. Recherche groß (Quellen: Portale, nicht gegen Handelsplätze von Trade Republic geprüft): Neu aufgenommen Deutsche Telekom (26,96 € am 11.12., KGV etwa 12, Dividende etwa 4,1 %, Goldman-Abstufung am 07.12.) mit Limit-Kauf etwa 1 % des Depots, Grenze 27,50 €, und Pfizer (etwa 28,5 $, KGV etwa 10, Dividende etwa 6 %, Prognose 2027 am 15.12., nicht vorher kaufen). Indien weiter nicht gekauft (Rally im November +13,4 %, Leitzins der Notenbank auf 6,0 % erhöht, Inflationsdaten 15.12.). Gold: halten, nicht nachkaufen (Gold etwa 3.550 bis 3.650 $ Anfang Dezember, etwa 35 % unter dem Rekord von etwa 5.600 $ im Januar, dritter Monatsverlust in Folge, hohe US-Renditen und weitere Fed-Erhöhungen als Gegenwind, Käufe der Notenbanken als Stütze). Eigene Recherche.
 
 ## Offen
 
@@ -60,7 +61,9 @@ Marktlage (Quellen: Portale, nicht unabhängig geprüft): Fed hat am 09.12. den 
 - In DUELL_REGELN.md festhalten: Backup-Reserve liegt zusätzlich zum Depotwert und ist nicht in der Cash-Quote.
 - DUELL_REGELN.md anpassen (Vorschläge): Basis-Anteil 50 % und die Regel, nach der der Sparplan Ziel-ETFs wählt (bisher nur Japan), ergänzen; Bitcoin und Twelve Data (nur noch für Krypto, keine Krypto-Position mehr) bereinigen; Lehre vom 04.12. (Limit-Aufträge US-Aktien in Euro) aufnehmen.
 - Microsoft Tranche 2 prüfen mit Live-Kurs (Kurs liegt unter der Einstiegsgrenze, Risiko KI-Werte).
-- Indien: bei einer Recherche den iShares MSCI India UCITS ETF (ISIN IE00BZCQB185) mit etwa 2 % prüfen, nur wenn Cash über etwa 11 % bleibt.
+- Indien: nach den indischen Inflationsdaten am 15.12. neu bewerten (iShares MSCI India UCITS ETF, ISIN IE00BZCQB185, etwa 2 %), nur wenn Cash über etwa 11 % bleibt.
+- Deutsche Telekom: Limit-Kauf angelegt? (Nutzer legt die Order an, siehe Chat). Pfizer: nach der Prognose am 15.12. prüfen.
+- Gold: Einstufung halten, keine Änderung. Neu prüfen, wenn die US-Zehnjahresrendite deutlich fällt oder die Fed die Erhöhungen beendet.
 - Nvidia-Eintrag in WATCHLIST.md bei der nächsten Recherche aktualisieren (Text nennt 165 $, Kurs 127,53 $). GE Vernova: nicht auf der Skript-Watchlist, Daten alt (797 $ am 10.11.).
 - Cash 12,3 %: kein Handlungsdruck, Untergrenze etwa 10 %.
 - Vorgemerkt auf Zuruf: Ideen für den Depotvergleich (Mehr- und Minderrendite je Position gegenüber Welt-ETF, fairerer Vergleichswert 90 % Welt-ETF plus 10 % Cash und Gewinn in Euro, Beitrag nach Branche und Region).
