@@ -1,7 +1,7 @@
 {
- "updated": "12.12.2026 16:05 Uhr",
- "value": 270206.63,
- "cash": 33217.78,
+ "updated": "13.12.2026 22:13 Uhr",
+ "value": 270205.63,
+ "cash": 30520.78,
  "reserve": 30000,
  "rate": 365,
  "series": [
@@ -242,6 +242,12 @@
   {
    "date": "2026-12-12",
    "value": 270206.63,
+   "idx": 95.36,
+   "bench": 97.72
+  },
+  {
+   "date": "2026-12-13",
+   "value": 270205.63,
    "idx": 95.36,
    "bench": 97.72
   }
@@ -599,9 +605,36 @@
    "stop_price": 359.35,
    "stop_dist": 12.1,
    "weight": 0.8
+  },
+  {
+   "name": "Deutsche Telekom",
+   "ticker": "DTE.DE",
+   "qty": 100.0,
+   "buy": 26.96,
+   "price": 26.96,
+   "pct": -0.0,
+   "value": 2696.0,
+   "stop": 0.2,
+   "gain": -0.0,
+   "region": "Sonstige",
+   "sector": "Sonstige",
+   "origin": "eigene Recherche",
+   "trail": false,
+   "stop_price": 21.57,
+   "stop_dist": 20.0,
+   "weight": 1.0
   }
  ],
  "trades": [
+  {
+   "date": "2026-12-13",
+   "side": "Kauf",
+   "name": "Deutsche Telekom",
+   "qty": 100.0,
+   "price": 26.96,
+   "fee": 1.0,
+   "note": "Limit-Auftrag. eigene Recherche. Defensiv, Lücke Telekommunikation, Tranche 1 %"
+  },
   {
    "date": "2026-12-11",
    "side": "Kauf",
@@ -880,32 +913,34 @@
   "rule": "Basis"
  },
  "risk": {
-  "n": 40,
+  "n": 41,
   "mdd": -8.95,
   "mdd_b": -7.19,
-  "vol": 21.2,
+  "vol": 20.9,
   "beta": 0.98
  },
  "alloc": {
   "region": {
-   "Cash": 12.3,
+   "Cash": 11.3,
    "Welt": 25.8,
    "Schwellenländer": 10.0,
    "Global": 8.4,
    "Europa": 20.7,
    "USA": 16.0,
    "Asien": 3.4,
-   "Japan": 3.4
+   "Japan": 3.4,
+   "Sonstige": 1.0
   },
   "sector": {
-   "Cash": 12.3,
+   "Cash": 11.3,
    "ETF breit": 39.2,
    "Gold": 8.4,
    "Technologie": 14.7,
    "Gesundheit": 9.0,
    "Energie": 7.9,
    "Finanzen": 4.2,
-   "Industrie": 4.3
+   "Industrie": 4.3,
+   "Sonstige": 1.0
   }
  },
  "watch": [
@@ -922,7 +957,7 @@
    "day": 0.12,
    "below_high": -21.3,
    "ls_eur": 407.9,
-   "ls_age": 187
+   "ls_age": 195
   },
   {
    "ticker": "NVDA",
@@ -936,8 +971,8 @@
    "price": 127.53,
    "day": 2.27,
    "below_high": -47.6,
-   "ls_eur": 118.28,
-   "ls_age": 185
+   "ls_eur": 119.07,
+   "ls_age": 193
   },
   {
    "ticker": "NOVO-B.CO",
@@ -951,8 +986,8 @@
    "price": 286.55,
    "day": 0.12,
    "below_high": -30.1,
-   "ls_eur": 37.87,
-   "ls_age": 187
+   "ls_eur": 37.91,
+   "ls_age": 193
   },
   {
    "ticker": "MUV2.DE",
@@ -966,8 +1001,8 @@
    "price": 577.8,
    "day": -1.7,
    "below_high": -4.1,
-   "ls_eur": 575.8,
-   "ls_age": 187
+   "ls_eur": 576.0,
+   "ls_age": 193
   },
   {
    "ticker": "NESN.SW",
@@ -981,17 +1016,17 @@
    "price": 87.31,
    "day": 0.98,
    "below_high": -1.9,
-   "ls_eur": 93.53,
-   "ls_age": 187
+   "ls_eur": 93.56,
+   "ls_age": 193
   }
  ],
  "origin": [
   {
    "name": "eigene Recherche",
-   "n": 11,
-   "cost": 240364,
+   "n": 12,
+   "cost": 243060,
    "gain": -8871.42,
-   "pct": -3.69
+   "pct": -3.65
   },
   {
    "name": "durch Nutzerthema angestoßen",
@@ -1002,11 +1037,6 @@
   }
  ],
  "intraday": [
-  {
-   "t": "2026-12-05 02:10",
-   "v": 97.82,
-   "b": 100.07
-  },
   {
    "t": "2026-12-07 19:11",
    "v": 96.81,
@@ -1049,6 +1079,11 @@
   },
   {
    "t": "2026-12-12 16:05",
+   "v": 95.36,
+   "b": 97.72
+  },
+  {
+   "t": "2026-12-13 22:12",
    "v": 95.36,
    "b": 97.72
   }

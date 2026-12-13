@@ -1,8 +1,8 @@
 {
- "updated": "12.12.2026 16:05 Uhr",
- "value": 270206.63,
- "cash": 33217.78,
- "cash_pct": 12.3,
+ "updated": "13.12.2026 22:13 Uhr",
+ "value": 270205.63,
+ "cash": 30520.78,
+ "cash_pct": 11.3,
  "claude_idx": 95.36,
  "bench_idx": 97.72,
  "user": {
@@ -137,9 +137,27 @@
    "stop_price": 359.35,
    "stop_dist": 12.1,
    "trail": false
+  },
+  {
+   "name": "Deutsche Telekom",
+   "price": 26.96,
+   "pct": -0.0,
+   "weight": 1.0,
+   "stop_price": 21.57,
+   "stop_dist": 20.0,
+   "trail": false
   }
  ],
  "trades": [
+  {
+   "date": "2026-12-13",
+   "side": "Kauf",
+   "name": "Deutsche Telekom",
+   "qty": 100.0,
+   "price": 26.96,
+   "fee": 1.0,
+   "note": "Limit-Auftrag. eigene Recherche. Defensiv, Lücke Telekommunikation, Tranche 1 %"
+  },
   {
    "date": "2026-12-11",
    "side": "Kauf",
@@ -175,15 +193,6 @@
    "price": 449.18,
    "fee": 1.0,
    "note": "Limit-Auftrag. eigene Recherche. Tranche 1 laut Watchlist, Kursgrenze 490 $ (etwa 450 €), Nasdaq seit 20.11. nicht unter dem Tief."
-  },
-  {
-   "date": "2026-11-27",
-   "side": "Kauf",
-   "name": "iShares Core MSCI Japan IMI",
-   "qty": 2.6468,
-   "price": 68.95,
-   "fee": 0,
-   "note": "Kern-Sparplan"
   }
  ],
  "orders": [],
@@ -202,7 +211,7 @@
    "day": 0.12,
    "below_high": -21.3,
    "ls_eur": 407.9,
-   "ls_age": 187
+   "ls_age": 195
   },
   {
    "ticker": "NVDA",
@@ -216,8 +225,8 @@
    "price": 127.53,
    "day": 2.27,
    "below_high": -47.6,
-   "ls_eur": 118.28,
-   "ls_age": 185
+   "ls_eur": 119.07,
+   "ls_age": 193
   },
   {
    "ticker": "NOVO-B.CO",
@@ -231,8 +240,8 @@
    "price": 286.55,
    "day": 0.12,
    "below_high": -30.1,
-   "ls_eur": 37.87,
-   "ls_age": 187
+   "ls_eur": 37.91,
+   "ls_age": 193
   },
   {
    "ticker": "MUV2.DE",
@@ -246,8 +255,8 @@
    "price": 577.8,
    "day": -1.7,
    "below_high": -4.1,
-   "ls_eur": 575.8,
-   "ls_age": 187
+   "ls_eur": 576.0,
+   "ls_age": 193
   },
   {
    "ticker": "NESN.SW",
@@ -261,8 +270,8 @@
    "price": 87.31,
    "day": 0.98,
    "below_high": -1.9,
-   "ls_eur": 93.53,
-   "ls_age": 187
+   "ls_eur": 93.56,
+   "ls_age": 193
   }
  ]
 }

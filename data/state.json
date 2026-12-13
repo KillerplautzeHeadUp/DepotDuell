@@ -5,7 +5,7 @@
  "weekly_rate": 365,
  "savings_from": "2026-11-02",
  "fee": 1.0,
- "cash": 33217.78,
+ "cash": 30520.78,
  "last_deposit": "2026-12-11",
  "benchmark": {
   "name": "iShares Core MSCI World",
@@ -176,6 +176,18 @@
    "isin": "US5949181045",
    "region": "USA",
    "sector": "Technologie"
+  },
+  {
+   "name": "Deutsche Telekom",
+   "ticker": "DTE.DE",
+   "ccy": "EUR",
+   "qty": 100.0,
+   "buy": 26.96,
+   "stop": 0.2,
+   "last": 26.96,
+   "cls": "stock",
+   "since": "2026-12-13",
+   "isin": "DE0005557508"
   }
  ],
  "trades": [
@@ -394,6 +406,15 @@
    "price": 70.78,
    "fee": 0,
    "note": "Kern-Sparplan"
+  },
+  {
+   "date": "2026-12-13",
+   "side": "Kauf",
+   "name": "Deutsche Telekom",
+   "qty": 100.0,
+   "price": 26.96,
+   "fee": 1.0,
+   "note": "Limit-Auftrag. eigene Recherche. Defensiv, Lücke Telekommunikation, Tranche 1 %"
   }
  ],
  "deposits": [
@@ -452,7 +473,7 @@
   "base": -3901.03,
   "paid": 0.0
  },
- "div_checked": "2026-12-12",
+ "div_checked": "2026-12-13",
  "core": {
   "share": 0.5,
   "paused": false,
