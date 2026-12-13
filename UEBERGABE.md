@@ -30,7 +30,7 @@ Positionen (Stück, Kaufkurs, Skript-Kurs 11.12. 23:46 Yahoo, nicht gegen Handel
 | Alphabet (Klasse A) | 22 | 262,70 | 249,14 | −5,2 % | 2,0 % |
 | iShares Core MSCI Japan IMI | 131,4985 | 72,74 | 70,24 | −3,4 % | 3,4 % |
 | Microsoft | 5 | 449,18 | 407,66 | −9,2 % | 0,8 % |
-| Deutsche Telekom (neu 13.12., laut Nutzer, noch nicht in data.json) | 100 | 26,96 | 26,96 | 0,0 % | 1,0 % |
+| Deutsche Telekom (neu 13.12., in state.json gebucht, data.json noch nicht aktualisiert) | 100 | 26,96 | 26,96 | 0,0 % | 1,0 % |
 
 Größte Beiträge (unrealisiert, €): Eli Lilly +2.480, ASML −3.390, TSMC −2.005, TotalEnergies −1.515, Welt-ETF −1.497, Xetra-Gold −1.177, EM-ETF −896. Realisiert: Bitcoin etwa −3.937 € (Stop 04.12.).
 
@@ -64,7 +64,7 @@ Marktlage (Quellen: Portale, nicht unabhängig geprüft): Fed hat am 09.12. den 
 - DUELL_REGELN.md anpassen (Vorschläge): Basis-Anteil 50 % und die Regel, nach der der Sparplan Ziel-ETFs wählt (bisher nur Japan), ergänzen; Bitcoin und Twelve Data (nur noch für Krypto, keine Krypto-Position mehr) bereinigen; Lehre vom 04.12. (Limit-Aufträge US-Aktien in Euro) aufnehmen.
 - Microsoft Tranche 2 prüfen mit Live-Kurs (Kurs liegt unter der Einstiegsgrenze, Risiko KI-Werte).
 - Indien: nach den indischen Inflationsdaten am 15.12. neu bewerten (iShares MSCI India UCITS ETF, ISIN IE00BZCQB185, etwa 2 %), nur wenn Cash über etwa 11 % bleibt.
-- Deutsche Telekom: Nutzer meldet am 13.12. den Kauf von 100 Stück zum Xetra-Schlusskurs 26,96 € (Kosten 2.696 € plus 1 € Gebühr). Stop fest 20 % wäre 21,57 €. In data.json prüfen, ob Kauf, Kaufkurs, Stop und Cash (erwartet etwa 30.520 €, 11,3 %) gebucht sind, sonst Korrektur per Order-Zeile. Prüfen, ob der Limit-Auftrag noch offen ist und doppelt ausgeführt wird. Pfizer: nach der Prognose am 15.12. prüfen.
+- Deutsche Telekom: Nutzer meldet am 13.12. den Kauf von 100 Stück zum Xetra-Schlusskurs 26,96 € (Kosten 2.696 € plus 1 € Gebühr). Stop fest 20 % wäre 21,57 €. Laut Screenshot des Nutzers steht der Kauf einmal in state.json unter trades (13.12., 100 Stück, 26,96 €, Gebühr 1 €, Vermerk Limit-Auftrag), also als Limit-Auftrag ausgeführt und kein Doppelkauf sichtbar. Beim nächsten Lauf in data.json prüfen: Position mit Stop 21,57 €, Cash etwa 30.520 € (11,3 %), keine offenen Aufträge. Pfizer: nach der Prognose am 15.12. prüfen.
 - Gold: Einstufung halten, keine Änderung. Neu prüfen, wenn die US-Zehnjahresrendite deutlich fällt oder die Fed die Erhöhungen beendet.
 - Nvidia-Eintrag in WATCHLIST.md bei der nächsten Recherche aktualisieren (Text nennt 165 $, Kurs 127,53 $). GE Vernova: nicht auf der Skript-Watchlist, Daten alt (797 $ am 10.11.).
 - Cash 12,3 % am 11.12., nach dem Telekom-Kauf erwartet etwa 11,3 %: kein Handlungsdruck, Untergrenze etwa 10 %.
