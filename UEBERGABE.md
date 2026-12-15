@@ -4,41 +4,39 @@ Stand: 13.12.2026 (Daten vom 11.12. 23:46 Uhr). Bei jedem Check-in aktualisieren
 
 Regeln, Technik, Befehle und Ablauf stehen in DUELL_REGELN.md (Projektdatei). Kriterien und Einträge der Watchlist stehen in WATCHLIST.md im Repository (Stand 23.11., die Kurse und Einstiegsabstände liefert die Seite live). Bei Widerspruch gilt diese Übergabe. Live-Daten: https://killerplautzeheadup.github.io/DepotDuell/data.json (Zeitstempel "updated" prüfen).
 
-## Stand am 11.12.2026 (Börsenschluss Freitag)
+## Stand am 15.12.2026 (data.json vom 15.12. 01:13 Uhr, also Schluss Montag 14.12.; Dienstagskurse fehlen, die Läufe vom 15.12. waren am Abend nicht sichtbar)
 
-- Depotwert 270.065,92 €, Cash 33.217,78 € (12,3 %). Backup-Reserve 30.000 € unberührt und zusätzlich zum Depotwert (weder im Depotwert noch in der Cash-Quote enthalten, laut Nutzer am 12.12.).
-- Seit Start (bereinigt um Einzahlungen): Claude −4,69 % (Index 95,31), Welt-ETF −2,28 % (97,72). Nutzer: Depotwert 283.373 € (gemeldet am 12.12. im Chat, Telegram-Meldung `DEPOT 283373` gegebenenfalls noch nötig), Einzahlungen 6.695,30 €, Index 98,92 (−1,08 %). Der Nutzer liegt damit 3,6 Punkte vor Claude und 1,2 Punkte vor dem Welt-ETF. Vorheriger Eintrag 04.12.: 98,74.
-- Verlauf Claude-Index / Welt-ETF: 20.11. 93,05 / 94,69, 04.12. 97,76 / 100,07, 07.12. 96,81 / 98,58, 09.12. 96,73 / 99,02, 11.12. 95,31 / 97,72. Abstand zum Welt-ETF seit 04.12. etwa gleich geblieben (−2,3 auf −2,4 Punkte). Freitag 11.12.: Depot −1,1 %, Welt-ETF −0,8 %.
-- Risiko laut Skript (39 Messpunkte): größter Rückgang Claude −8,95 %, Welt-ETF −7,19 %, Volatilität 21,5 %, Beta 0,98.
-- Kern-Sparplan: Basis-Anteil 50 %, wirksam 50 %. Am 11.12. 2,5784 Stück Japan-ETF zu 70,78 €. Alle Sparplan-Käufe seit 06.11. gingen in den Japan-ETF. Ist-Gewichte im Kern: Welt 65,8 %, Schwellenländer 25,5 %, Japan 8,7 % (Ziel 60/20/20).
-- Nächste Montagsrate des Nutzers am 14.12. (wird automatisch gezählt). Nächste Claude-Rate am 18.12.
-- Offene Aufträge laut data.json: keine. Warnungen im Skript: keine.
+- Depotwert 268.937,00 €, Cash 30.520,78 € (11,3 %). Backup-Reserve 30.000 € liegt zusätzlich zum Depotwert und ist unberührt.
+- Seit Start (bereinigt um Einzahlungen): Claude −5,09 % (Index 94,91), Welt-ETF −2,56 % (97,44). Nutzer: letzter Eintrag 12.12., Depotwert 283.737 € laut data.json (im Chat gemeldet: 283373, vermutlich Zahlendreher, klären), Einzahlungen damals 6.695,30 €, Index 99,05. Einzahlungen jetzt 7.060,30 € (14.12. gezählt). Aktueller Nutzerwert fehlt.
+- Verlauf Claude-Index / Welt-ETF: 20.11. 93,05 / 94,69, 04.12. 97,76 / 100,07, 11.12. 95,31 / 97,72, 15.12. 94,91 / 97,44. Abstand zum Welt-ETF: −2,4 (11.12.), −2,5 (15.12.).
+- Risiko laut Skript (42 Messpunkte): größter Rückgang Claude −8,95 %, Welt-ETF −7,19 %, Volatilität 20,7 %, Beta 0,98.
+- Kern-Sparplan: Basis-Anteil 50 %, wirksam 50 %. Nächste Claude-Rate Freitag 18.12., nächste Nutzer-Rate Montag 21.12.
+- Offene Aufträge: keine. Warnungen im Skript: keine.
+- Deutsche Telekom seit 13.12. im Depot: 100 Stück zu 26,96 € (Limit-Auftrag, ausgeführt zum Schlusskurs vom 11.12.), Stop fest 20 % bei 21,57 €. Region und Branche stehen noch auf "Sonstige".
 
-Positionen (Stück, Kaufkurs, Skript-Kurs 11.12. 23:46 Yahoo, nicht gegen Handelsplätze von Trade Republic gegengeprüft, Veränderung seit Kauf, Gewicht):
+Positionen (Skript-Kurs Schluss 14.12. Yahoo, nicht gegen Handelsplätze von Trade Republic geprüft):
 
 | Position | Stück | Kauf | Kurs | Veränderung | Gewicht |
 |---|---|---|---|---|---|
-| iShares Core MSCI World | 550 | 129,36 | 126,64 | −2,1 % | 25,8 % |
-| iShares Core MSCI EM IMI | 615 | 45,40 | 43,94 | −3,2 % | 10,0 % |
-| Xetra-Gold | 205 | 116,37 | 110,63 | −4,9 % | 8,4 % |
-| ASML | 19 | 1.393,20 | 1.214,80 | −12,8 % | 8,5 % |
-| Eli Lilly | 19 | 1.143,57 | 1.274,08 | +11,4 % | 9,0 % |
-| TotalEnergies | 280 | 81,54 | 76,13 | −6,6 % | 7,9 % |
-| JPMorgan Chase | 40 | 295,95 | 280,70 | −5,2 % | 4,2 % |
-| TSMC | 30 | 373,54 | 306,71 | −17,9 % | 3,4 % |
-| Siemens | 45 | 256,80 | 260,10 | +1,3 % | 4,3 % |
-| Alphabet (Klasse A) | 22 | 262,70 | 249,14 | −5,2 % | 2,0 % |
-| iShares Core MSCI Japan IMI | 131,4985 | 72,74 | 70,24 | −3,4 % | 3,4 % |
-| Microsoft | 5 | 449,18 | 407,66 | −9,2 % | 0,8 % |
-| Deutsche Telekom (neu 13.12., in state.json gebucht, data.json noch nicht aktualisiert) | 100 | 26,96 | 26,96 | 0,0 % | 1,0 % |
+| iShares Core MSCI World | 550 | 129,36 | 126,28 | −2,4 % | 25,8 % |
+| iShares Core MSCI EM IMI | 615 | 45,40 | 43,75 | −3,6 % | 10,0 % |
+| Xetra-Gold | 205 | 116,37 | 109,68 | −5,8 % | 8,4 % |
+| ASML | 19 | 1.393,20 | 1.214,60 | −12,8 % | 8,6 % |
+| Eli Lilly | 19 | 1.143,57 | 1.269,01 | +11,0 % | 9,0 % |
+| TotalEnergies | 280 | 81,54 | 76,00 | −6,8 % | 7,9 % |
+| JPMorgan Chase | 40 | 295,95 | 273,74 | −7,5 % | 4,1 % |
+| TSMC | 30 | 373,54 | 300,83 | −19,5 % | 3,4 % |
+| Siemens | 45 | 256,80 | 259,95 | +1,2 % | 4,3 % |
+| Alphabet (Klasse A) | 22 | 262,70 | 248,14 | −5,5 % | 2,0 % |
+| iShares Core MSCI Japan IMI | 131,4985 | 72,74 | 70,46 | −3,1 % | 3,4 % |
+| Microsoft | 5 | 449,18 | 398,56 | −11,3 % | 0,7 % |
+| Deutsche Telekom | 100 | 26,96 | 27,18 | +0,8 % | 1,0 % |
 
-Größte Beiträge (unrealisiert, €): Eli Lilly +2.480, ASML −3.390, TSMC −2.005, TotalEnergies −1.515, Welt-ETF −1.497, Xetra-Gold −1.177, EM-ETF −896. Realisiert: Bitcoin etwa −3.937 € (Stop 04.12.).
+Stops und Puffer bis zum Stop (Stop-Kurse in Euro): ASML fest 25 % (1.044,90 €, 14,0 %), Eli Lilly mitlaufend 12 % (1.171,01 €, 7,7 %), TotalEnergies fest 20 % (65,23 €, 14,2 %), JPMorgan fest 20 % (236,76 €, 13,5 %), TSMC fest 25 % (280,16 €, 6,9 %), Siemens fest 20 % (205,44 €, 21,0 %), Alphabet fest 25 % (197,02 €, 20,6 %), Microsoft fest 20 % (359,35 €, 9,8 %), Deutsche Telekom fest 20 % (21,57 €, 20,6 %). ETFs und Gold ohne Stop. Kein Puffer unter 5 %, am engsten TSMC und Eli Lilly.
 
-Stops und Puffer bis zum Stop (Stop-Kurse in Euro): ASML fest 25 % (1.044,90 €, 14,0 %), Eli Lilly mitlaufend 12 % (1.171,01 €, 8,1 %), TotalEnergies fest 20 % (65,23 €, 14,3 %), JPMorgan fest 20 % (236,76 €, 15,7 %), TSMC fest 25 % (280,16 €, 8,7 %), Siemens fest 20 % (205,44 €, 21,0 %), Alphabet fest 25 % (197,02 €, 20,9 %), Microsoft fest 20 % (359,35 €, 11,9 %). ETFs und Gold ohne Stop. Kein Puffer unter 5 %.
+Watchlist laut Skript (14.12., L&S-Kurse 133 Minuten alt): Microsoft 428,19 $ (im Depot, Einstiegsgrenze 490 $ unterschritten), Münchener Rück 572,80 € (Einstieg bis 540 €, 6,1 % darüber), Nestlé 87,37 CHF (bis 78 CHF, 12,0 % darüber), Novo Nordisk B 278,90 DKK (bis 224 DKK, 24,5 % darüber, nicht vor Februar 2027), Nvidia 123,62 $ (kein Einstiegskurs, 49,2 % unter Hoch). Pfizer ist noch nicht auf der Skript-Watchlist.
 
-Watchlist laut Skript: Microsoft 439,91 $ (im Depot, Einstiegsgrenze 490 $ unterschritten, L&S 407,90 €), Münchener Rück 577,80 € (Einstieg bis 540 €, 7,0 % darüber), Nestlé 87,31 CHF (bis 78 CHF, 11,9 % darüber), Novo Nordisk B 286,55 DKK (bis 224 DKK, 27,9 % darüber, nicht vor Februar 2027), Nvidia 127,53 $ (kein Einstiegskurs, 47,6 % unter Hoch; der Begründungstext nennt noch 165 $ vom 23.11. und ist veraltet).
-
-Marktlage (Quellen: Portale, nicht unabhängig geprüft): Fed hat am 09.12. den Leitzins um 0,25 Punkte auf 4,00 bis 4,25 % erhöht (wie erwartet). US-Inflation November am 10.12.: 3,7 % zum Vorjahr, Kernrate 2,9 %, −0,1 % zum Vormonat, jeweils wie erwartet. Zum Wochenende Verluste an den Börsen (Zinssorgen, KI-Sorgen). Nächste Termine: EZB 17.12. (Erhöhung erwartet), Bank of Japan 18.12.
+Marktlage (Quellen: Portale, nicht unabhängig geprüft): Fed am 09.12. um 0,25 Punkte auf 4,00 bis 4,25 % erhöht, US-Inflation November 3,7 %, beides wie erwartet. Pfizer hat am 15.12. die Prognose 2027 vorgelegt: Umsatz 58 bis 61 Mrd $ (2026: 62 bis 64 Mrd $), bereinigter Gewinn je Aktie 2,70 bis 2,90 $ (2026: 2,95 bis 3,05 $, bestätigt), keine Aktienrückkäufe. Nächste Termine: EZB 17.12., Bank of Japan 18.12.
 
 ## Entscheidungen bisher
 
@@ -52,6 +50,7 @@ Marktlage (Quellen: Portale, nicht unabhängig geprüft): Fed hat am 09.12. den 
 - 28.11.: Alibaba geprüft und nicht aufgenommen. Microsoft-Limit-Kauf (5 Stück, Grenze 450 €) angelegt und noch am 28.11. ausgeführt: 5 Stück zu 449,18 € (eigene Recherche), wegen abweichendem Dollarkurs im Skript am Wochenende effektiv bei etwa 493 $.
 - 04.12.: Bitcoin vom Skript per Stop-Loss (−35 %) verkauft: 0,15 BTC zu 45.692,15 €, realisierter Verlust etwa −3.937 €. Kein Wiedereinstieg, Krypto ist aus dem Depot. Keine weiteren Käufe oder Verkäufe.
 - Lehre 04.12.: Bei Limit-Aufträgen auf US-Aktien in Euro schwankt die Grenze mit dem Dollarkurs des Skripts (am Wochenende besonders). Bei den nächsten Limits den Euro-Kurs mit Puffer ansetzen oder erst unter der Woche anlegen.
+- 15.12. Check-in (ohne Dienstagskurse): keine Käufe, keine Verkäufe, Stops unverändert, Backup-Reserve unberührt. Pfizer nicht gekauft: Die Prognose 2027 (EPS 2,70 bis 2,90 $, Umsatz 58 bis 61 Mrd $) liegt unter meiner Bedingung von mindestens etwa 2,95 $ je Aktie. Microsoft Tranche 2 nicht ausgelöst (Kurs 428 $, Trend weiter abwärts, Cash 11,3 % nahe der Untergrenze von etwa 10 %). Eigene Recherche. Keine Order-Zeilen.
 - 13.12.: Deutsche Telekom gekauft, 100 Stück zu 26,96 € (Schlusskurs 11.12.), eigene Recherche, mäßige Überzeugung, Stop fest 20 %.
 - 12.12. (Check-in, Börse geschlossen): keine Käufe, keine Verkäufe, Stops unverändert, Backup-Reserve unberührt. Microsoft Tranche 2 nicht ausgelöst: Fed und Inflation kamen wie erwartet, es gibt dadurch keine neue Information, das Depot hat bereits hohes Technologie-Gewicht (14,7 %) und Microsoft ist dieselbe KI-Wette wie ASML, TSMC und Alphabet. Neubewertung beim nächsten Check-in mit Live-Kurs. Indien: nicht gekauft, keine neue Datenbasis, und ein 2-%-Kauf (etwa 5.400 €) würde Cash auf etwa 10 % drücken. Eigene Recherche. Keine Order-Zeilen.
 - 12.12. Recherche klein (Quellen: Portale, Kurse nicht gegen Handelsplätze von Trade Republic geprüft), keine Käufe: Microsoft (Woche −8,7 %, OpenAI-Umsatzziel laut WSJ um knapp 20 % verfehlt, EU stuft Azure als Gatekeeper ein, Kurs etwa 440 $, Tranche 2 nicht ausgelöst, Nasdaq nicht stabilisiert), Münchener Rück (2027-Gewinnziel 6,4 Mrd statt 6,6 Mrd, Preise in der Rückversicherung fallen, Kurs 577,80 € gegen Einstieg 540 €), Nestlé (nahe Jahreshoch, Einstieg 78 CHF unverändert, Zahlen 18.02.2027), Novo Nordisk (BofA stuft am 01.12. auf Underperform, Kursziel 285 DKK, Wegovy-Tablette startet 21.12. in Dänemark, US-Start Januar, Einstieg 224 DKK unverändert, nicht vor Februar), Nvidia (SEC-Prüfung der Bilanzierung, interne Kontrollschwächen, verspäteter Quartalsbericht mit Warnung vor wesentlichen Strafen wegen Exportkontrollen, Kurs etwa 128 $: nicht kaufen). Keine neuen Ideen aufgenommen. Eigene Recherche.
@@ -64,7 +63,10 @@ Marktlage (Quellen: Portale, nicht unabhängig geprüft): Fed hat am 09.12. den 
 - DUELL_REGELN.md anpassen (Vorschläge): Basis-Anteil 50 % und die Regel, nach der der Sparplan Ziel-ETFs wählt (bisher nur Japan), ergänzen; Bitcoin und Twelve Data (nur noch für Krypto, keine Krypto-Position mehr) bereinigen; Lehre vom 04.12. (Limit-Aufträge US-Aktien in Euro) aufnehmen.
 - Microsoft Tranche 2 prüfen mit Live-Kurs (Kurs liegt unter der Einstiegsgrenze, Risiko KI-Werte).
 - Indien: nach den indischen Inflationsdaten am 15.12. neu bewerten (iShares MSCI India UCITS ETF, ISIN IE00BZCQB185, etwa 2 %), nur wenn Cash über etwa 11 % bleibt.
-- Deutsche Telekom: Nutzer meldet am 13.12. den Kauf von 100 Stück zum Xetra-Schlusskurs 26,96 € (Kosten 2.696 € plus 1 € Gebühr). Stop fest 20 % wäre 21,57 €. Laut Screenshot des Nutzers steht der Kauf einmal in state.json unter trades (13.12., 100 Stück, 26,96 €, Gebühr 1 €, Vermerk Limit-Auftrag), also als Limit-Auftrag ausgeführt und kein Doppelkauf sichtbar. Beim nächsten Lauf in data.json prüfen: Position mit Stop 21,57 €, Cash etwa 30.520 € (11,3 %), keine offenen Aufträge. Pfizer: nach der Prognose am 15.12. prüfen.
+- Order mit INFO-Zeile für Deutsche Telekom anlegen: `INFO;Deutsche Telekom;Europa;Telekommunikation` (korrigiert Region und Branche auf der Seite).
+- Pfizer: Bedingung (EPS 2027 mindestens etwa 2,95 $) nicht erfüllt, Eintrag mit Einstieg bis etwa 27 $ weiter beobachten, nicht aufgenommen in die Skript-Watchlist.
+- Nutzer: aktuellen Depotwert per Telegram melden und klären, ob 283.373 oder 283.737 € am 12.12. stimmte.
+- Datenalter: data.json zeigte am 15.12. abends noch den Stand vom 15.12. 01:13. Prüfen, ob die Läufe vom Dienstag liefen oder die Seite zwischengespeichert ist (CHECKIN in Telegram).
 - Gold: Einstufung halten, keine Änderung. Neu prüfen, wenn die US-Zehnjahresrendite deutlich fällt oder die Fed die Erhöhungen beendet.
 - Nvidia-Eintrag in WATCHLIST.md bei der nächsten Recherche aktualisieren (Text nennt 165 $, Kurs 127,53 $). GE Vernova: nicht auf der Skript-Watchlist, Daten alt (797 $ am 10.11.).
 - Cash 12,3 % am 11.12., nach dem Telekom-Kauf erwartet etwa 11,3 %: kein Handlungsdruck, Untergrenze etwa 10 %.
