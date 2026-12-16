@@ -1,6 +1,6 @@
 {
- "updated": "15.12.2026 21:35 Uhr",
- "value": 265546.9,
+ "updated": "16.12.2026 02:50 Uhr",
+ "value": 265319.14,
  "cash": 30520.78,
  "reserve": 30000,
  "rate": 365,
@@ -256,6 +256,12 @@
    "value": 265546.9,
    "idx": 93.72,
    "bench": 95.94
+  },
+  {
+   "date": "2026-12-16",
+   "value": 265319.14,
+   "idx": 93.64,
+   "bench": 95.94
   }
  ],
  "user": [
@@ -473,17 +479,17 @@
    "ticker": "LLY",
    "qty": 19,
    "buy": 1143.57,
-   "price": 1255.55,
-   "pct": 9.79,
-   "value": 23855.45,
+   "price": 1251.81,
+   "pct": 9.47,
+   "value": 23784.37,
    "stop": 0.12,
-   "gain": 2127.62,
+   "gain": 2056.54,
    "region": "USA",
    "sector": "Gesundheit",
    "origin": "eigene Recherche",
    "trail": true,
    "stop_price": 1171.01,
-   "stop_dist": 6.7,
+   "stop_dist": 6.5,
    "weight": 9.0
   },
   {
@@ -509,17 +515,17 @@
    "ticker": "JPM",
    "qty": 40,
    "buy": 295.95,
-   "price": 271.75,
-   "pct": -8.18,
-   "value": 10869.91,
+   "price": 269.79,
+   "pct": -8.84,
+   "value": 10791.64,
    "stop": 0.2,
-   "gain": -968.09,
+   "gain": -1046.36,
    "region": "USA",
    "sector": "Finanzen",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 236.76,
-   "stop_dist": 12.9,
+   "stop_dist": 12.2,
    "weight": 4.1
   },
   {
@@ -527,18 +533,18 @@
    "ticker": "TSM",
    "qty": 30,
    "buy": 373.54,
-   "price": 296.75,
-   "pct": -20.56,
-   "value": 8902.52,
+   "price": 294.87,
+   "pct": -21.06,
+   "value": 8846.22,
    "stop": 0.25,
-   "gain": -2303.68,
+   "gain": -2359.98,
    "region": "Asien",
    "sector": "Technologie",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 280.16,
-   "stop_dist": 5.6,
-   "weight": 3.4
+   "stop_dist": 5.0,
+   "weight": 3.3
   },
   {
    "name": "Siemens",
@@ -563,17 +569,17 @@
    "ticker": "GOOGL",
    "qty": 22,
    "buy": 262.7,
-   "price": 244.61,
-   "pct": -6.89,
-   "value": 5381.42,
+   "price": 243.93,
+   "pct": -7.15,
+   "value": 5366.41,
    "stop": 0.25,
-   "gain": -397.98,
+   "gain": -412.99,
    "region": "USA",
    "sector": "Technologie",
    "origin": "durch Nutzerthema angestoßen",
    "trail": false,
    "stop_price": 197.02,
-   "stop_dist": 19.5,
+   "stop_dist": 19.2,
    "weight": 2.0
   },
   {
@@ -599,17 +605,17 @@
    "ticker": "MSFT",
    "qty": 5.0,
    "buy": 449.1835,
-   "price": 393.72,
-   "pct": -12.35,
-   "value": 1968.59,
+   "price": 392.3,
+   "pct": -12.66,
+   "value": 1961.49,
    "stop": 0.2,
-   "gain": -277.32,
+   "gain": -284.43,
    "region": "USA",
    "sector": "Technologie",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 359.35,
-   "stop_dist": 8.7,
+   "stop_dist": 8.4,
    "weight": 0.7
   },
   {
@@ -919,10 +925,10 @@
   "rule": "Basis"
  },
  "risk": {
-  "n": 42,
+  "n": 43,
   "mdd": -8.95,
   "mdd_b": -7.19,
-  "vol": 21.1,
+  "vol": 20.8,
   "beta": 0.98
  },
  "alloc": {
@@ -933,7 +939,7 @@
    "Global": 8.5,
    "Europa": 20.7,
    "USA": 15.8,
-   "Asien": 3.4,
+   "Asien": 3.3,
    "Japan": 3.4,
    "Sonstige": 1.0
   },
@@ -941,7 +947,7 @@
    "Cash": 11.5,
    "ETF breit": 39.1,
    "Gold": 8.5,
-   "Technologie": 14.7,
+   "Technologie": 14.6,
    "Gesundheit": 9.0,
    "Energie": 7.8,
    "Finanzen": 4.1,
@@ -958,12 +964,12 @@
    "ccy": "USD",
    "entry": 490.0,
    "entry_note": "Tranche 1 gekauft. Tranche 2 (etwa 1 % des Depots) erst bei stabilem Nasdaq und mit Live-Kurs, nicht aus der Backup-Reserve",
-   "to_entry": -13.4,
-   "price": 424.15,
-   "day": -1.31,
-   "below_high": -24.1,
-   "ls_eur": 393.98,
-   "ls_age": 1
+   "to_entry": -13.8,
+   "price": 422.28,
+   "day": -1.75,
+   "below_high": -24.5,
+   "ls_eur": 393.15,
+   "ls_age": 230
   },
   {
    "ticker": "NVDA",
@@ -974,11 +980,11 @@
    "entry": null,
    "entry_note": "Kein Kauf, neu bewerten wenn die Untersuchungen abgeschlossen und Strafen bezifferbar sind",
    "to_entry": null,
-   "price": 120.07,
-   "day": -3.01,
-   "below_high": -50.7,
-   "ls_eur": 111.42,
-   "ls_age": 6
+   "price": 119.22,
+   "day": -3.69,
+   "below_high": -51.0,
+   "ls_eur": 110.81,
+   "ls_age": 231
   },
   {
    "ticker": "NOVO-B.CO",
@@ -993,7 +999,7 @@
    "day": -1.63,
    "below_high": -33.1,
    "ls_eur": 37.11,
-   "ls_age": 2
+   "ls_age": 230
   },
   {
    "ticker": "MUV2.DE",
@@ -1007,8 +1013,8 @@
    "price": 572.2,
    "day": -0.28,
    "below_high": -5.1,
-   "ls_eur": 574.0,
-   "ls_age": 8
+   "ls_eur": 571.5,
+   "ls_age": 230
   },
   {
    "ticker": "NESN.SW",
@@ -1022,8 +1028,8 @@
    "price": 87.69,
    "day": 0.17,
    "below_high": -1.5,
-   "ls_eur": 93.31,
-   "ls_age": 3
+   "ls_eur": 93.03,
+   "ls_age": 230
   }
  ],
  "origin": [
@@ -1031,28 +1037,18 @@
    "name": "eigene Recherche",
    "n": 12,
    "cost": 243060,
-   "gain": -13415.63,
-   "pct": -5.52
+   "gain": -13628.39,
+   "pct": -5.61
   },
   {
    "name": "durch Nutzerthema angestoßen",
    "n": 1,
    "cost": 5779,
-   "gain": -397.98,
-   "pct": -6.89
+   "gain": -412.99,
+   "pct": -7.15
   }
  ],
  "intraday": [
-  {
-   "t": "2026-12-08 07:11",
-   "v": 96.82,
-   "b": 98.58
-  },
-  {
-   "t": "2026-12-08 19:54",
-   "v": 96.71,
-   "b": 98.46
-  },
   {
    "t": "2026-12-09 04:59",
    "v": 96.68,
@@ -1096,6 +1092,11 @@
   {
    "t": "2026-12-15 21:35",
    "v": 93.72,
+   "b": 95.94
+  },
+  {
+   "t": "2026-12-16 02:49",
+   "v": 93.64,
    "b": 95.94
   }
  ],
