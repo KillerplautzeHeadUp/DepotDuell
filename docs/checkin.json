@@ -1,9 +1,9 @@
 {
- "updated": "17.12.2026 19:00 Uhr",
- "value": 272594.08,
+ "updated": "17.12.2026 22:55 Uhr",
+ "value": 272672.34,
  "cash": 30520.78,
  "cash_pct": 11.2,
- "claude_idx": 96.2,
+ "claude_idx": 96.23,
  "bench_idx": 98.55,
  "user": {
   "date": "2026-12-12",
@@ -68,11 +68,11 @@
   },
   {
    "name": "Eli Lilly",
-   "price": 1234.27,
-   "pct": 7.93,
+   "price": 1235.03,
+   "pct": 8.0,
    "weight": 8.6,
    "stop_price": 1171.01,
-   "stop_dist": 5.1,
+   "stop_dist": 5.2,
    "trail": true
   },
   {
@@ -86,20 +86,20 @@
   },
   {
    "name": "JPMorgan Chase",
-   "price": 280.91,
-   "pct": -5.08,
+   "price": 280.47,
+   "pct": -5.23,
    "weight": 4.1,
    "stop_price": 236.76,
-   "stop_dist": 15.7,
+   "stop_dist": 15.6,
    "trail": false
   },
   {
    "name": "TSMC",
-   "price": 331.09,
-   "pct": -11.36,
-   "weight": 3.6,
+   "price": 332.82,
+   "pct": -10.9,
+   "weight": 3.7,
    "stop_price": 280.16,
-   "stop_dist": 15.4,
+   "stop_dist": 15.8,
    "trail": false
   },
   {
@@ -113,11 +113,11 @@
   },
   {
    "name": "Alphabet (Klasse A)",
-   "price": 259.27,
-   "pct": -1.31,
+   "price": 260.91,
+   "pct": -0.68,
    "weight": 2.1,
    "stop_price": 197.02,
-   "stop_dist": 24.0,
+   "stop_dist": 24.5,
    "trail": false
   },
   {
@@ -131,11 +131,11 @@
   },
   {
    "name": "Microsoft",
-   "price": 410.69,
-   "pct": -8.57,
+   "price": 409.38,
+   "pct": -8.86,
    "weight": 0.8,
    "stop_price": 359.35,
-   "stop_dist": 12.5,
+   "stop_dist": 12.2,
    "trail": false
   },
   {
@@ -206,10 +206,10 @@
    "ccy": "USD",
    "entry": 490.0,
    "entry_note": "Tranche 1 gekauft. Tranche 2 (etwa 1 % des Depots) erst bei stabilem Nasdaq und mit Live-Kurs, nicht aus der Backup-Reserve",
-   "to_entry": -10.1,
-   "price": 440.35,
-   "day": 3.85,
-   "below_high": -21.2,
+   "to_entry": -10.4,
+   "price": 439.2,
+   "day": 3.58,
+   "below_high": -21.5,
    "ls_eur": 410.95,
    "ls_age": 4
   },
@@ -222,11 +222,11 @@
    "entry": null,
    "entry_note": "Kein Kauf, neu bewerten wenn die Untersuchungen abgeschlossen und Strafen bezifferbar sind",
    "to_entry": null,
-   "price": 136.58,
-   "day": 9.35,
-   "below_high": -43.9,
-   "ls_eur": 127.03,
-   "ls_age": 6
+   "price": 137.77,
+   "day": 10.3,
+   "below_high": -43.4,
+   "ls_eur": 127.15,
+   "ls_age": 5
   },
   {
    "ticker": "NOVO-B.CO",
@@ -240,8 +240,8 @@
    "price": 279.2,
    "day": 0.43,
    "below_high": -31.9,
-   "ls_eur": 37.41,
-   "ls_age": 3
+   "ls_eur": 37.4,
+   "ls_age": 7
   },
   {
    "ticker": "MUV2.DE",
@@ -255,8 +255,8 @@
    "price": 568.6,
    "day": -0.42,
    "below_high": -5.7,
-   "ls_eur": 571.6,
-   "ls_age": 347
+   "ls_eur": 569.1,
+   "ls_age": 8
   },
   {
    "ticker": "NESN.SW",
@@ -270,8 +270,8 @@
    "price": 84.5,
    "day": -2.39,
    "below_high": -5.1,
-   "ls_eur": 91.01,
-   "ls_age": 3
+   "ls_eur": 91.07,
+   "ls_age": 10
   }
  ]
 }
