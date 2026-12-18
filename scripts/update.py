@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Taegliches Update des Depot-Duells: Kurse holen, bewerten, Stop-Loss pruefen, Daten schreiben."""
-import json, os, sys, datetime as dt, urllib.request, urllib.parse
+import json, os, re, sys, datetime as dt, urllib.request, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common
 
@@ -108,7 +108,7 @@ def td_price(symbol):
     if os.environ.get("FAKE"):
         return json.loads(os.environ.get("FAKE_TD", "{}")).get(symbol)
     key = (os.environ.get("TWELVE_DATA_KEY") or "").strip()
-    if not key:
+    if not key or not symbol:
         return None
     try:
         v = float(_get_json("https://api.twelvedata.com/price?" + urllib.parse.urlencode({"symbol": symbol, "apikey": key}))["price"])
@@ -152,6 +152,78 @@ def second_source(st, px, fx, warn, ds):
             notify(f"KURSABWEICHUNG {p['name']}: Yahoo {(ylast / fx if usd else ylast):.2f} EUR, Zweitquelle {alt:.2f} EUR ({dev * 100:+.1f} %, Zweitkurs {age} Min. alt). Bitte pruefen.")
     if cache != before:
         save(cache, "data", "ls_ids.json")
+
+def fremd_update(st, px, fx, cache, ds, warn):
+    """Bewertet die Fremdpositionen (Depotuebertrag des Nutzers). Sie gehen nie in Depotwert, Index, Cash oder Gewichte ein.
+    Krypto: Yahoo, sonst Twelve Data. Anleihen: Lang & Schwarz (nur wenn plausibel in Prozent), sonst letzter bzw. manueller Kurs."""
+    items, rows, tot, tb, keep = common.fremd_ensure(st), [], 0.0, 0.0, []
+    for it in items:
+        if it.get("maturity") and ds[:7] > it["maturity"]:  # Laufzeit abgelaufen: aus der Liste nehmen (kein Cash, kein Index)
+            st["fremd_closed"].append({**it, "closed": ds, "reason": "Laufzeit abgelaufen"})
+            notify(f"FREMDPOSITION abgelaufen: {it['name']} (Laufzeit {it['maturity']}). Aus der Liste genommen, ohne Einfluss auf Depotwert und Index.")
+            continue
+        keep.append(it)
+        price = src = None
+        if it["kind"] == "crypto":
+            y = px.get(it.get("ticker"), (None, None))[0]
+            if y:
+                price, src = y, "Yahoo"
+            else:
+                t = td_price(it.get("td"))
+                if t:
+                    price, src = t, "Twelve Data"
+        elif it.get("ls") and it.get("isin"):
+            r = ls_price(it["isin"], cache)
+            if r and 50 <= r[0] <= 150:  # Anleihekurs in Prozent, alles andere ist unplausibel
+                price, src = r[0], f"Lang & Schwarz ({r[1]} Min.)"
+        if price is not None:
+            it["price"], it["price_src"], it["price_date"] = round(price, 4), src.split(" (")[0], ds
+        else:
+            price = it.get("price") or it["ref_price"]
+            src = "letzter Kurs (" + it.get("price_src", "Übertragskurs") + ", " + it.get("price_date", it["since"]) + ")"
+            if it["kind"] == "crypto":
+                warn.append(f"Fremdposition {it['name']}: kein aktueller Kurs, letzter Kurs genutzt.")
+        if it.get("ccy") == "USD" and not it.get("ref_fx"):
+            it["ref_fx"] = round(fx, 5)  # Dollarkurs zum Zeitpunkt der Uebernahme
+        val = round(common.fremd_value(it, price, fx), 2)
+        it["value"] = val
+        tot += val; tb += it["basis"]
+        rows.append({"name": it["name"], "kind": it["kind"], "isin": it.get("isin"), "wkn": it.get("wkn"), "ccy": it.get("ccy"),
+                     "qty": it["qty"], "basis": it["basis"], "price": round(price, 4 if it["kind"] == "crypto" and price < 10 else 2),
+                     "unit": "%" if it["kind"] == "bond" else "EUR", "src": src, "value": val,
+                     "gain": round(val - it["basis"], 2), "pct": round((val / it["basis"] - 1) * 100, 2),
+                     "coupon": it.get("coupon"), "maturity": it.get("maturity"), "since": it["since"], "note": it.get("note", "")})
+    st["fremd"] = keep
+    return {"items": rows, "value": round(tot, 2), "basis": round(tb, 2)}
+
+def _fremd_total(st):
+    """Letzter bekannter Wert aller Fremdpositionen (Einstand, solange noch nie bewertet)."""
+    return round(sum(x.get("value", x["basis"]) for x in common.fremd_ensure(st)), 2)
+
+def set_fremd_price(name, price):
+    """Telegram: FREMD KURS Name 103,4 (Kurs in Prozent bei Anleihen, in EUR bei Krypto)."""
+    st = load("data", "state.json")
+    common.fremd_ensure(st)
+    it = common.fremd_find(st, name)
+    if it is None:
+        notify("Fremdposition nicht eindeutig gefunden: " + name + ". Vorhanden: " + ", ".join(x["name"] for x in st["fremd"]))
+        return
+    it["price"], it["price_src"], it["price_date"] = price, "manuell", dt.date.today().isoformat()
+    save(st, "data", "state.json")
+    notify(f"Fremdposition {it['name']}: Kurs manuell auf {price:g} {'%' if it['kind'] == 'bond' else 'EUR'} gesetzt (gilt, bis ein Lauf eine Quelle findet).")
+
+def remove_fremd(name):
+    """Telegram: FREMD ENTFERNEN Name (Verkauf auf Anweisung des Nutzers, ohne Einfluss auf Cash und Index)."""
+    st = load("data", "state.json")
+    common.fremd_ensure(st)
+    it = common.fremd_find(st, name)
+    if it is None:
+        notify("Fremdposition nicht eindeutig gefunden: " + name + ". Vorhanden: " + ", ".join(x["name"] for x in st["fremd"]))
+        return
+    st["fremd"].remove(it)
+    st["fremd_closed"].append({**it, "closed": dt.date.today().isoformat(), "reason": "auf Anweisung des Nutzers"})
+    save(st, "data", "state.json")
+    notify(f"Fremdposition {it['name']} entfernt (auf deine Anweisung), ohne Einfluss auf Cash und Index.")
 
 def _today():
     return dt.date.fromisoformat(os.environ["FAKE_TODAY"]) if os.environ.get("FAKE_TODAY") else dt.date.today()
@@ -219,8 +291,8 @@ def set_stop(name, share, trail):
 
 def process_telegram():
     """Liest Nachrichten deines Bots (nur von deiner Chat-ID).
-    DEPOT <Wert> [EINZAHLUNG <Betrag>], SPARPLAN <Betrag|AUS>, CHECKIN, PRIVAT AN|AUS,
-    MITLAUFEND;Name;Anteil, FEST;Name;Anteil."""
+    DEPOT <Gesamtwert> [EINZAHLUNG <Betrag>] [AKTIEN], SPARPLAN <Betrag|AUS>, CHECKIN, WATCHLIST, PRIVAT AN|AUS,
+    MITLAUFEND;Name;Anteil, FEST;Name;Anteil, FREMD KURS Name Kurs, FREMD ENTFERNEN Name."""
     global WANT_CHECKIN, WANT_WATCH
     tok = (os.environ.get("TELEGRAM_TOKEN") or "").strip()
     chat = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
@@ -250,6 +322,19 @@ def process_telegram():
         if str(m.get("chat", {}).get("id")) != chat:
             continue
         raw = (m.get("text") or "").strip()
+        if raw.upper().startswith("FREMD"):
+            try:
+                k = re.match(r"(?i)FREMD\s+KURS\s+(.+?)\s+([\d.,]+)\s*$", raw)
+                e = re.match(r"(?i)FREMD\s+ENTFERNEN\s+(.+?)\s*$", raw)
+                if k:
+                    set_fremd_price(k.group(1), float(k.group(2).replace(",", ".")))
+                elif e:
+                    remove_fremd(e.group(1))
+                else:
+                    raise ValueError
+            except Exception:
+                notify("Nicht verstanden. Schreibe z. B.: FREMD KURS Katjes 103,4   oder   FREMD ENTFERNEN Ethereum")
+            continue
         if raw.upper().startswith(("MITLAUFEND;", "FEST;")):
             try:
                 cmd, name, share = [x.strip() for x in raw.split(";")[:3]]
@@ -286,15 +371,22 @@ def process_telegram():
             val = float(w[w.index("DEPOT") + 1])
             dep = float(w[w.index("EINZAHLUNG") + 1]) if "EINZAHLUNG" in w else 0.0
         except Exception:
-            notify("Nicht verstanden. Schreibe z. B.: DEPOT 280650   oder   DEPOT 281015 EINZAHLUNG 365")
+            notify("Nicht verstanden. Schreibe z. B.: DEPOT 291250   oder   DEPOT 291500 EINZAHLUNG 365   (Gesamtwert, mit Krypto und Anleihen; nur Aktien: DEPOT 283849 AKTIEN)")
             continue
+        # Gesamtwert: Fremdpositionen (Krypto, Anleihen) werden abgezogen, sie zaehlen nicht im Duell.
+        try:
+            fr = 0.0 if "AKTIEN" in w else _fremd_total(load("data", "state.json"))
+        except Exception:
+            fr = 0.0
+        aktien = round(val - fr, 2)
         meta["deposits"] = round(meta["deposits"] + dep, 2)
-        idx = round((val - meta["deposits"]) / meta["start"] * 100, 2)
+        idx = round((aktien - meta["deposits"]) / meta["start"] * 100, 2)
         day = msg_date(m)  # Datum der Nachricht, nicht des Laufs
-        usr = [x for x in usr if x["date"] != day] + [{"date": day, "idx": idx, "value": round(val, 2),
-                                                        "deposits": meta["deposits"]}]
+        usr = [x for x in usr if x["date"] != day] + [{"date": day, "idx": idx, "value": aktien, "total": round(val, 2),
+                                                        "fremd": fr, "deposits": meta["deposits"]}]
         usr.sort(key=lambda x: x["date"])
-        notify(f"Dein Depot: Index {idx:.2f} ({idx - 100:+.2f} %) seit Start, bereinigt um {meta['deposits']:.2f} EUR Einzahlungen.")
+        notify(f"Dein Depot: Gesamt {de(val, 2)} EUR, davon Fremdpositionen {de(fr, 2)} EUR, Aktien {de(aktien, 2)} EUR. "
+               f"Index {idx:.2f} ({idx - 100:+.2f} %) seit Start, bereinigt um {meta['deposits']:.2f} EUR Einzahlungen.")
     save(usr, "data", "user.json")
     save(meta, "data", "user_meta.json")
     save({"offset": max(u["update_id"] for u in updates) + 1}, "data", "tg_offset.json")
@@ -373,11 +465,16 @@ def checkin_text(ck):
          f"Claude {sg(ck['claude_idx'] - 100)} %, Welt-ETF {sg(ck['bench_idx'] - 100)} %" +
          (f", Du {sg(u['idx'] - 100)} % ({u['date']})" if u else "")]
     if u and u.get("value") is not None:
-        L.append(f"Dein Depot {de(u['value'])} EUR, Einzahlungen {de(u['deposits'], 2)} EUR")
+        L.append(f"Dein Depot {de(u['value'])} EUR (nur Aktien, ETFs, Gold), Einzahlungen {de(u['deposits'], 2)} EUR")
     L.append("Positionen (Veraenderung, Puffer bis Stop):")
     for p in sorted(ck["positions"], key=lambda r: -r["weight"]):
         sd = "kein Stop" if p["stop_dist"] is None else f"Stop {p['stop_dist']:.1f} %" + (" mitlaufend" if p["trail"] else "")
         L.append(f"{p['name']} {p['pct']:+.1f} %, {sd}".replace(".", ","))
+    fr = ck.get("fremd")
+    if fr and fr.get("items"):
+        L.append(f"Fremdpositionen (nicht im Duell, nicht im Depotwert): {de(fr['value'])} EUR, Einstand {de(fr['basis'])} EUR")
+        for x in fr["items"]:
+            L.append(f"{x['name']} " + f"{x['pct']:+.1f}".replace(".", ",") + f" %, Kurs {de(x['price'], 2)} {x['unit']} ({x['src']})")
     if ck.get("watch"):
         L.append("Watchlist:")
         L += watch_text(ck)
@@ -430,8 +527,10 @@ def main():
     ds = today.isoformat()
     warn, fee = [], st["fee"]
 
+    common.fremd_ensure(st)
     tickers = {p["ticker"] for p in st["positions"] if p.get("ticker")}
     tickers |= {st["benchmark"]["ticker"], "EURUSD=X"} | set(st.get("watch", []))
+    tickers |= {x["ticker"] for x in st["fremd"] if x.get("ticker")}
     st.setdefault("orders", [])
     common.ensure(st)
     tickers |= {o["ticker"] for o in st["orders"] if o.get("ticker")}
@@ -600,7 +699,7 @@ def main():
         if last and prev and last / prev - 1 <= -0.10:
             notify(f"CHANCE pruefen: {t} {100*(last/prev-1):.1f} % an einem Tag. Backup-Reserve {st['reserve']} EUR steht bereit.")
 
-    value = round(st["cash"] + sum(r["value"] for r in rows), 2)
+    value = round(st["cash"] + sum(r["value"] for r in rows), 2)  # ohne Fremdpositionen
     for r in rows:
         r["weight"] = round(r["value"] / value * 100, 1)
 
@@ -679,6 +778,11 @@ def main():
     except Exception as e:
         print("Watchlist uebersprungen:", e)
         wrows = []
+    try:
+        fr = fremd_update(st, px, fx, wc, ds, warn)  # Fremdpositionen, getrennt vom Duell
+    except Exception as e:
+        print("Fremdpositionen uebersprungen:", e)
+        fr = {"items": [], "value": 0.0, "basis": 0.0}
     if wc != wc0:
         save(wc, "data", "ls_ids.json")
     out = {"updated": dt.datetime.now(__import__("zoneinfo").ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M Uhr"), "value": value,
@@ -686,14 +790,18 @@ def main():
            "series": hist, "user": pu, "user_meta": pm,  # Einzahlungen des Nutzers (bei PRIVAT AN nur Index)
            "positions": rows, "trades": st["trades"][::-1][:60],
            "deposits": st["deposits"], "orders": st["orders"], "tax_paid": st["tax"]["paid"], "core": st["core"], "risk": risk,
-           "alloc": {"region": reg, "sector": sec}, "watch": wrows, "origin": origin, "intraday": intr, "start": st["start_capital"], "warnings": warn}
+           "alloc": {"region": reg, "sector": sec}, "watch": wrows, "origin": origin, "intraday": intr, "start": st["start_capital"],
+           "fremd": fr, "warnings": warn}
     ck = {"updated": out["updated"], "value": value, "cash": out["cash"], "cash_pct": round(st["cash"] / value * 100, 1),
           "claude_idx": idx, "bench_idx": bench, "user": pu[-1] if pu else None, "user_meta": pm, "core": st["core"],
           "positions": [{"name": r["name"], "price": r["price"], "pct": r["pct"], "weight": r["weight"], "stop_price": r["stop_price"],
                          "stop_dist": r["stop_dist"], "trail": r["trail"]} for r in rows],
+          "fremd": {"value": fr["value"], "basis": fr["basis"],
+                    "items": [{"name": x["name"], "price": x["price"], "unit": x["unit"], "pct": x["pct"], "value": x["value"],
+                               "src": x["src"]} for x in fr["items"]]},
           "trades": st["trades"][::-1][:5], "orders": st["orders"], "warnings": warn, "watch": wrows}
     save(st, "data", "state.json"); save(hist, "data", "history.json"); save(out, "docs", "data.json"); save(ck, "docs", "checkin.json")
-    print(f"Fertig: Wert {value} EUR, Index {idx}, Benchmark {bench}, Warnungen: {len(warn)}")
+    print(f"Fertig: Wert {value} EUR, Index {idx}, Benchmark {bench}, Fremdpositionen {fr['value']} EUR, Warnungen: {len(warn)}")
     flush_checkin()
 
 if __name__ == "__main__":

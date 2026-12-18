@@ -1,7 +1,47 @@
-"""Gemeinsame Hilfen: Steuer-Naeherung (deutsches Privatdepot) und Spreads."""
+"""Gemeinsame Hilfen: Steuer-Naeherung (deutsches Privatdepot), Spreads und Fremdpositionen."""
+import copy
 import datetime as dt
 
 RATE = 0.26375  # 25 % Abgeltungsteuer + 5,5 % Soli, ohne Kirchensteuer
+
+# Fremdpositionen: Vorgaben des Nutzers (Depotuebertrag vom 16.12.2026). Sie zaehlen nie in Depotwert, Index,
+# Cash-Quote oder Gewichte und werden nur auf Anweisung des Nutzers oder bei Laufzeitende entfernt.
+# Anleihen: Wert = Uebertragswert (basis) * aktueller Kurs / Uebertragskurs (bei USD zusaetzlich Dollarkurs-Veraenderung).
+FREMD_SEED = [
+    {"name": "Bitcoin", "kind": "crypto", "ticker": "BTC-EUR", "td": "BTC/EUR", "ccy": "EUR", "qty": 0.0132,
+     "basis": 555.35, "ref_price": 42065.0, "since": "2026-12-16", "note": "Depotuebertrag"},
+    {"name": "Ethereum", "kind": "crypto", "ticker": "ETH-EUR", "td": "ETH/EUR", "ccy": "EUR", "qty": 0.533309,
+     "basis": 735.0, "ref_price": 1377.0, "since": "2026-12-16", "note": "Depotuebertrag"},
+    {"name": "Katjes International 6,75 % 2028", "kind": "bond", "isin": "NO0012888769", "wkn": "A30V78", "ccy": "EUR",
+     "qty": 3765.55, "basis": 3918.29, "ref_price": 103.20, "ls": True, "coupon": 6.75, "maturity": "2028-09",
+     "since": "2026-12-16", "note": "Depotuebertrag, Nennwert in EUR"},
+    {"name": "BMW 4,75 % 2028 (USD)", "kind": "bond", "isin": "USU09513KJ76", "wkn": "A4D8V0", "ccy": "USD",
+     "qty": 2304.77, "basis": 2192.36, "ref_price": 99.7, "ls": False, "coupon": 4.75, "maturity": "2028-03",
+     "since": "2026-12-16", "note": "Depotuebertrag, Nennwert als EUR-Gegenwert, Kurs manuell, Dollarkurs live"},
+]
+
+def fremd_ensure(st):
+    """Legt die Fremdpositionen beim ersten Lauf an (Depotuebertrag), danach unveraendert."""
+    if "fremd" not in st:
+        st["fremd"] = copy.deepcopy(FREMD_SEED)
+    st.setdefault("fremd_closed", [])
+    return st["fremd"]
+
+def fremd_value(it, price, fx):
+    """Wert einer Fremdposition in EUR."""
+    if it["kind"] == "crypto":
+        return it["qty"] * price
+    v = it["basis"] * price / it["ref_price"]
+    if it.get("ccy") == "USD":
+        v *= (it.get("ref_fx") or fx) / fx
+    return v
+
+def fremd_find(st, name):
+    """Sucht eine Fremdposition (Gross-/Kleinschreibung egal, auch Teil des Namens). None, wenn nicht eindeutig."""
+    n = name.strip().lower()
+    hit = [x for x in st.get("fremd", []) if x["name"].lower() == n] or \
+          [x for x in st.get("fremd", []) if n in x["name"].lower()]
+    return hit[0] if len(hit) == 1 else None
 
 def cls_of(name):
     n = name.lower()
@@ -51,7 +91,8 @@ META = {  # Region, Branche (breite ETFs zaehlen als eigene Gruppe)
     "iShares Core MSCI Japan IMI": ("Japan", "ETF breit"), "Xetra-Gold": ("Global", "Gold"), "Bitcoin": ("Global", "Krypto"),
     "ASML": ("Europa", "Technologie"), "TSMC": ("Asien", "Technologie"), "Alphabet (Klasse A)": ("USA", "Technologie"),
     "Eli Lilly": ("USA", "Gesundheit"), "JPMorgan Chase": ("USA", "Finanzen"), "TotalEnergies": ("Europa", "Energie"),
-    "Siemens": ("Europa", "Industrie"),
+    "Siemens": ("Europa", "Industrie"), "Deutsche Telekom": ("Europa", "Telekommunikation"),
+    "Microsoft": ("USA", "Technologie"),
 }
 
 def meta(p):
