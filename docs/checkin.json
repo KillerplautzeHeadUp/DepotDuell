@@ -1,9 +1,9 @@
 {
- "updated": "18.12.2026 18:16 Uhr",
- "value": 275525.2,
+ "updated": "18.12.2026 22:15 Uhr",
+ "value": 275563.6,
  "cash": 30703.28,
  "cash_pct": 11.1,
- "claude_idx": 97.11,
+ "claude_idx": 97.12,
  "bench_idx": 100.44,
  "user": {
   "date": "2026-12-18",
@@ -68,11 +68,11 @@
   },
   {
    "name": "Eli Lilly",
-   "price": 1226.51,
-   "pct": 7.25,
+   "price": 1232.16,
+   "pct": 7.75,
    "weight": 8.5,
    "stop_price": 1171.01,
-   "stop_dist": 4.5,
+   "stop_dist": 5.0,
    "trail": true
   },
   {
@@ -86,20 +86,20 @@
   },
   {
    "name": "JPMorgan Chase",
-   "price": 286.6,
-   "pct": -3.16,
-   "weight": 4.2,
+   "price": 285.06,
+   "pct": -3.68,
+   "weight": 4.1,
    "stop_price": 236.76,
-   "stop_dist": 17.4,
+   "stop_dist": 16.9,
    "trail": false
   },
   {
    "name": "TSMC",
-   "price": 334.23,
-   "pct": -10.52,
+   "price": 332.69,
+   "pct": -10.94,
    "weight": 3.6,
    "stop_price": 280.16,
-   "stop_dist": 16.2,
+   "stop_dist": 15.8,
    "trail": false
   },
   {
@@ -113,11 +113,11 @@
   },
   {
    "name": "Alphabet (Klasse A)",
-   "price": 263.68,
-   "pct": 0.37,
+   "price": 264.69,
+   "pct": 0.76,
    "weight": 2.1,
    "stop_price": 197.02,
-   "stop_dist": 25.3,
+   "stop_dist": 25.6,
    "trail": false
   },
   {
@@ -131,11 +131,11 @@
   },
   {
    "name": "Microsoft",
-   "price": 420.36,
-   "pct": -6.42,
+   "price": 423.66,
+   "pct": -5.68,
    "weight": 0.8,
    "stop_price": 359.35,
-   "stop_dist": 14.5,
+   "stop_dist": 15.2,
    "trail": false
   },
   {
@@ -206,12 +206,12 @@
    "ccy": "USD",
    "entry": 490.0,
    "entry_note": "Tranche 1 gekauft. Tranche 2 (etwa 1 % des Depots) erst bei stabilem Nasdaq und mit Live-Kurs, nicht aus der Backup-Reserve",
-   "to_entry": -8.3,
-   "price": 449.24,
-   "day": 1.91,
-   "below_high": -19.7,
-   "ls_eur": 420.3,
-   "ls_age": 3
+   "to_entry": -7.7,
+   "price": 452.15,
+   "day": 2.57,
+   "below_high": -19.1,
+   "ls_eur": 423.3,
+   "ls_age": 5
   },
   {
    "ticker": "NVDA",
@@ -222,11 +222,11 @@
    "entry": null,
    "entry_note": "Kein Kauf, neu bewerten wenn die Untersuchungen abgeschlossen und Strafen bezifferbar sind",
    "to_entry": null,
-   "price": 139.02,
-   "day": 3.46,
-   "below_high": -42.9,
-   "ls_eur": 130.12,
-   "ls_age": 2
+   "price": 141.22,
+   "day": 5.1,
+   "below_high": -42.0,
+   "ls_eur": 132.01,
+   "ls_age": 11
   },
   {
    "ticker": "NOVO-B.CO",
@@ -241,7 +241,7 @@
    "day": -2.24,
    "below_high": -33.4,
    "ls_eur": 36.41,
-   "ls_age": 3
+   "ls_age": 242
   },
   {
    "ticker": "MUV2.DE",
@@ -255,8 +255,8 @@
    "price": 578.2,
    "day": 1.62,
    "below_high": -4.1,
-   "ls_eur": 576.9,
-   "ls_age": 4
+   "ls_eur": 576.4,
+   "ls_age": 153
   },
   {
    "ticker": "NESN.SW",
@@ -270,8 +270,8 @@
    "price": 85.09,
    "day": 0.73,
    "below_high": -4.4,
-   "ls_eur": 91.64,
-   "ls_age": 4
+   "ls_eur": 91.62,
+   "ls_age": 152
   }
  ]
 }
