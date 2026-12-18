@@ -5,8 +5,8 @@
  "weekly_rate": 365,
  "savings_from": "2026-11-02",
  "fee": 1.0,
- "cash": 30520.78,
- "last_deposit": "2026-12-11",
+ "cash": 30703.28,
+ "last_deposit": "2026-12-18",
  "benchmark": {
   "name": "iShares Core MSCI World",
   "ticker": "EUNL.DE",
@@ -27,7 +27,7 @@
    "qty": 550.0,
    "buy": 129.3567,
    "stop": null,
-   "last": 127.705,
+   "last": 128.14,
    "cls": "etf",
    "since": "2026-10-23",
    "isin": "IE00B4L5Y983"
@@ -39,7 +39,7 @@
    "qty": 615,
    "buy": 45.4,
    "stop": null,
-   "last": 44.679,
+   "last": 44.173,
    "cls": "etf",
    "since": "2026-10-23",
    "isin": "IE00BKM4GZ66",
@@ -52,7 +52,7 @@
    "qty": 205,
    "buy": 116.37,
    "stop": null,
-   "last": 110.4,
+   "last": 109.55,
    "cls": "gold",
    "since": "2026-10-23",
    "isin": "DE000A0S9GB0",
@@ -65,7 +65,7 @@
    "qty": 19,
    "buy": 1393.2,
    "stop": 0.25,
-   "last": 1299.0,
+   "last": 1307.4,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "NL0010273215",
@@ -78,7 +78,7 @@
    "qty": 19,
    "buy": 1143.57,
    "stop": 0.12,
-   "last": 1235.0325,
+   "last": 1236.225,
    "cls": "stock",
    "since": "2026-10-23",
    "trail": true,
@@ -93,7 +93,7 @@
    "qty": 280,
    "buy": 81.54,
    "stop": 0.2,
-   "last": 75.31,
+   "last": 76.36,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "FR0000120271"
@@ -105,7 +105,7 @@
    "qty": 40,
    "buy": 295.95,
    "stop": 0.2,
-   "last": 280.4689,
+   "last": 280.7397,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US46625H1005"
@@ -117,7 +117,7 @@
    "qty": 30,
    "buy": 373.54,
    "stop": 0.25,
-   "last": 332.8249,
+   "last": 333.1463,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US8740391003",
@@ -131,7 +131,7 @@
    "qty": 45,
    "buy": 256.8,
    "stop": 0.2,
-   "last": 254.65,
+   "last": 255.9,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "DE0007236101",
@@ -144,7 +144,7 @@
    "qty": 22,
    "buy": 262.7,
    "stop": 0.25,
-   "last": 260.9134,
+   "last": 261.1654,
    "cls": "stock",
    "since": "2026-10-29",
    "isin": "US02079K3059",
@@ -155,10 +155,10 @@
    "ticker": "EUNN.DE",
    "isin": "IE00B4L5YX21",
    "ccy": "EUR",
-   "qty": 131.4985,
-   "buy": 72.7412,
+   "qty": 134.0435,
+   "buy": 72.7216,
    "stop": null,
-   "last": 71.37,
+   "last": 71.71,
    "cls": "etf",
    "since": "2026-10-30",
    "dev_alert": "2026-11-20"
@@ -170,7 +170,7 @@
    "qty": 5.0,
    "buy": 449.1835,
    "stop": 0.2,
-   "last": 409.3783,
+   "last": 409.7736,
    "cls": "stock",
    "since": "2026-11-28",
    "isin": "US5949181045",
@@ -184,7 +184,7 @@
    "qty": 100.0,
    "buy": 26.96,
    "stop": 0.2,
-   "last": 27.36,
+   "last": 27.78,
    "cls": "stock",
    "since": "2026-12-13",
    "isin": "DE0005557508"
@@ -415,6 +415,15 @@
    "price": 26.96,
    "fee": 1.0,
    "note": "Limit-Auftrag. eigene Recherche. Defensiv, Lücke Telekommunikation, Tranche 1 %"
+  },
+  {
+   "date": "2026-12-18",
+   "side": "Kauf",
+   "name": "iShares Core MSCI Japan IMI",
+   "qty": 2.545,
+   "price": 71.71,
+   "fee": 0,
+   "note": "Kern-Sparplan"
   }
  ],
  "deposits": [
@@ -462,9 +471,14 @@
    "date": "2026-12-11",
    "amount": 365,
    "note": "Wochenrate"
+  },
+  {
+   "date": "2026-12-18",
+   "amount": 365,
+   "note": "Wochenrate"
   }
  ],
- "last_fx": 1.0728462934494019,
+ "last_fx": 1.071811318397522,
  "orders": [],
  "tax": {
   "year": 2026,
@@ -473,7 +487,7 @@
   "base": -3901.03,
   "paid": 0.0
  },
- "div_checked": "2026-12-17",
+ "div_checked": "2026-12-18",
  "core": {
   "share": 0.5,
   "paused": false,
@@ -485,7 +499,7 @@
   "effective": 0.5,
   "rule": "Basis"
  },
- "last_core": "2026-12-11",
+ "last_core": "2026-12-18",
  "last_report": "2026-12-11",
  "report_idx": 95.31,
  "watch_info": {
