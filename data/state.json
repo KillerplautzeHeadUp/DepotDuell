@@ -78,13 +78,13 @@
    "qty": 19,
    "buy": 1143.57,
    "stop": 0.12,
-   "last": 1232.5495,
+   "last": 1225.4616,
    "cls": "stock",
    "since": "2026-10-23",
    "trail": true,
    "high": 1330.6954128724346,
    "isin": "US5324571083",
-   "stop_alert": "2026-12-18"
+   "stop_alert": "2026-12-19"
   },
   {
    "name": "TotalEnergies",
@@ -105,7 +105,7 @@
    "qty": 40,
    "buy": 295.95,
    "stop": 0.2,
-   "last": 285.1548,
+   "last": 283.515,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US46625H1005"
@@ -117,7 +117,7 @@
    "qty": 30,
    "buy": 373.54,
    "stop": 0.25,
-   "last": 332.7977,
+   "last": 330.8839,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US8740391003",
@@ -144,7 +144,7 @@
    "qty": 22,
    "buy": 262.7,
    "stop": 0.25,
-   "last": 264.7779,
+   "last": 263.2552,
    "cls": "stock",
    "since": "2026-10-29",
    "isin": "US02079K3059",
@@ -170,7 +170,7 @@
    "qty": 5.0,
    "buy": 449.1835,
    "stop": 0.2,
-   "last": 423.8002,
+   "last": 421.3631,
    "cls": "stock",
    "since": "2026-11-28",
    "isin": "US5949181045",
@@ -478,7 +478,7 @@
    "note": "Wochenrate"
   }
  ],
- "last_fx": 1.066894292831421,
+ "last_fx": 1.0730650424957275,
  "orders": [],
  "tax": {
   "year": 2026,
@@ -487,7 +487,7 @@
   "base": -3901.03,
   "paid": 0.0
  },
- "div_checked": "2026-12-18",
+ "div_checked": "2026-12-19",
  "core": {
   "share": 0.5,
   "paused": false,
@@ -556,10 +556,10 @@
    "ref_price": 42065.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 42638.5312,
+   "price": 43229.9414,
    "price_src": "Yahoo",
-   "price_date": "2026-12-18",
-   "value": 562.83
+   "price_date": "2026-12-19",
+   "value": 570.64
   },
   {
    "name": "Ethereum",
@@ -572,10 +572,10 @@
    "ref_price": 1377.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 1401.13,
+   "price": 1443.4,
    "price_src": "Yahoo",
-   "price_date": "2026-12-18",
-   "value": 747.24
+   "price_date": "2026-12-19",
+   "value": 769.78
   },
   {
    "name": "Katjes International 6,75 % 2028",
@@ -593,7 +593,7 @@
    "note": "Depotuebertrag, Nennwert in EUR",
    "price": 102.95,
    "price_src": "Lang & Schwarz",
-   "price_date": "2026-12-18",
+   "price_date": "2026-12-19",
    "value": 3908.8
   },
   {
@@ -611,7 +611,7 @@
    "since": "2026-12-16",
    "note": "Depotuebertrag, Nennwert als EUR-Gegenwert, Kurs manuell, Dollarkurs live",
    "ref_fx": 1.06689,
-   "value": 2192.35
+   "value": 2179.74
   }
  ],
  "fremd_closed": []
