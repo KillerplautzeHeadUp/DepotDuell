@@ -34,6 +34,7 @@ Markt 21.12.: Dax 25.786,97 (+1,26 %). US-Chip-Exportgesetz (mit MATCH Act) am 2
 
 ## Entscheidungen bisher
 
+- 21.12. (abends): feste Cash-Untergrenze von etwa 10 % gestrichen (gilt statt DUELL_REGELN.md). Kauf 153 iShares Core MSCI World zum letzten Kurs 130,60 € (Order vom Nutzer anzulegen), durch Nutzerthema angestoßen. Cash danach etwa 10.700 €. Backup-Reserve 30.000 € unverändert, zählt nicht zum Depotwert. 90/10-Vergleich verworfen.
 - 21.12. Check-in und Recherche groß: keine Käufe, keine Verkäufe, Stops unverändert. Eli Lilly nahe Stop, Stop bleibt. Microsoft Tranche 2 gestrichen (Tech-Gewicht, gleiche KI-Wette, Cash nahe Untergrenze). Neu auf Watchlist: E.ON, Linde. Visa nicht aufgenommen. Pfizer und GE Vernova gestrichen. Indien nicht gekauft (Inflation 6,17 %). Eigene Recherche.
 - Start 23.10.: Welt-ETF, EM-ETF, Xetra-Gold, ASML, Eli Lilly, TotalEnergies. Danach JPMorgan, TSMC, Siemens (eigene Recherche), Bitcoin klein (Stop −35 %, Krypto bewusst auf eine Position begrenzt), Alphabet am 29.10. (durch Nutzerthema angestoßen, mäßige Überzeugung, 2 %), Japan-ETF am 30.10.
 - 9.11.: Doppelbuchung "Welt-ETF" durch falschen Namen korrigiert. Xiaomi abgelehnt.
