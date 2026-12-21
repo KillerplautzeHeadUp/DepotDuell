@@ -574,10 +574,10 @@
    "ref_price": 42065.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 41839.2695,
+   "price": 41955.9219,
    "price_src": "Yahoo",
    "price_date": "2026-12-21",
-   "value": 552.28
+   "value": 553.82
   },
   {
    "name": "Ethereum",
@@ -590,10 +590,10 @@
    "ref_price": 1377.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 1375.36,
+   "price": 1380.48,
    "price_src": "Yahoo",
    "price_date": "2026-12-21",
-   "value": 733.49
+   "value": 736.22
   },
   {
    "name": "Katjes International 6,75 % 2028",
