@@ -468,8 +468,7 @@ def checkin_text(ck):
         L.append(f"Dein Depot {de(u['value'])} EUR (nur Aktien, ETFs, Gold), Einzahlungen {de(u['deposits'], 2)} EUR")
     c = ck.get("compare")
     if c:
-        L.append(f"Fairer Vergleich (90 % Welt-ETF, 10 % Cash): {sg(c['mix_idx'] - 100)} %")
-        L.append(f"Gewinn: Claude {de(c['claude_eur'])} EUR, Welt-ETF {de(c['etf_eur'])} EUR, 90/10 {de(c['mix_eur'])} EUR")
+        L.append(f"Gewinn: Claude {de(c['claude_eur'])} EUR, Welt-ETF {de(c['etf_eur'])} EUR")
     L.append("Positionen (Veraenderung, Puffer bis Stop):")
     for p in sorted(ck["positions"], key=lambda r: -r["weight"]):
         sd = "kein Stop" if p["stop_dist"] is None else f"Stop {p['stop_dist']:.1f} %" + (" mitlaufend" if p["trail"] else "")
@@ -524,7 +523,7 @@ def get_dividends(ticker):
         return []
 
 def compare(st, hist, rows, value, bench):
-    """Vergleich mit dem Welt-ETF: je Position (gleiches Geld am selben Tag in den ETF) und fairer Vergleichswert 90/10."""
+    """Vergleich mit dem Welt-ETF: je Position (gleiches Geld am selben Tag in den ETF) und Gewinn in Euro."""
     def bench_at(d):
         v = [h["bench"] for h in hist if h["date"] <= d]
         return v[-1] if v else 100.0
@@ -554,22 +553,19 @@ def compare(st, hist, rows, value, bench):
         out.append({"name": n, "open": n in val, "invest": round(r["invest"]), "gain": round(r["gain"], 2),
                     "etf_gain": round(r["etf"], 2), "diff": round(r["gain"] - r["etf"], 2)})
     out.sort(key=lambda x: -x["diff"])
-    # Vergleichswerte mit denselben Einzahlungen wie Claude; 90/10 = taeglich 90 % Welt-ETF, 10 % Cash ohne Zins
+    # Welt-ETF zu 100 % mit denselben Einzahlungen wie Claude
     start = st["start_capital"]
-    etf = mix = float(start)
-    i90, prev = 100.0, hist[0]
+    etf = float(start)
+    prev = hist[0]
     for h in hist[1:]:
         r = h["bench"] / prev["bench"] - 1
         dep = sum(d["amount"] for d in st["deposits"] if prev["date"] < d["date"] <= h["date"])
         etf = etf * (1 + r) + dep
-        mix = mix * (1 + 0.9 * r) + dep
-        i90 *= 1 + 0.9 * r
         prev = h
     total_dep = sum(d["amount"] for d in st["deposits"])
-    return {"positions": out, "mix_idx": round(i90, 2),
+    return {"positions": out, 
             "claude_eur": round(value - start - total_dep, 2),
-            "etf_eur": round(etf - start - total_dep, 2),
-            "mix_eur": round(mix - start - total_dep, 2)}
+            "etf_eur": round(etf - start - total_dep, 2)}
 
 def main():
     accrue_user_deposits()
