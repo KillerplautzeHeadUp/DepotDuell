@@ -5,7 +5,7 @@
  "weekly_rate": 365,
  "savings_from": "2026-11-02",
  "fee": 1.0,
- "cash": 30703.28,
+ "cash": 10720.48,
  "last_deposit": "2026-12-18",
  "benchmark": {
   "name": "iShares Core MSCI World",
@@ -26,8 +26,8 @@
    "name": "iShares Core MSCI World",
    "ticker": "EUNL.DE",
    "ccy": "EUR",
-   "qty": 550.0,
-   "buy": 129.3567,
+   "qty": 703.0,
+   "buy": 129.6273,
    "stop": null,
    "last": 130.605,
    "cls": "etf",
@@ -80,7 +80,7 @@
    "qty": 19,
    "buy": 1143.57,
    "stop": 0.12,
-   "last": 1227.8463,
+   "last": 1227.715,
    "cls": "stock",
    "since": "2026-10-23",
    "trail": true,
@@ -107,7 +107,7 @@
    "qty": 40,
    "buy": 295.95,
    "stop": 0.2,
-   "last": 285.7692,
+   "last": 285.7386,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US46625H1005"
@@ -119,7 +119,7 @@
    "qty": 30,
    "buy": 373.54,
    "stop": 0.25,
-   "last": 334.4452,
+   "last": 334.4094,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US8740391003",
@@ -146,7 +146,7 @@
    "qty": 22,
    "buy": 262.7,
    "stop": 0.25,
-   "last": 271.0384,
+   "last": 271.0094,
    "cls": "stock",
    "since": "2026-10-29",
    "isin": "US02079K3059",
@@ -172,7 +172,7 @@
    "qty": 5.0,
    "buy": 449.1835,
    "stop": 0.2,
-   "last": 428.5277,
+   "last": 428.4818,
    "cls": "stock",
    "since": "2026-11-28",
    "isin": "US5949181045",
@@ -426,6 +426,15 @@
    "price": 71.71,
    "fee": 0,
    "note": "Kern-Sparplan"
+  },
+  {
+   "date": "2026-12-21",
+   "side": "Kauf",
+   "name": "iShares Core MSCI World",
+   "qty": 153.0,
+   "price": 130.6,
+   "fee": 1.0,
+   "note": "eigene Entscheidung, Anlass Nutzerhinweis"
   }
  ],
  "deposits": [
@@ -480,7 +489,7 @@
    "note": "Wochenrate"
   }
  ],
- "last_fx": 1.0705492496490479,
+ "last_fx": 1.0706638097763062,
  "orders": [],
  "tax": {
   "year": 2026,
@@ -574,10 +583,10 @@
    "ref_price": 42065.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 41993.1602,
+   "price": 42004.8203,
    "price_src": "Yahoo",
    "price_date": "2026-12-21",
-   "value": 554.31
+   "value": 554.46
   },
   {
    "name": "Ethereum",
@@ -590,10 +599,10 @@
    "ref_price": 1377.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 1380.3199,
+   "price": 1385.77,
    "price_src": "Yahoo",
    "price_date": "2026-12-21",
-   "value": 736.14
+   "value": 739.04
   },
   {
    "name": "Katjes International 6,75 % 2028",
@@ -629,7 +638,7 @@
    "since": "2026-12-16",
    "note": "Depotuebertrag, Nennwert als EUR-Gegenwert, Kurs manuell, Dollarkurs live",
    "ref_fx": 1.06689,
-   "value": 2184.87
+   "value": 2184.63
   }
  ],
  "fremd_closed": []
