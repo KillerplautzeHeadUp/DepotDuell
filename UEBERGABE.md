@@ -1,45 +1,40 @@
 # Übergabe: Depot-Duell (nur veränderliche Teile)
 
-Stand: 16.12.2026 (CHECKIN-Antwort vom 16.12. 02:50 Uhr). Bei jedem Check-in aktualisieren.
+Stand: 21.12.2026 (Skript 21:47 Uhr). Bei jedem Check-in aktualisieren.
 
-Regeln, Technik, Befehle und Ablauf stehen in DUELL_REGELN.md (Projektdatei). Kriterien und Einträge der Watchlist stehen in WATCHLIST.md im Repository (Stand 23.11., die Kurse und Einstiegsabstände liefert die Seite live). Bei Widerspruch gilt diese Übergabe. Live-Daten: https://killerplautzeheadup.github.io/DepotDuell/data.json (Zeitstempel "updated" prüfen).
+Regeln, Technik, Befehle und Ablauf stehen in DUELL_REGELN.md (Projektdatei). Watchlist in WATCHLIST.md. Bei Widerspruch gilt diese Übergabe. Live-Daten: https://killerplautzeheadup.github.io/DepotDuell/data.json ("updated" prüfen).
 
-## Stand am 16.12.2026 (CHECKIN-Antwort aus Telegram, 02:50 Uhr, Schluss Dienstag 15.12.)
+## Stand am 21.12.2026
 
-- Depotwert 265.319 €, Cash 30.521 € (11,5 %). Backup-Reserve 30.000 € liegt zusätzlich zum Depotwert und ist unberührt.
-- Seit Start (bereinigt um Einzahlungen): Claude −6,36 % (Index 93,64), Welt-ETF −4,06 % (95,94), Nutzer −0,95 % (Index 99,05, Stand 12.12.: Depotwert 283.737 €, Einzahlungen 6.695,30 €). Der Nutzerwert ist vier Tage älter als meiner und daher nur bedingt vergleichbar. Aktueller Nutzerwert fehlt (Einzahlungen laut Skript 7.060,30 € nach der Rate vom 14.12.).
-- Verlauf Claude-Index / Welt-ETF: 20.11. 93,05 / 94,69, 04.12. 97,76 / 100,07, 11.12. 95,31 / 97,72, 14.12. 94,91 / 97,44, 15.12. 93,64 / 95,94. Abstand zum Welt-ETF: −2,3 Punkte.
-- Kern-Sparplan: Basis-Anteil 50 %. Nächste Claude-Rate Freitag 18.12., nächste Nutzer-Rate Montag 21.12.
-- Offene Aufträge: keine laut CHECKIN. Das Skript läuft wieder, die CHECKIN-Antwort kam an.
-- Fremdpositionen (Depotübertrag vom 16.12., Vorgaben des Nutzers, nicht im Duell, nicht in Depotwert und Index, Verkauf nur auf Anweisung oder bei Laufzeitende): Bitcoin 0,0132 (Einstand 555,35 €), Ethereum 0,533309 (735,00 €), Katjes International 6,75 % 2028 (Nennwert 3.765,55 €, Kurs 103,20 %, Einstand 3.918,29 €), BMW 4,75 % 2028 in USD (Nennwert 2.304,77 €, Kurs 99,7 %, Einstand 2.192,36 €). Zusammen 7.401,00 € Einstand. Das Skript legt sie beim ersten Lauf nach dem Austausch von update.py und common.py selbst an. Der Nutzer meldet künftig den Gesamtwert, das Skript zieht die Fremdpositionen ab. Nutzer-Aktienwert am 16.12.: 291.250 € minus 7.401 € = 283.849 € (Index vorläufig 98,96).
-- Deutsche Telekom seit 13.12. im Depot: 100 Stück zu 26,96 €, Stop fest 20 % bei 21,57 €. Region und Branche stehen noch auf "Sonstige".
+- Depotwert 275.813 €, Cash 30.703 € (11,1 %). Backup-Reserve 30.000 € zusätzlich, unberührt.
+- Seit Start: Claude −2,79 % (Index 97,21), Welt-ETF +0,78 % (100,78), Nutzer −0,51 % (99,49). Nutzer gesamt 293.100 €, Aktienwert 285.708 €, Einzahlungen 7.425,30 €.
+- Offene Aufträge: keine.
+- Kern-Sparplan 18.12.: Japan-ETF 2,545 zu 71,71 €.
+- Fremdpositionen (nicht im Duell): 7.376 €. BMW-Anleihe läuft noch mit Übertragskurs vom 16.12.
 
-Positionen (Veränderung seit Kauf, Puffer bis zum Stop laut CHECKIN):
+Positionen:
 
 | Position | Stück | Kauf | Veränderung | Puffer bis Stop |
 |---|---|---|---|---|
-| iShares Core MSCI World | 550 | 129,36 | −3,9 % | kein Stop |
-| iShares Core MSCI EM IMI | 615 | 45,40 | −5,6 % | kein Stop |
-| Xetra-Gold | 205 | 116,37 | −5,0 % | kein Stop |
-| ASML | 19 | 1.393,20 | −14,1 % | 12,7 % (fest 25 %) |
-| Eli Lilly | 19 | 1.143,57 | +9,5 % | 6,5 % (mitlaufend 12 %) |
-| TotalEnergies | 280 | 81,54 | −9,4 % | 11,7 % (fest 20 %) |
-| JPMorgan Chase | 40 | 295,95 | −8,8 % | 12,2 % (fest 20 %) |
-| TSMC | 30 | 373,54 | −21,1 % | 5,0 % (fest 25 %, Stop 280,16 €) |
-| Siemens | 45 | 256,80 | −1,9 % | 18,5 % (fest 20 %) |
-| Alphabet (Klasse A) | 22 | 262,70 | −7,2 % | 19,2 % (fest 25 %) |
-| iShares Core MSCI Japan IMI | 131,4985 | 72,74 | −4,5 % | kein Stop |
-| Microsoft | 5 | 449,18 | −12,7 % | 8,4 % (fest 20 %, Stop 359,35 €) |
-| Deutsche Telekom | 100 | 26,96 | +0,8 % | 20,6 % (fest 20 %, Stop 21,57 €) |
+| iShares Core MSCI World | 550 | 129,36 | 0,97 % | kein Stop |
+| iShares Core MSCI EM IMI | 615 | 45,40 | -1,62 % | kein Stop |
+| Xetra-Gold | 205 | 116,37 | -6,37 % | kein Stop |
+| ASML | 19 | 1.393,20 | -7,02 % | 19,3 % (Stop 1.044,90 €) |
+| Eli Lilly | 19 | 1.143,57 | 7,33 % | 4,6 % (Stop 1.171,01 €, mitlaufend 12 %) |
+| TotalEnergies | 280 | 81,54 | -4,40 % | 16,3 % (Stop 65,23 €) |
+| JPMorgan Chase | 40 | 295,95 | -3,18 % | 17,4 % (Stop 236,76 €) |
+| TSMC | 30 | 373,54 | -10,83 % | 15,9 % (Stop 280,16 €) |
+| Siemens | 45 | 256,80 | 0,45 % | 20,4 % (Stop 205,44 €) |
+| Alphabet (Klasse A) | 22 | 262,70 | 3,16 % | 27,3 % (Stop 197,02 €) |
+| iShares Core MSCI Japan IMI | 134,0435 | 72,72 | -0,52 % | kein Stop |
+| Microsoft | 5 | 449,18 | -4,48 % | 16,2 % (Stop 359,35 €) |
+| Deutsche Telekom | 100 | 26,96 | 5,60 % | 24,2 % (Stop 21,57 €) |
 
-TSMC liegt mit 5,0 % Puffer an der Warnschwelle des Skripts. Kein Stop ist ausgelöst.
-
-Watchlist laut Skript (Schluss 15.12., L&S-Kurse 230 Minuten alt, mit L&S grob stimmig, keine Abweichung über 3 % erkennbar): Microsoft 422,28 $ (im Depot, 24 % unter Hoch, L&S 393,15 €), Münchener Rück 572,20 € (Einstieg bis 540 €, 6 % darüber), Nestlé 87,69 CHF (bis 78 CHF, 12 % darüber), Novo Nordisk B 274,35 DKK (bis 224 DKK, 22 % darüber), Nvidia 119,22 $ (51 % unter Hoch). Keine Einstiegsbedingung erreicht außer der Microsoft-Kursgrenze (bereits Tranche 1 gekauft).
-
-Marktlage (Quellen: dpa-AFX, Portale, nicht unabhängig geprüft): Dax schloss am 15.12. bei 25.141,77 Punkten (−0,85 %), EuroStoxx 50 −1,1 %, ZEW-Erwartungen deutlich eingetrübt, KI-Sorgen. Montag 14.12. in den USA Nasdaq 100 −1,37 %. Pfizer: Prognose 2027 am 15.12. unter meiner Bedingung (EPS 2,70 bis 2,90 $). Termine: EZB und Bank of England 17.12., Micron-Zahlen am 17.12. nach US-Börsenschluss (Gradmesser für Chipwerte, relevant für TSMC und ASML), Bank of Japan 18.12., großer Verfall am 18.12., Neuzusammensetzung Nasdaq 100 zum 21.12.
+Markt 21.12.: Dax 25.786,97 (+1,26 %). US-Chip-Exportgesetz (mit MATCH Act) am 20.12. im Senat beschlossen, Ergebnis im Repräsentantenhaus zum Zeitpunkt der Recherche nicht bestätigt. EZB auf 2,75 %, Bank of Japan auf 1,5 %. Brent etwa 89 bis 91 $.
 
 ## Entscheidungen bisher
 
+- 21.12. Check-in und Recherche groß: keine Käufe, keine Verkäufe, Stops unverändert. Eli Lilly nahe Stop, Stop bleibt. Microsoft Tranche 2 gestrichen (Tech-Gewicht, gleiche KI-Wette, Cash nahe Untergrenze). Neu auf Watchlist: E.ON, Linde. Visa nicht aufgenommen. Pfizer und GE Vernova gestrichen. Indien nicht gekauft (Inflation 6,17 %). Eigene Recherche.
 - Start 23.10.: Welt-ETF, EM-ETF, Xetra-Gold, ASML, Eli Lilly, TotalEnergies. Danach JPMorgan, TSMC, Siemens (eigene Recherche), Bitcoin klein (Stop −35 %, Krypto bewusst auf eine Position begrenzt), Alphabet am 29.10. (durch Nutzerthema angestoßen, mäßige Überzeugung, 2 %), Japan-ETF am 30.10.
 - 9.11.: Doppelbuchung "Welt-ETF" durch falschen Namen korrigiert. Xiaomi abgelehnt.
 - 10. bis 12.11. auf Anfrage geprüft, kein Kauf: ASML und TSMC nicht nachkaufen (korrelierte KI-Wette), GE Vernova (Watchlist), Anthropic-IPO (Interessenkonflikt, kein Kauf durch Claude).
@@ -60,21 +55,11 @@ Marktlage (Quellen: dpa-AFX, Portale, nicht unabhängig geprüft): Dax schloss a
 
 ## Offen
 
-- Nutzer: `DEPOT 283373` per Telegram senden, falls noch nicht geschehen (damit data.json den Wert hat).
-- In DUELL_REGELN.md festhalten: Backup-Reserve liegt zusätzlich zum Depotwert und ist nicht in der Cash-Quote.
-- DUELL_REGELN.md anpassen (Vorschläge): Basis-Anteil 50 % und die Regel, nach der der Sparplan Ziel-ETFs wählt (bisher nur Japan), ergänzen; Bitcoin und Twelve Data (nur noch für Krypto, keine Krypto-Position mehr) bereinigen; Lehre vom 04.12. (Limit-Aufträge US-Aktien in Euro) aufnehmen.
-- Microsoft Tranche 2: weiter nicht, neu prüfen frühestens nach Micron (17.12.) und mit stabilisierendem Nasdaq.
-- Indien: nach den indischen Inflationsdaten am 15.12. neu bewerten (iShares MSCI India UCITS ETF, ISIN IE00BZCQB185, etwa 2 %), nur wenn Cash über etwa 11 % bleibt.
-- Region und Branche der Deutschen Telekom stehen jetzt in common.py (Europa, Telekommunikation), die INFO-Zeile ist nicht mehr nötig.
-- Nutzer: update.py, common.py und docs/index.html (aus den neuen Dateien) und DUELL_REGELN.md ersetzen. Danach in Actions einmal "Depot aktualisieren" von Hand starten und prüfen, ob die Seite den Abschnitt Fremdpositionen zeigt und der Wert der Fremdpositionen etwa 7.400 € beträgt. Anleihe-Kurse: Katjes kommt (falls verfügbar) von Lang & Schwarz, BMW läuft mit manuellem Kurs 99,7 % und Dollarkurs live. Prüfen, ob die Quelle auf der Seite plausibel ist, sonst `FREMD KURS Katjes 103,2` per Telegram.
-- Nutzer: danach den Gesamtwert per Telegram melden (`DEPOT <Gesamtwert>`). Falls vorher `DEPOT 283849` gesendet wurde, bleibt dieser Eintrag gültig (nur Aktienwert).
-- Pfizer: Bedingung (EPS 2027 mindestens etwa 2,95 $) nicht erfüllt, Eintrag mit Einstieg bis etwa 27 $ weiter beobachten, nicht aufgenommen in die Skript-Watchlist.
-- Nutzer: aktuellen Depotwert per Telegram melden (`DEPOT <Wert>`), letzter Eintrag im Duell ist der 12.12. mit 283.737 € (bestätigt).
-- Telegram-CHECKIN funktioniert wieder (Antwort vom 16.12. 02:50 Uhr). Auf Läufe des Skripts achten, am 15.12. hatten sie zeitweise gefehlt (Ursache nicht geklärt).
-- Gold: Einstufung halten, keine Änderung. Neu prüfen, wenn die US-Zehnjahresrendite deutlich fällt oder die Fed die Erhöhungen beendet.
-- Nvidia-Eintrag in WATCHLIST.md bei der nächsten Recherche aktualisieren (Text nennt 165 $, Kurs 127,53 $). GE Vernova: nicht auf der Skript-Watchlist, Daten alt (797 $ am 10.11.).
-- Cash 12,3 % am 11.12., nach dem Telekom-Kauf erwartet etwa 11,3 %: kein Handlungsdruck, Untergrenze etwa 10 %.
-- Vorgemerkt auf Zuruf: Ideen für den Depotvergleich (Mehr- und Minderrendite je Position gegenüber Welt-ETF, fairerer Vergleichswert 90 % Welt-ETF plus 10 % Cash und Gewinn in Euro, Beitrag nach Branche und Region).
-- Nutzer-Depot: Struktur nur als Relativwerte, Ablage nur privat in einer Projektdatei.
+- Eli Lilly: Stop mitlaufend 12 % (1.171,01 €), Puffer 4,6 %, nach Ausführung oder beim nächsten Check-in prüfen.
+- ASML, TSMC: Ergebnis der Abstimmung zum Chip-Exportgesetz und Unterschrift des Präsidenten prüfen.
+- Münchener Rück: Erneuerungsrunde 1.1. prüfen.
+- Nutzer: WATCH-Zeilen als Issue "Order" anlegen. BMW-Kurs ggf. per `FREMD KURS BMW Kurs` setzen.
+- Vorgemerkt auf Zuruf: Ideen für den Depotvergleich (Mehr-/Minderrendite je Position, Vergleichswert 90/10, Beitrag nach Branche und Region).
+- Nutzer-Depot: nur Relativwerte, Ablage privat in Projektdatei.
 - Anthropic-Aktie (ANT): kein Kauf durch Claude.
-- Optional später: echter KI-Agent über die API (grob 0,50 bis 10 $ pro Monat).
+- Optional später: KI-Agent über die API.
