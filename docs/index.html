@@ -73,6 +73,8 @@ details.help{margin-top:14px}details.help summary{cursor:pointer;font-weight:600
 <li><code>PRIVAT AN</code> blendet Depotwert und Einzahlungen auf der Seite aus, es bleibt nur dein Index. <code>PRIVAT AUS</code> zeigt sie wieder. Die Rohdateien im Repository bleiben bei einem öffentlichen Repository sichtbar.</li></ul>
 </details>
 <h2>Entwicklung</h2><div class="wrap"><table id="per"></table></div>
+<h2>Fairer Vergleich</h2><div class="wrap"><table id="fair" style="min-width:0"></table></div>
+<p class="mute">90/10: 90 % Welt-ETF, 10 % Cash ohne Zins. Welt-ETF und 90/10 mit Claudes Einzahlungen. Dein Wert hat den Stand deiner letzten Meldung.</p>
 <h2>Verlauf (in % seit Beginn des Zeitraums)</h2><div class="card"><div id="rng"></div><svg id="ch" viewBox="0 0 600 340"></svg>
 <div class="leg"><span><i style="background:var(--c1)"></i>Claude</span><span><i style="background:var(--c2)"></i>Welt-ETF</span><span><i style="background:var(--c3)"></i>Du (gestrichelt)</span><span style="color:var(--gain)">▲ Kauf</span><span style="color:var(--loss)">▼ Verkauf</span><span>● Einzahlung</span></div></div>
 <h2>Positionen</h2><div class="cards" id="pos"></div>
@@ -84,6 +86,8 @@ details.help{margin-top:14px}details.help summary{cursor:pointer;font-weight:600
 <h2>Wo steckt das Risiko?</h2><div class="wrap"><table id="risk2"></table></div>
 <h2>Aufteilung</h2><div class="card" id="alloc"></div>
 <h2>Beitrag je Position</h2><div class="wrap"><table id="ctb"></table></div>
+<h2>Je Position gegen den Welt-ETF</h2><div class="wrap"><table id="vs" style="min-width:0"></table></div>
+<p class="mute">Mehr oder weniger Gewinn, als wenn dasselbe Geld am selben Tag in den Welt-ETF gegangen wäre. Näherung mit dem ETF-Tagesstand, inklusive Dividenden, * = verkauft.</p>
 <h2>Entscheidungen im Vergleich</h2><div class="wrap"><table id="org"></table></div>
 <h2>Orderbuch</h2><div class="wrap"><table id="trd"></table></div>
 <h2>Offene Aufträge</h2><div class="wrap"><table id="ord"></table></div>
@@ -192,6 +196,15 @@ fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
  refs.forEach(r=>{h+='<tr><td>'+r[0]+'</td><td>'+pc(perf(C,r[1]))+'</td><td>'+pc(perf(B,r[1]))+'</td><td>'+pc(U.length?perf(U,r[1]):null)+'</td></tr>'});
  document.getElementById('per').innerHTML=h;
  initChart(d,C,B,U);
+ const K=d.compare,eu=v=>v==null?'–':'<span class="'+(v>=0?'up':'dn')+'">'+(v>=0?'+':'−')+f(Math.abs(v),0)+' €</span>';
+ if(K){
+  const u=d.user[d.user.length-1],ue=u&&u.value!=null?u.value-d.start-u.deposits:null;
+  document.getElementById('fair').innerHTML='<tr><th>Depot</th><th>Rendite</th><th>Gewinn</th></tr>'
+   +[['Claude',cc,K.claude_eur],['Du',uu,ue],['Welt-ETF',bb,K.etf_eur],['90/10',K.mix_idx-100,K.mix_eur]].map(r=>'<tr><td>'+r[0]+'</td><td>'+pc(r[1])+'</td><td>'+eu(r[2])+'</td></tr>').join('');
+  document.getElementById('vs').innerHTML='<tr><th>Titel</th><th>Gewinn</th><th>gegen ETF</th></tr>'
+   +K.positions.map(r=>'<tr><td>'+esc2(r.name)+(r.open?'':' *')+'</td><td>'+eu(r.gain)+'</td><td>'+eu(r.diff)+'</td></tr>').join('')
+   +'<tr><td><b>Summe</b></td><td>'+eu(K.positions.reduce((s,r)=>s+r.gain,0))+'</td><td>'+eu(K.positions.reduce((s,r)=>s+r.diff,0))+'</td></tr>';
+ }
  document.getElementById('pos').innerHTML=d.positions.map(r=>{
   const col=r.stop_dist==null?'':(r.stop_dist<5?'var(--loss)':'var(--gain)');
   const stop=r.stop?'Stop '+f(r.stop_price)+' € ('+(r.trail?'mitlaufend':'fest')+', −'+Math.round(r.stop*100)+' %) · Puffer <b'+(r.stop_dist<5?' class="dn"':'')+'>'+f(r.stop_dist,1)+' %</b>':'kein Stop';
