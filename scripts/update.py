@@ -466,6 +466,10 @@ def checkin_text(ck):
          (f", Du {sg(u['idx'] - 100)} % ({u['date']})" if u else "")]
     if u and u.get("value") is not None:
         L.append(f"Dein Depot {de(u['value'])} EUR (nur Aktien, ETFs, Gold), Einzahlungen {de(u['deposits'], 2)} EUR")
+    c = ck.get("compare")
+    if c:
+        L.append(f"Fairer Vergleich (90 % Welt-ETF, 10 % Cash): {sg(c['mix_idx'] - 100)} %")
+        L.append(f"Gewinn: Claude {de(c['claude_eur'])} EUR, Welt-ETF {de(c['etf_eur'])} EUR, 90/10 {de(c['mix_eur'])} EUR")
     L.append("Positionen (Veraenderung, Puffer bis Stop):")
     for p in sorted(ck["positions"], key=lambda r: -r["weight"]):
         sd = "kein Stop" if p["stop_dist"] is None else f"Stop {p['stop_dist']:.1f} %" + (" mitlaufend" if p["trail"] else "")
@@ -518,6 +522,54 @@ def get_dividends(ticker):
     except Exception as e:
         print("Dividendenfehler", ticker, e)
         return []
+
+def compare(st, hist, rows, value, bench):
+    """Vergleich mit dem Welt-ETF: je Position (gleiches Geld am selben Tag in den ETF) und fairer Vergleichswert 90/10."""
+    def bench_at(d):
+        v = [h["bench"] for h in hist if h["date"] <= d]
+        return v[-1] if v else 100.0
+    pos = {}
+    for t in sorted(st["trades"], key=lambda x: x["date"]):
+        r = pos.setdefault(t["name"], {"qty": 0.0, "cost": 0.0, "units": 0.0, "invest": 0.0, "gain": 0.0, "etf": 0.0})
+        amt, fee = t["qty"] * t["price"], t.get("fee", 0)
+        if t["side"] == "Kauf":
+            r["qty"] += t["qty"]; r["cost"] += amt + fee; r["invest"] += amt + fee
+            r["units"] += (amt + fee) / bench_at(t["date"])
+        elif t["side"] == "Verkauf" and r["qty"] > 0:
+            share = min(1.0, t["qty"] / r["qty"])
+            cost, units = r["cost"] * share, r["units"] * share
+            r["gain"] += amt - fee - cost
+            r["etf"] += units * bench_at(t["date"]) - cost
+            r["qty"] -= t["qty"]; r["cost"] -= cost; r["units"] -= units
+        elif t["side"] == "Dividende":
+            r["gain"] += amt
+    val = {x["name"]: x["value"] for x in rows}
+    out = []
+    for n, r in pos.items():
+        if n in val:
+            r["gain"] += val[n] - r["cost"]
+            r["etf"] += r["units"] * bench - r["cost"]
+        if r["invest"] < 1 or (n not in val and abs(r["gain"]) < 5):  # Korrekturbuchungen ausblenden
+            continue
+        out.append({"name": n, "open": n in val, "invest": round(r["invest"]), "gain": round(r["gain"], 2),
+                    "etf_gain": round(r["etf"], 2), "diff": round(r["gain"] - r["etf"], 2)})
+    out.sort(key=lambda x: -x["diff"])
+    # Vergleichswerte mit denselben Einzahlungen wie Claude; 90/10 = taeglich 90 % Welt-ETF, 10 % Cash ohne Zins
+    start = st["start_capital"]
+    etf = mix = float(start)
+    i90, prev = 100.0, hist[0]
+    for h in hist[1:]:
+        r = h["bench"] / prev["bench"] - 1
+        dep = sum(d["amount"] for d in st["deposits"] if prev["date"] < d["date"] <= h["date"])
+        etf = etf * (1 + r) + dep
+        mix = mix * (1 + 0.9 * r) + dep
+        i90 *= 1 + 0.9 * r
+        prev = h
+    total_dep = sum(d["amount"] for d in st["deposits"])
+    return {"positions": out, "mix_idx": round(i90, 2),
+            "claude_eur": round(value - start - total_dep, 2),
+            "etf_eur": round(etf - start - total_dep, 2),
+            "mix_eur": round(mix - start - total_dep, 2)}
 
 def main():
     accrue_user_deposits()
@@ -785,14 +837,19 @@ def main():
         fr = {"items": [], "value": 0.0, "basis": 0.0}
     if wc != wc0:
         save(wc, "data", "ls_ids.json")
-    out = {"updated": dt.datetime.now(__import__("zoneinfo").ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M Uhr"), "value": value,
+    try:
+        cmp_ = compare(st, hist, rows, value, bench)
+    except Exception as e:
+        print("Vergleich uebersprungen:", e)
+        cmp_ = None
+    out = {"compare": cmp_, "updated": dt.datetime.now(__import__("zoneinfo").ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M Uhr"), "value": value,
            "cash": round(st["cash"], 2), "reserve": st["reserve"], "rate": st["weekly_rate"],
            "series": hist, "user": pu, "user_meta": pm,  # Einzahlungen des Nutzers (bei PRIVAT AN nur Index)
            "positions": rows, "trades": st["trades"][::-1][:60],
            "deposits": st["deposits"], "orders": st["orders"], "tax_paid": st["tax"]["paid"], "core": st["core"], "risk": risk,
            "alloc": {"region": reg, "sector": sec}, "watch": wrows, "origin": origin, "intraday": intr, "start": st["start_capital"],
            "fremd": fr, "warnings": warn}
-    ck = {"updated": out["updated"], "value": value, "cash": out["cash"], "cash_pct": round(st["cash"] / value * 100, 1),
+    ck = {"compare": cmp_, "updated": out["updated"], "value": value, "cash": out["cash"], "cash_pct": round(st["cash"] / value * 100, 1),
           "claude_idx": idx, "bench_idx": bench, "user": pu[-1] if pu else None, "user_meta": pm, "core": st["core"],
           "positions": [{"name": r["name"], "price": r["price"], "pct": r["pct"], "weight": r["weight"], "stop_price": r["stop_price"],
                          "stop_dist": r["stop_dist"], "trail": r["trail"]} for r in rows],
