@@ -1,9 +1,129 @@
 {
- "updated": "21.12.2026 22:20 Uhr",
- "value": 275859.5,
+ "compare": {
+  "positions": [
+   {
+    "name": "Eli Lilly",
+    "open": true,
+    "invest": 21729,
+    "gain": 1607.74,
+    "etf_gain": 169.48,
+    "diff": 1438.26
+   },
+   {
+    "name": "Alphabet (Klasse A)",
+    "open": true,
+    "invest": 5780,
+    "gain": 184.36,
+    "etf_gain": -48.91,
+    "diff": 233.27
+   },
+   {
+    "name": "iShares Core MSCI World",
+    "open": true,
+    "invest": 71148,
+    "gain": 684.56,
+    "etf_gain": 608.31,
+    "diff": 76.25
+   },
+   {
+    "name": "Deutsche Telekom",
+    "open": true,
+    "invest": 2697,
+    "gain": 150.0,
+    "etf_gain": 84.45,
+    "diff": 65.55
+   },
+   {
+    "name": "Siemens",
+    "open": true,
+    "invest": 11557,
+    "gain": 50.75,
+    "etf_gain": 90.14,
+    "diff": -39.39
+   },
+   {
+    "name": "iShares Core MSCI Japan IMI",
+    "open": true,
+    "invest": 9749,
+    "gain": -52.15,
+    "etf_gain": 104.48,
+    "diff": -156.63
+   },
+   {
+    "name": "Microsoft",
+    "open": true,
+    "invest": 2247,
+    "gain": -103.57,
+    "etf_gain": 59.97,
+    "diff": -163.54
+   },
+   {
+    "name": "JPMorgan Chase",
+    "open": true,
+    "invest": 11839,
+    "gain": -404.56,
+    "etf_gain": 92.34,
+    "diff": -496.9
+   },
+   {
+    "name": "iShares Core MSCI EM IMI",
+    "open": true,
+    "invest": 27922,
+    "gain": -452.41,
+    "etf_gain": 217.79,
+    "diff": -670.2
+   },
+   {
+    "name": "TotalEnergies",
+    "open": true,
+    "invest": 22832,
+    "gain": -1006.2,
+    "etf_gain": 178.09,
+    "diff": -1184.29
+   },
+   {
+    "name": "TSMC",
+    "open": true,
+    "invest": 11207,
+    "gain": -1170.62,
+    "etf_gain": 87.42,
+    "diff": -1258.04
+   },
+   {
+    "name": "Xetra-Gold",
+    "open": true,
+    "invest": 23857,
+    "gain": -1520.05,
+    "etf_gain": 186.08,
+    "diff": -1706.13
+   },
+   {
+    "name": "ASML",
+    "open": true,
+    "invest": 26472,
+    "gain": -1823.48,
+    "etf_gain": 206.48,
+    "diff": -2029.96
+   },
+   {
+    "name": "Bitcoin",
+    "open": false,
+    "invest": 10790,
+    "gain": -3936.75,
+    "etf_gain": 7.55,
+    "diff": -3944.3
+   }
+  ],
+  "mix_idx": 100.74,
+  "claude_eur": -7848.34,
+  "etf_eur": 2252.7,
+  "mix_eur": 2130.96
+ },
+ "updated": "21.12.2026 22:42 Uhr",
+ "value": 275848.16,
  "cash": 30703.28,
  "cash_pct": 11.1,
- "claude_idx": 97.23,
+ "claude_idx": 97.22,
  "bench_idx": 100.78,
  "user": {
   "date": "2026-12-21",
@@ -70,8 +190,8 @@
   },
   {
    "name": "Eli Lilly",
-   "price": 1228.5,
-   "pct": 7.43,
+   "price": 1228.24,
+   "pct": 7.4,
    "weight": 8.5,
    "stop_price": 1171.01,
    "stop_dist": 4.7,
@@ -88,8 +208,8 @@
   },
   {
    "name": "JPMorgan Chase",
-   "price": 285.92,
-   "pct": -3.39,
+   "price": 285.86,
+   "pct": -3.41,
    "weight": 4.1,
    "stop_price": 236.76,
    "stop_dist": 17.2,
@@ -97,8 +217,8 @@
   },
   {
    "name": "TSMC",
-   "price": 334.62,
-   "pct": -10.42,
+   "price": 334.55,
+   "pct": -10.44,
    "weight": 3.6,
    "stop_price": 280.16,
    "stop_dist": 16.3,
@@ -115,8 +235,8 @@
   },
   {
    "name": "Alphabet (Klasse A)",
-   "price": 271.18,
-   "pct": 3.23,
+   "price": 271.13,
+   "pct": 3.21,
    "weight": 2.2,
    "stop_price": 197.02,
    "stop_dist": 27.3,
@@ -133,8 +253,8 @@
   },
   {
    "name": "Microsoft",
-   "price": 428.76,
-   "pct": -4.55,
+   "price": 428.67,
+   "pct": -4.57,
    "weight": 0.8,
    "stop_price": 359.35,
    "stop_dist": 16.2,
@@ -151,23 +271,23 @@
   }
  ],
  "fremd": {
-  "value": 7385.63,
+  "value": 7380.14,
   "basis": 7401.0,
   "items": [
    {
     "name": "Bitcoin",
-    "price": 41972.81,
+    "price": 41839.27,
     "unit": "EUR",
-    "pct": -0.24,
-    "value": 554.04,
+    "pct": -0.55,
+    "value": 552.28,
     "src": "Yahoo"
    },
    {
     "name": "Ethereum",
-    "price": 1381.46,
+    "price": 1375.36,
     "unit": "EUR",
-    "pct": 0.24,
-    "value": 736.75,
+    "pct": -0.21,
+    "value": 733.49,
     "src": "Yahoo"
    },
    {
@@ -176,14 +296,14 @@
     "unit": "%",
     "pct": -0.24,
     "value": 3908.8,
-    "src": "Lang & Schwarz (3 Min.)"
+    "src": "Lang & Schwarz (5 Min.)"
    },
    {
     "name": "BMW 4,75 % 2028 (USD)",
     "price": 99.7,
     "unit": "%",
-    "pct": -0.29,
-    "value": 2186.04,
+    "pct": -0.31,
+    "value": 2185.57,
     "src": "letzter Kurs (Übertragskurs, 2026-12-16)"
    }
   ]
@@ -250,8 +370,8 @@
    "price": 458.76,
    "day": 1.16,
    "below_high": -18.0,
-   "ls_eur": 429.55,
-   "ls_age": 4
+   "ls_eur": 429.7,
+   "ls_age": 6
   },
   {
    "ticker": "NVDA",
@@ -265,8 +385,8 @@
    "price": 141.44,
    "day": 0.11,
    "below_high": -41.9,
-   "ls_eur": 132.28,
-   "ls_age": 7
+   "ls_eur": 132.31,
+   "ls_age": 3
   },
   {
    "ticker": "NOVO-B.CO",
@@ -281,7 +401,7 @@
    "day": -1.23,
    "below_high": -34.2,
    "ls_eur": 35.77,
-   "ls_age": 5
+   "ls_age": 7
   },
   {
    "ticker": "MUV2.DE",
@@ -296,7 +416,7 @@
    "day": 0.66,
    "below_high": -3.6,
    "ls_eur": 580.1,
-   "ls_age": 9
+   "ls_age": 8
   },
   {
    "ticker": "NESN.SW",
@@ -311,7 +431,7 @@
    "day": -0.36,
    "below_high": -4.6,
    "ls_eur": 91.83,
-   "ls_age": 3
+   "ls_age": 5
   },
   {
    "ticker": "EOAN.DE",
@@ -326,7 +446,7 @@
    "day": -0.48,
    "below_high": -7.8,
    "ls_eur": 18.85,
-   "ls_age": 5
+   "ls_age": 8
   },
   {
    "ticker": "LIN",
@@ -340,8 +460,8 @@
    "price": 500.5,
    "day": 1.49,
    "below_high": -8.7,
-   "ls_eur": 468.6,
-   "ls_age": 4
+   "ls_eur": 468.4,
+   "ls_age": 7
   }
  ]
 }
