@@ -73,8 +73,8 @@ details.help{margin-top:14px}details.help summary{cursor:pointer;font-weight:600
 <li><code>PRIVAT AN</code> blendet Depotwert und Einzahlungen auf der Seite aus, es bleibt nur dein Index. <code>PRIVAT AUS</code> zeigt sie wieder. Die Rohdateien im Repository bleiben bei einem öffentlichen Repository sichtbar.</li></ul>
 </details>
 <h2>Entwicklung</h2><div class="wrap"><table id="per"></table></div>
-<h2>Fairer Vergleich</h2><div class="wrap"><table id="fair" style="min-width:0"></table></div>
-<p class="mute">90/10: 90 % Welt-ETF, 10 % Cash ohne Zins. Welt-ETF und 90/10 mit Claudes Einzahlungen. Dein Wert hat den Stand deiner letzten Meldung.</p>
+<h2>Gewinn im Vergleich</h2><div class="wrap"><table id="fair" style="min-width:0"></table></div>
+<p class="mute">Welt-ETF: 100 % des Depotwerts, mit Claudes Einzahlungen. Dein Wert hat den Stand deiner letzten Meldung.</p>
 <h2>Verlauf (in % seit Beginn des Zeitraums)</h2><div class="card"><div id="rng"></div><svg id="ch" viewBox="0 0 600 340"></svg>
 <div class="leg"><span><i style="background:var(--c1)"></i>Claude</span><span><i style="background:var(--c2)"></i>Welt-ETF</span><span><i style="background:var(--c3)"></i>Du (gestrichelt)</span><span style="color:var(--gain)">▲ Kauf</span><span style="color:var(--loss)">▼ Verkauf</span><span>● Einzahlung</span></div></div>
 <h2>Positionen</h2><div class="cards" id="pos"></div>
@@ -200,7 +200,7 @@ fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
  if(K){
   const u=d.user[d.user.length-1],ue=u&&u.value!=null?u.value-d.start-u.deposits:null;
   document.getElementById('fair').innerHTML='<tr><th>Depot</th><th>Rendite</th><th>Gewinn</th></tr>'
-   +[['Claude',cc,K.claude_eur],['Du',uu,ue],['Welt-ETF',bb,K.etf_eur],['90/10',K.mix_idx-100,K.mix_eur]].map(r=>'<tr><td>'+r[0]+'</td><td>'+pc(r[1])+'</td><td>'+eu(r[2])+'</td></tr>').join('');
+   +[['Claude',cc,K.claude_eur],['Du',uu,ue],['Welt-ETF',bb,K.etf_eur]].map(r=>'<tr><td>'+r[0]+'</td><td>'+pc(r[1])+'</td><td>'+eu(r[2])+'</td></tr>').join('');
   document.getElementById('vs').innerHTML='<tr><th>Titel</th><th>Gewinn</th><th>gegen ETF</th></tr>'
    +K.positions.map(r=>'<tr><td>'+esc2(r.name)+(r.open?'':' *')+'</td><td>'+eu(r.gain)+'</td><td>'+eu(r.diff)+'</td></tr>').join('')
    +'<tr><td><b>Summe</b></td><td>'+eu(K.positions.reduce((s,r)=>s+r.gain,0))+'</td><td>'+eu(K.positions.reduce((s,r)=>s+r.diff,0))+'</td></tr>';
