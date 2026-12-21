@@ -1,6 +1,6 @@
 {
- "updated": "21.12.2026 21:47 Uhr",
- "value": 275813.06,
+ "updated": "21.12.2026 22:20 Uhr",
+ "value": 275859.5,
  "cash": 30703.28,
  "reserve": 30000,
  "rate": 365,
@@ -283,8 +283,8 @@
   },
   {
    "date": "2026-12-21",
-   "value": 275813.06,
-   "idx": 97.21,
+   "value": 275859.5,
+   "idx": 97.23,
    "bench": 100.78
   }
  ],
@@ -519,17 +519,17 @@
    "ticker": "LLY",
    "qty": 19,
    "buy": 1143.57,
-   "price": 1227.37,
-   "pct": 7.33,
-   "value": 23320.07,
+   "price": 1228.5,
+   "pct": 7.43,
+   "value": 23341.57,
    "stop": 0.12,
-   "gain": 1592.24,
+   "gain": 1613.74,
    "region": "USA",
    "sector": "Gesundheit",
    "origin": "eigene Recherche",
    "trail": true,
    "stop_price": 1171.01,
-   "stop_dist": 4.6,
+   "stop_dist": 4.7,
    "weight": 8.5
   },
   {
@@ -555,35 +555,35 @@
    "ticker": "JPM",
    "qty": 40,
    "buy": 295.95,
-   "price": 286.53,
-   "pct": -3.18,
-   "value": 11461.08,
+   "price": 285.92,
+   "pct": -3.39,
+   "value": 11436.89,
    "stop": 0.2,
-   "gain": -376.92,
+   "gain": -401.11,
    "region": "USA",
    "sector": "Finanzen",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 236.76,
-   "stop_dist": 17.4,
-   "weight": 4.2
+   "stop_dist": 17.2,
+   "weight": 4.1
   },
   {
    "name": "TSMC",
    "ticker": "TSM",
    "qty": 30,
    "buy": 373.54,
-   "price": 333.07,
-   "pct": -10.83,
-   "value": 9992.23,
+   "price": 334.62,
+   "pct": -10.42,
+   "value": 10038.73,
    "stop": 0.25,
-   "gain": -1213.97,
+   "gain": -1167.47,
    "region": "Asien",
    "sector": "Technologie",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 280.16,
-   "stop_dist": 15.9,
+   "stop_dist": 16.3,
    "weight": 3.6
   },
   {
@@ -609,11 +609,11 @@
    "ticker": "GOOGL",
    "qty": 22,
    "buy": 262.7,
-   "price": 271.0,
-   "pct": 3.16,
-   "value": 5962.01,
+   "price": 271.18,
+   "pct": 3.23,
+   "value": 5966.04,
    "stop": 0.25,
-   "gain": 182.61,
+   "gain": 186.64,
    "region": "USA",
    "sector": "Technologie",
    "origin": "durch Nutzerthema angestoßen",
@@ -645,11 +645,11 @@
    "ticker": "MSFT",
    "qty": 5.0,
    "buy": 449.1835,
-   "price": 429.04,
-   "pct": -4.48,
-   "value": 2145.19,
+   "price": 428.76,
+   "pct": -4.55,
+   "value": 2143.79,
    "stop": 0.2,
-   "gain": -100.73,
+   "gain": -102.13,
    "region": "USA",
    "sector": "Technologie",
    "origin": "eigene Recherche",
@@ -983,7 +983,7 @@
   "mdd": -8.95,
   "mdd_b": -7.19,
   "vol": 21.0,
-  "beta": 0.94
+  "beta": 0.95
  },
  "alloc": {
   "region": {
@@ -992,7 +992,7 @@
    "Schwellenländer": 10.0,
    "Global": 8.1,
    "Europa": 22.0,
-   "USA": 15.7,
+   "USA": 15.6,
    "Asien": 3.6,
    "Japan": 3.5
   },
@@ -1003,7 +1003,7 @@
    "Technologie": 15.5,
    "Gesundheit": 8.5,
    "Energie": 7.9,
-   "Finanzen": 4.2,
+   "Finanzen": 4.1,
    "Industrie": 4.2,
    "Telekommunikation": 1.0
   }
@@ -1013,16 +1013,16 @@
    "ticker": "MSFT",
    "name": "Microsoft",
    "isin": "US5949181045",
-   "reason": "Azure +48 %, Auftragsbestand 677 Mrd $, KGV etwa 24. Risiken: OpenAI verfehlt Umsatzziel um knapp 20 %, EU stuft Azure als Gatekeeper ein, gleiche KI-Wette wie ASML TSMC Alphabet",
+   "reason": "5 Stueck im Depot, gleiche KI-Wette wie ASML und TSMC",
    "ccy": "USD",
    "entry": 490.0,
-   "entry_note": "Tranche 1 gekauft. Tranche 2 (etwa 1 % des Depots) erst bei stabilem Nasdaq und mit Live-Kurs, nicht aus der Backup-Reserve",
-   "to_entry": -6.3,
-   "price": 459.08,
-   "day": 1.23,
-   "below_high": -17.9,
-   "ls_eur": 429.12,
-   "ls_age": 1
+   "entry_note": "Tranche 2 gestrichen, nur beobachten",
+   "to_entry": -6.4,
+   "price": 458.76,
+   "day": 1.16,
+   "below_high": -18.0,
+   "ls_eur": 429.55,
+   "ls_age": 4
   },
   {
    "ticker": "NVDA",
@@ -1033,11 +1033,11 @@
    "entry": null,
    "entry_note": "Kein Kauf, neu bewerten wenn die Untersuchungen abgeschlossen und Strafen bezifferbar sind",
    "to_entry": null,
-   "price": 141.36,
-   "day": 0.06,
+   "price": 141.44,
+   "day": 0.11,
    "below_high": -41.9,
-   "ls_eur": 132.14,
-   "ls_age": 4
+   "ls_eur": 132.28,
+   "ls_age": 7
   },
   {
    "ticker": "NOVO-B.CO",
@@ -1051,7 +1051,7 @@
    "price": 269.6,
    "day": -1.23,
    "below_high": -34.2,
-   "ls_eur": 35.78,
+   "ls_eur": 35.77,
    "ls_age": 5
   },
   {
@@ -1066,8 +1066,8 @@
    "price": 581.0,
    "day": 0.66,
    "below_high": -3.6,
-   "ls_eur": 579.8,
-   "ls_age": 6
+   "ls_eur": 580.1,
+   "ls_age": 9
   },
   {
    "ticker": "NESN.SW",
@@ -1081,8 +1081,38 @@
    "price": 84.87,
    "day": -0.36,
    "below_high": -4.6,
-   "ls_eur": 91.78,
-   "ls_age": 1
+   "ls_eur": 91.83,
+   "ls_age": 3
+  },
+  {
+   "ticker": "EOAN.DE",
+   "name": "E.ON",
+   "isin": "DE000ENAG999",
+   "reason": "Regulierte Netze, KGV 2027 etwa 15, Risiko Zinsen und Schulden",
+   "ccy": "EUR",
+   "entry": 17.5,
+   "entry_note": "Nur bei Ruecksetzer",
+   "to_entry": 7.4,
+   "price": 18.8,
+   "day": -0.48,
+   "below_high": -7.8,
+   "ls_eur": 18.85,
+   "ls_age": 5
+  },
+  {
+   "ticker": "LIN",
+   "name": "Linde",
+   "isin": "IE000S9YS762",
+   "reason": "Industriegase mit hoher Qualitaet, Bewertung hoch",
+   "ccy": "USD",
+   "entry": 460.0,
+   "entry_note": "Nur bei Ruecksetzer",
+   "to_entry": 8.8,
+   "price": 500.5,
+   "day": 1.49,
+   "below_high": -8.7,
+   "ls_eur": 468.6,
+   "ls_age": 4
   }
  ],
  "origin": [
@@ -1090,15 +1120,15 @@
    "name": "eigene Recherche",
    "n": 12,
    "cost": 243243,
-   "gain": -4095.08,
-   "pct": -1.68
+   "gain": -4052.67,
+   "pct": -1.67
   },
   {
    "name": "durch Nutzerthema angestoßen",
    "n": 1,
    "cost": 5779,
-   "gain": 182.61,
-   "pct": 3.16
+   "gain": 186.64,
+   "pct": 3.23
   }
  ],
  "intraday": [
@@ -1176,6 +1206,11 @@
    "t": "2026-12-21 21:47",
    "v": 97.21,
    "b": 100.78
+  },
+  {
+   "t": "2026-12-21 22:20",
+   "v": 97.23,
+   "b": 100.78
   }
  ],
  "start": 279700,
@@ -1189,12 +1224,12 @@
     "ccy": "EUR",
     "qty": 0.0132,
     "basis": 555.35,
-    "price": 41738.45,
+    "price": 41972.81,
     "unit": "EUR",
     "src": "Yahoo",
-    "value": 550.95,
-    "gain": -4.4,
-    "pct": -0.79,
+    "value": 554.04,
+    "gain": -1.31,
+    "pct": -0.24,
     "coupon": null,
     "maturity": null,
     "since": "2026-12-16",
@@ -1208,12 +1243,12 @@
     "ccy": "EUR",
     "qty": 0.533309,
     "basis": 735.0,
-    "price": 1369.77,
+    "price": 1381.46,
     "unit": "EUR",
     "src": "Yahoo",
-    "value": 730.51,
-    "gain": -4.49,
-    "pct": -0.61,
+    "value": 736.75,
+    "gain": 1.75,
+    "pct": 0.24,
     "coupon": null,
     "maturity": null,
     "since": "2026-12-16",
@@ -1229,7 +1264,7 @@
     "basis": 3918.29,
     "price": 102.95,
     "unit": "%",
-    "src": "Lang & Schwarz (6 Min.)",
+    "src": "Lang & Schwarz (3 Min.)",
     "value": 3908.8,
     "gain": -9.49,
     "pct": -0.24,
@@ -1249,16 +1284,16 @@
     "price": 99.7,
     "unit": "%",
     "src": "letzter Kurs (Übertragskurs, 2026-12-16)",
-    "value": 2185.8,
-    "gain": -6.56,
-    "pct": -0.3,
+    "value": 2186.04,
+    "gain": -6.32,
+    "pct": -0.29,
     "coupon": 4.75,
     "maturity": "2028-03",
     "since": "2026-12-16",
     "note": "Depotuebertrag, Nennwert als EUR-Gegenwert, Kurs manuell, Dollarkurs live"
    }
   ],
-  "value": 7376.06,
+  "value": 7385.63,
   "basis": 7401.0
  },
  "warnings": []

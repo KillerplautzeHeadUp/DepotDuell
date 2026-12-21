@@ -17,7 +17,9 @@
   "NVDA",
   "NOVO-B.CO",
   "MUV2.DE",
-  "NESN.SW"
+  "NESN.SW",
+  "EOAN.DE",
+  "LIN"
  ],
  "positions": [
   {
@@ -78,7 +80,7 @@
    "qty": 19,
    "buy": 1143.57,
    "stop": 0.12,
-   "last": 1227.3723,
+   "last": 1228.5036,
    "cls": "stock",
    "since": "2026-10-23",
    "trail": true,
@@ -105,7 +107,7 @@
    "qty": 40,
    "buy": 295.95,
    "stop": 0.2,
-   "last": 286.527,
+   "last": 285.9222,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US46625H1005"
@@ -117,7 +119,7 @@
    "qty": 30,
    "buy": 373.54,
    "stop": 0.25,
-   "last": 333.0745,
+   "last": 334.6242,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US8740391003",
@@ -144,7 +146,7 @@
    "qty": 22,
    "buy": 262.7,
    "stop": 0.25,
-   "last": 271.0003,
+   "last": 271.1835,
    "cls": "stock",
    "since": "2026-10-29",
    "isin": "US02079K3059",
@@ -170,7 +172,7 @@
    "qty": 5.0,
    "buy": 449.1835,
    "stop": 0.2,
-   "last": 429.0383,
+   "last": 428.7571,
    "cls": "stock",
    "since": "2026-11-28",
    "isin": "US5949181045",
@@ -478,7 +480,7 @@
    "note": "Wochenrate"
   }
  ],
- "last_fx": 1.0700910091400146,
+ "last_fx": 1.0699764490127563,
  "orders": [],
  "tax": {
   "year": 2026,
@@ -506,10 +508,10 @@
   "MSFT": {
    "name": "Microsoft",
    "isin": "US5949181045",
-   "reason": "Azure +48 %, Auftragsbestand 677 Mrd $, KGV etwa 24. Risiken: OpenAI verfehlt Umsatzziel um knapp 20 %, EU stuft Azure als Gatekeeper ein, gleiche KI-Wette wie ASML TSMC Alphabet",
+   "reason": "5 Stueck im Depot, gleiche KI-Wette wie ASML und TSMC",
    "entry": 490.0,
-   "entry_note": "Tranche 1 gekauft. Tranche 2 (etwa 1 % des Depots) erst bei stabilem Nasdaq und mit Live-Kurs, nicht aus der Backup-Reserve",
-   "added": "2026-12-12"
+   "entry_note": "Tranche 2 gestrichen, nur beobachten",
+   "added": "2026-12-21"
   },
   "NVDA": {
    "name": "Nvidia",
@@ -542,6 +544,22 @@
    "entry": 78.0,
    "entry_note": "Einstieg nur bei Rücksetzer, Jahreszahlen am 18.02.2027",
    "added": "2026-12-12"
+  },
+  "EOAN.DE": {
+   "name": "E.ON",
+   "isin": "DE000ENAG999",
+   "reason": "Regulierte Netze, KGV 2027 etwa 15, Risiko Zinsen und Schulden",
+   "entry": 17.5,
+   "entry_note": "Nur bei Ruecksetzer",
+   "added": "2026-12-21"
+  },
+  "LIN": {
+   "name": "Linde",
+   "isin": "IE000S9YS762",
+   "reason": "Industriegase mit hoher Qualitaet, Bewertung hoch",
+   "entry": 460.0,
+   "entry_note": "Nur bei Ruecksetzer",
+   "added": "2026-12-21"
   }
  },
  "fremd": [
@@ -556,10 +574,10 @@
    "ref_price": 42065.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 41738.4492,
+   "price": 41972.8086,
    "price_src": "Yahoo",
    "price_date": "2026-12-21",
-   "value": 550.95
+   "value": 554.04
   },
   {
    "name": "Ethereum",
@@ -572,10 +590,10 @@
    "ref_price": 1377.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 1369.77,
+   "price": 1381.46,
    "price_src": "Yahoo",
    "price_date": "2026-12-21",
-   "value": 730.51
+   "value": 736.75
   },
   {
    "name": "Katjes International 6,75 % 2028",
@@ -611,7 +629,7 @@
    "since": "2026-12-16",
    "note": "Depotuebertrag, Nennwert als EUR-Gegenwert, Kurs manuell, Dollarkurs live",
    "ref_fx": 1.06689,
-   "value": 2185.8
+   "value": 2186.04
   }
  ],
  "fremd_closed": []
