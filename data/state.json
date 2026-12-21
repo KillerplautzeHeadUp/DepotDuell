@@ -27,7 +27,7 @@
    "qty": 550.0,
    "buy": 129.3567,
    "stop": null,
-   "last": 130.155,
+   "last": 130.79,
    "cls": "etf",
    "since": "2026-10-23",
    "isin": "IE00B4L5Y983"
@@ -39,7 +39,7 @@
    "qty": 615,
    "buy": 45.4,
    "stop": null,
-   "last": 44.667,
+   "last": 44.905,
    "cls": "etf",
    "since": "2026-10-23",
    "isin": "IE00BKM4GZ66",
@@ -52,7 +52,7 @@
    "qty": 205,
    "buy": 116.37,
    "stop": null,
-   "last": 109.8,
+   "last": 109.25,
    "cls": "gold",
    "since": "2026-10-23",
    "isin": "DE000A0S9GB0",
@@ -65,7 +65,7 @@
    "qty": 19,
    "buy": 1393.2,
    "stop": 0.25,
-   "last": 1322.6,
+   "last": 1319.2,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "NL0010273215",
@@ -78,13 +78,13 @@
    "qty": 19,
    "buy": 1143.57,
    "stop": 0.12,
-   "last": 1225.4616,
+   "last": 1227.5524,
    "cls": "stock",
    "since": "2026-10-23",
    "trail": true,
    "high": 1330.6954128724346,
    "isin": "US5324571083",
-   "stop_alert": "2026-12-19"
+   "stop_alert": "2026-12-21"
   },
   {
    "name": "TotalEnergies",
@@ -93,7 +93,7 @@
    "qty": 280,
    "buy": 81.54,
    "stop": 0.2,
-   "last": 76.57,
+   "last": 77.8,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "FR0000120271"
@@ -105,7 +105,7 @@
    "qty": 40,
    "buy": 295.95,
    "stop": 0.2,
-   "last": 283.515,
+   "last": 283.9987,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US46625H1005"
@@ -117,7 +117,7 @@
    "qty": 30,
    "buy": 373.54,
    "stop": 0.25,
-   "last": 330.8839,
+   "last": 331.4485,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US8740391003",
@@ -131,7 +131,7 @@
    "qty": 45,
    "buy": 256.8,
    "stop": 0.2,
-   "last": 255.75,
+   "last": 259.95,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "DE0007236101",
@@ -144,11 +144,11 @@
    "qty": 22,
    "buy": 262.7,
    "stop": 0.25,
-   "last": 263.2552,
+   "last": 263.7044,
    "cls": "stock",
    "since": "2026-10-29",
    "isin": "US02079K3059",
-   "dev_alert": "2026-11-25"
+   "dev_alert": "2026-12-21"
   },
   {
    "name": "iShares Core MSCI Japan IMI",
@@ -158,7 +158,7 @@
    "qty": 134.0435,
    "buy": 72.7216,
    "stop": null,
-   "last": 72.27,
+   "last": 72.68,
    "cls": "etf",
    "since": "2026-10-30",
    "dev_alert": "2026-11-20"
@@ -170,7 +170,7 @@
    "qty": 5.0,
    "buy": 449.1835,
    "stop": 0.2,
-   "last": 421.3631,
+   "last": 422.082,
    "cls": "stock",
    "since": "2026-11-28",
    "isin": "US5949181045",
@@ -184,7 +184,7 @@
    "qty": 100.0,
    "buy": 26.96,
    "stop": 0.2,
-   "last": 27.95,
+   "last": 28.27,
    "cls": "stock",
    "since": "2026-12-13",
    "isin": "DE0005557508"
@@ -478,7 +478,7 @@
    "note": "Wochenrate"
   }
  ],
- "last_fx": 1.0730650424957275,
+ "last_fx": 1.071237325668335,
  "orders": [],
  "tax": {
   "year": 2026,
@@ -487,7 +487,7 @@
   "base": -3901.03,
   "paid": 0.0
  },
- "div_checked": "2026-12-19",
+ "div_checked": "2026-12-21",
  "core": {
   "share": 0.5,
   "paused": false,
@@ -556,10 +556,10 @@
    "ref_price": 42065.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 43229.9414,
+   "price": 42153.9805,
    "price_src": "Yahoo",
-   "price_date": "2026-12-19",
-   "value": 570.64
+   "price_date": "2026-12-21",
+   "value": 556.43
   },
   {
    "name": "Ethereum",
@@ -572,10 +572,10 @@
    "ref_price": 1377.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 1443.4,
+   "price": 1392.86,
    "price_src": "Yahoo",
-   "price_date": "2026-12-19",
-   "value": 769.78
+   "price_date": "2026-12-21",
+   "value": 742.82
   },
   {
    "name": "Katjes International 6,75 % 2028",
@@ -593,7 +593,7 @@
    "note": "Depotuebertrag, Nennwert in EUR",
    "price": 102.95,
    "price_src": "Lang & Schwarz",
-   "price_date": "2026-12-19",
+   "price_date": "2026-12-21",
    "value": 3908.8
   },
   {
@@ -611,7 +611,7 @@
    "since": "2026-12-16",
    "note": "Depotuebertrag, Nennwert als EUR-Gegenwert, Kurs manuell, Dollarkurs live",
    "ref_fx": 1.06689,
-   "value": 2179.74
+   "value": 2183.46
   }
  ],
  "fremd_closed": []
