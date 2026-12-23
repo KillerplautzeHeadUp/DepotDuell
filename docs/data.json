@@ -5,105 +5,105 @@
     "name": "Eli Lilly",
     "open": true,
     "invest": 21729,
-    "gain": 1784.17,
-    "etf_gain": 265.09,
-    "diff": 1519.08
+    "gain": 1976.99,
+    "etf_gain": 275.96,
+    "diff": 1701.03
    },
    {
     "name": "Alphabet (Klasse A)",
     "open": true,
     "invest": 5780,
-    "gain": 191.55,
-    "etf_gain": -23.89,
-    "diff": 215.44
+    "gain": 179.88,
+    "etf_gain": -21.04,
+    "diff": 200.92
    },
    {
     "name": "Siemens",
     "open": true,
     "invest": 11557,
-    "gain": 332.0,
-    "etf_gain": 141.0,
-    "diff": 191.0
+    "gain": 302.75,
+    "etf_gain": 146.77,
+    "diff": 155.98
    },
    {
     "name": "Deutsche Telekom",
     "open": true,
     "invest": 2697,
-    "gain": 222.0,
-    "etf_gain": 96.6,
-    "diff": 125.4
+    "gain": 220.0,
+    "etf_gain": 97.98,
+    "diff": 122.02
    },
    {
     "name": "iShares Core MSCI World",
     "open": true,
     "invest": 91131,
-    "gain": 1081.52,
-    "etf_gain": 1008.84,
-    "diff": 72.68
-   },
-   {
-    "name": "iShares Core MSCI Japan IMI",
-    "open": true,
-    "invest": 9749,
-    "gain": -9.26,
-    "etf_gain": 147.5,
-    "diff": -156.76
+    "gain": 1130.73,
+    "etf_gain": 1054.36,
+    "diff": 76.37
    },
    {
     "name": "Microsoft",
     "open": true,
     "invest": 2247,
-    "gain": -98.51,
-    "etf_gain": 70.04,
-    "diff": -168.55
+    "gain": -97.22,
+    "etf_gain": 71.19,
+    "diff": -168.41
+   },
+   {
+    "name": "iShares Core MSCI Japan IMI",
+    "open": true,
+    "invest": 9749,
+    "gain": -32.05,
+    "etf_gain": 152.38,
+    "diff": -184.43
    },
    {
     "name": "JPMorgan Chase",
     "open": true,
     "invest": 11839,
-    "gain": -322.51,
-    "etf_gain": 144.44,
-    "diff": -466.95
+    "gain": -244.14,
+    "etf_gain": 150.36,
+    "diff": -394.5
    },
    {
     "name": "TotalEnergies",
     "open": true,
     "invest": 22832,
-    "gain": -807.4,
-    "etf_gain": 278.55,
-    "diff": -1085.95
+    "gain": -703.8,
+    "etf_gain": 289.97,
+    "diff": -993.77
    },
    {
     "name": "iShares Core MSCI EM IMI",
     "open": true,
     "invest": 27922,
-    "gain": -772.82,
-    "etf_gain": 340.65,
-    "diff": -1113.47
+    "gain": -751.91,
+    "etf_gain": 354.61,
+    "diff": -1106.52
    },
    {
     "name": "TSMC",
     "open": true,
     "invest": 11207,
-    "gain": -1457.79,
-    "etf_gain": 136.73,
-    "diff": -1594.52
+    "gain": -1451.38,
+    "etf_gain": 142.33,
+    "diff": -1593.71
    },
    {
     "name": "Xetra-Gold",
     "open": true,
     "invest": 23857,
-    "gain": -1636.9,
-    "etf_gain": 291.05,
-    "diff": -1927.95
+    "gain": -1694.3,
+    "etf_gain": 302.98,
+    "diff": -1997.28
    },
    {
     "name": "ASML",
     "open": true,
     "invest": 26472,
-    "gain": -2518.88,
-    "etf_gain": 322.96,
-    "diff": -2841.84
+    "gain": -2454.28,
+    "etf_gain": 336.19,
+    "diff": -2790.47
    },
    {
     "name": "Bitcoin",
@@ -114,11 +114,11 @@
     "diff": -3944.3
    }
   ],
-  "claude_eur": -8005.54,
-  "etf_eur": 3501.14
+  "claude_eur": -7611.44,
+  "etf_eur": 3643.01
  },
- "updated": "23.12.2026 13:59 Uhr",
- "value": 275690.96,
+ "updated": "23.12.2026 20:30 Uhr",
+ "value": 276085.06,
  "cash": 10720.48,
  "reserve": 30000,
  "rate": 365,
@@ -413,9 +413,9 @@
   },
   {
    "date": "2026-12-23",
-   "value": 275690.96,
-   "idx": 97.16,
-   "bench": 101.22
+   "value": 276085.06,
+   "idx": 97.3,
+   "bench": 101.27
   }
  ],
  "user": [
@@ -577,11 +577,11 @@
    "ticker": "EUNL.DE",
    "qty": 703.0,
    "buy": 129.6273,
-   "price": 131.17,
-   "pct": 1.19,
-   "value": 92212.51,
+   "price": 131.24,
+   "pct": 1.24,
+   "value": 92261.72,
    "stop": null,
-   "gain": 1084.52,
+   "gain": 1133.73,
    "region": "Welt",
    "sector": "ETF breit",
    "origin": "eigene Recherche",
@@ -595,11 +595,11 @@
    "ticker": "IS3N.DE",
    "qty": 615,
    "buy": 45.4,
-   "price": 44.15,
-   "pct": -2.76,
-   "value": 27149.18,
+   "price": 44.18,
+   "pct": -2.69,
+   "value": 27170.09,
    "stop": null,
-   "gain": -771.82,
+   "gain": -750.91,
    "region": "Schwellenländer",
    "sector": "ETF breit",
    "origin": "eigene Recherche",
@@ -613,35 +613,35 @@
    "ticker": "4GLD.DE",
    "qty": 205,
    "buy": 116.37,
-   "price": 108.39,
-   "pct": -6.86,
-   "value": 22219.95,
+   "price": 108.11,
+   "pct": -7.1,
+   "value": 22162.55,
    "stop": null,
-   "gain": -1635.9,
+   "gain": -1693.3,
    "region": "Global",
    "sector": "Gold",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": null,
    "stop_dist": null,
-   "weight": 8.1
+   "weight": 8.0
   },
   {
    "name": "ASML",
    "ticker": "ASML.AS",
    "qty": 19,
    "buy": 1393.2,
-   "price": 1258.8,
-   "pct": -9.65,
-   "value": 23917.2,
+   "price": 1262.2,
+   "pct": -9.4,
+   "value": 23981.8,
    "stop": 0.25,
-   "gain": -2553.6,
+   "gain": -2489.0,
    "region": "Europa",
    "sector": "Technologie",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 1044.9,
-   "stop_dist": 17.0,
+   "stop_dist": 17.2,
    "weight": 8.7
   },
   {
@@ -649,35 +649,35 @@
    "ticker": "LLY",
    "qty": 19,
    "buy": 1143.57,
-   "price": 1237.53,
-   "pct": 8.22,
-   "value": 23513.0,
+   "price": 1247.67,
+   "pct": 9.1,
+   "value": 23705.82,
    "stop": 0.12,
-   "gain": 1785.17,
+   "gain": 1977.99,
    "region": "USA",
    "sector": "Gesundheit",
    "origin": "eigene Recherche",
    "trail": true,
    "stop_price": 1171.01,
-   "stop_dist": 5.4,
-   "weight": 8.5
+   "stop_dist": 6.1,
+   "weight": 8.6
   },
   {
    "name": "TotalEnergies",
    "ticker": "TTE.PA",
    "qty": 280,
    "buy": 81.54,
-   "price": 78.66,
-   "pct": -3.53,
-   "value": 22024.8,
+   "price": 79.03,
+   "pct": -3.08,
+   "value": 22128.4,
    "stop": 0.2,
-   "gain": -806.4,
+   "gain": -702.8,
    "region": "Europa",
    "sector": "Energie",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 65.23,
-   "stop_dist": 17.1,
+   "stop_dist": 17.5,
    "weight": 8.0
   },
   {
@@ -685,17 +685,17 @@
    "ticker": "JPM",
    "qty": 40,
    "buy": 295.95,
-   "price": 287.91,
-   "pct": -2.72,
-   "value": 11516.49,
+   "price": 289.87,
+   "pct": -2.05,
+   "value": 11594.86,
    "stop": 0.2,
-   "gain": -321.51,
+   "gain": -243.14,
    "region": "USA",
    "sector": "Finanzen",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 236.76,
-   "stop_dist": 17.8,
+   "stop_dist": 18.3,
    "weight": 4.2
   },
   {
@@ -703,11 +703,11 @@
    "ticker": "TSM",
    "qty": 30,
    "buy": 373.54,
-   "price": 324.98,
-   "pct": -13.0,
-   "value": 9749.41,
+   "price": 325.19,
+   "pct": -12.94,
+   "value": 9755.82,
    "stop": 0.25,
-   "gain": -1456.79,
+   "gain": -1450.38,
    "region": "Asien",
    "sector": "Technologie",
    "origin": "eigene Recherche",
@@ -721,17 +721,17 @@
    "ticker": "SIE.DE",
    "qty": 45,
    "buy": 256.8,
-   "price": 264.2,
-   "pct": 2.88,
-   "value": 11889.0,
+   "price": 263.55,
+   "pct": 2.63,
+   "value": 11859.75,
    "stop": 0.2,
-   "gain": 333.0,
+   "gain": 303.75,
    "region": "Europa",
    "sector": "Industrie",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 205.44,
-   "stop_dist": 22.2,
+   "stop_dist": 22.0,
    "weight": 4.3
   },
   {
@@ -739,17 +739,17 @@
    "ticker": "GOOGL",
    "qty": 22,
    "buy": 262.7,
-   "price": 271.45,
-   "pct": 3.33,
-   "value": 5971.95,
+   "price": 270.92,
+   "pct": 3.13,
+   "value": 5960.28,
    "stop": 0.25,
-   "gain": 192.55,
+   "gain": 180.88,
    "region": "USA",
    "sector": "Technologie",
    "origin": "durch Nutzerthema angestoßen",
    "trail": false,
    "stop_price": 197.02,
-   "stop_dist": 27.4,
+   "stop_dist": 27.3,
    "weight": 2.2
   },
   {
@@ -757,11 +757,11 @@
    "ticker": "EUNN.DE",
    "qty": 134.0435,
    "buy": 72.7216,
-   "price": 72.66,
-   "pct": -0.08,
-   "value": 9739.6,
+   "price": 72.49,
+   "pct": -0.32,
+   "value": 9716.81,
    "stop": null,
-   "gain": -8.26,
+   "gain": -31.04,
    "region": "Japan",
    "sector": "ETF breit",
    "origin": "eigene Recherche",
@@ -775,11 +775,11 @@
    "ticker": "MSFT",
    "qty": 5.0,
    "buy": 449.1835,
-   "price": 429.68,
-   "pct": -4.34,
-   "value": 2148.39,
+   "price": 429.94,
+   "pct": -4.29,
+   "value": 2149.68,
    "stop": 0.2,
-   "gain": -97.53,
+   "gain": -96.24,
    "region": "USA",
    "sector": "Technologie",
    "origin": "eigene Recherche",
@@ -793,11 +793,11 @@
    "ticker": "DTE.DE",
    "qty": 100.0,
    "buy": 26.96,
-   "price": 29.19,
-   "pct": 8.27,
-   "value": 2919.0,
+   "price": 29.17,
+   "pct": 8.2,
+   "value": 2917.0,
    "stop": 0.2,
-   "gain": 223.0,
+   "gain": 221.0,
    "region": "Europa",
    "sector": "Telekommunikation",
    "origin": "eigene Recherche",
@@ -1122,25 +1122,25 @@
   "mdd": -8.95,
   "mdd_b": -7.19,
   "vol": 20.6,
-  "beta": 0.94
+  "beta": 0.95
  },
  "alloc": {
   "region": {
    "Cash": 3.9,
    "Welt": 33.4,
    "Schwellenländer": 9.8,
-   "Global": 8.1,
+   "Global": 8.0,
    "Europa": 22.1,
-   "USA": 15.7,
+   "USA": 15.8,
    "Asien": 3.5,
    "Japan": 3.5
   },
   "sector": {
    "Cash": 3.9,
    "ETF breit": 46.7,
-   "Gold": 8.1,
+   "Gold": 8.0,
    "Technologie": 15.2,
-   "Gesundheit": 8.5,
+   "Gesundheit": 8.6,
    "Energie": 8.0,
    "Finanzen": 4.2,
    "Industrie": 4.3,
@@ -1157,11 +1157,11 @@
    "entry": 490.0,
    "entry_note": "Tranche 2 gestrichen, nur beobachten",
    "to_entry": -6.3,
-   "price": 458.91,
-   "day": 0.11,
+   "price": 459.02,
+   "day": 0.1,
    "below_high": -17.9,
-   "ls_eur": 429.98,
-   "ls_age": 6
+   "ls_eur": 429.9,
+   "ls_age": 1
   },
   {
    "ticker": "NVDA",
@@ -1172,11 +1172,11 @@
    "entry": null,
    "entry_note": "Kein Kauf, neu bewerten wenn die Untersuchungen abgeschlossen und Strafen bezifferbar sind",
    "to_entry": null,
-   "price": 134.93,
-   "day": -0.7,
-   "below_high": -44.6,
-   "ls_eur": 127.07,
-   "ls_age": 2
+   "price": 138.71,
+   "day": 2.07,
+   "below_high": -43.0,
+   "ls_eur": 129.85,
+   "ls_age": 4
   },
   {
    "ticker": "NOVO-B.CO",
@@ -1187,11 +1187,11 @@
    "entry": 224.0,
    "entry_note": "Nicht vor den Jahreszahlen am 03.02.2027",
    "to_entry": 22.3,
-   "price": 273.85,
-   "day": 0.15,
+   "price": 273.95,
+   "day": 0.18,
    "below_high": -33.2,
-   "ls_eur": 36.62,
-   "ls_age": 4
+   "ls_eur": 36.68,
+   "ls_age": 5
   },
   {
    "ticker": "MUV2.DE",
@@ -1205,8 +1205,8 @@
    "price": 595.8,
    "day": 1.09,
    "below_high": -1.2,
-   "ls_eur": 595.4,
-   "ls_age": 7
+   "ls_eur": 594.5,
+   "ls_age": 2
   },
   {
    "ticker": "NESN.SW",
@@ -1216,12 +1216,12 @@
    "ccy": "CHF",
    "entry": 78.0,
    "entry_note": "Einstieg nur bei Rücksetzer, Jahreszahlen am 18.02.2027",
-   "to_entry": 11.0,
-   "price": 86.58,
-   "day": 0.59,
-   "below_high": -2.7,
-   "ls_eur": 93.53,
-   "ls_age": 2
+   "to_entry": 11.3,
+   "price": 86.81,
+   "day": 0.86,
+   "below_high": -2.5,
+   "ls_eur": 93.86,
+   "ls_age": 6
   },
   {
    "ticker": "EOAN.DE",
@@ -1232,11 +1232,11 @@
    "entry": 17.5,
    "entry_note": "Nur bei Ruecksetzer",
    "to_entry": 9.8,
-   "price": 19.22,
-   "day": 0.52,
+   "price": 19.21,
+   "day": 0.5,
    "below_high": -5.8,
-   "ls_eur": 19.21,
-   "ls_age": 1
+   "ls_eur": 19.25,
+   "ls_age": 4
   },
   {
    "ticker": "LIN",
@@ -1246,12 +1246,12 @@
    "ccy": "USD",
    "entry": 460.0,
    "entry_note": "Nur bei Ruecksetzer",
-   "to_entry": 9.3,
-   "price": 502.56,
-   "day": 0.2,
-   "below_high": -8.3,
-   "ls_eur": 471.6,
-   "ls_age": 7
+   "to_entry": 9.6,
+   "price": 504.21,
+   "day": 0.54,
+   "below_high": -8.0,
+   "ls_eur": 472.0,
+   "ls_age": 2
   }
  ],
  "origin": [
@@ -1259,15 +1259,15 @@
    "name": "eigene Recherche",
    "n": 12,
    "cost": 263225,
-   "gain": -4226.12,
-   "pct": -1.61
+   "gain": -3820.34,
+   "pct": -1.45
   },
   {
    "name": "durch Nutzerthema angestoßen",
    "n": 1,
    "cost": 5779,
-   "gain": 192.55,
-   "pct": 3.33
+   "gain": 180.88,
+   "pct": 3.13
   }
  ],
  "intraday": [
@@ -1380,6 +1380,11 @@
    "t": "2026-12-23 13:59",
    "v": 97.16,
    "b": 101.22
+  },
+  {
+   "t": "2026-12-23 20:30",
+   "v": 97.3,
+   "b": 101.27
   }
  ],
  "start": 279700,
@@ -1393,12 +1398,12 @@
     "ccy": "EUR",
     "qty": 0.0132,
     "basis": 555.35,
-    "price": 44222.95,
+    "price": 44083.51,
     "unit": "EUR",
     "src": "Yahoo",
-    "value": 583.74,
-    "gain": 28.39,
-    "pct": 5.11,
+    "value": 581.9,
+    "gain": 26.55,
+    "pct": 4.78,
     "coupon": null,
     "maturity": null,
     "since": "2026-12-16",
@@ -1412,12 +1417,12 @@
     "ccy": "EUR",
     "qty": 0.533309,
     "basis": 735.0,
-    "price": 1424.49,
+    "price": 1417.77,
     "unit": "EUR",
     "src": "Yahoo",
-    "value": 759.69,
-    "gain": 24.69,
-    "pct": 3.36,
+    "value": 756.11,
+    "gain": 21.11,
+    "pct": 2.87,
     "coupon": null,
     "maturity": null,
     "since": "2026-12-16",
@@ -1433,7 +1438,7 @@
     "basis": 3918.29,
     "price": 102.95,
     "unit": "%",
-    "src": "Lang & Schwarz (1 Min.)",
+    "src": "Lang & Schwarz (4 Min.)",
     "value": 3908.8,
     "gain": -9.49,
     "pct": -0.24,
@@ -1453,16 +1458,16 @@
     "price": 99.7,
     "unit": "%",
     "src": "letzter Kurs (Übertragskurs, 2026-12-16)",
-    "value": 2190.01,
-    "gain": -2.35,
-    "pct": -0.11,
+    "value": 2190.95,
+    "gain": -1.41,
+    "pct": -0.06,
     "coupon": 4.75,
     "maturity": "2028-03",
     "since": "2026-12-16",
     "note": "Depotuebertrag, Nennwert als EUR-Gegenwert, Kurs manuell, Dollarkurs live"
    }
   ],
-  "value": 7442.24,
+  "value": 7437.76,
   "basis": 7401.0
  },
  "warnings": []
