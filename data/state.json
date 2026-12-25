@@ -525,8 +525,8 @@
   "rule": "Cash-Quote unter 10 %"
  },
  "last_core": "2026-12-25",
- "last_report": "2026-12-18",
- "report_idx": 97.12,
+ "last_report": "2026-12-25",
+ "report_idx": 97.46,
  "watch_info": {
   "MSFT": {
    "name": "Microsoft",
@@ -597,10 +597,10 @@
    "ref_price": 42065.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 47031.9102,
+   "price": 46200.5508,
    "price_src": "Yahoo",
    "price_date": "2026-12-25",
-   "value": 620.82
+   "value": 609.85
   },
   {
    "name": "Ethereum",
@@ -613,10 +613,10 @@
    "ref_price": 1377.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 1504.76,
+   "price": 1470.5601,
    "price_src": "Yahoo",
    "price_date": "2026-12-25",
-   "value": 802.5
+   "value": 784.26
   },
   {
    "name": "Katjes International 6,75 % 2028",
