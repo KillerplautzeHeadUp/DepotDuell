@@ -29,7 +29,7 @@
    "qty": 703.0,
    "buy": 129.6273,
    "stop": null,
-   "last": 132.2,
+   "last": 132.26,
    "cls": "etf",
    "since": "2026-10-23",
    "isin": "IE00B4L5Y983"
@@ -41,7 +41,7 @@
    "qty": 615,
    "buy": 45.4,
    "stop": null,
-   "last": 43.94,
+   "last": 44.145,
    "cls": "etf",
    "since": "2026-10-23",
    "isin": "IE00BKM4GZ66",
@@ -54,7 +54,7 @@
    "qty": 205,
    "buy": 116.37,
    "stop": null,
-   "last": 108.53,
+   "last": 108.23,
    "cls": "gold",
    "since": "2026-10-23",
    "isin": "DE000A0S9GB0",
@@ -67,7 +67,7 @@
    "qty": 19,
    "buy": 1393.2,
    "stop": 0.25,
-   "last": 1253.8,
+   "last": 1289.8,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "NL0010273215",
@@ -80,7 +80,7 @@
    "qty": 19,
    "buy": 1143.57,
    "stop": 0.12,
-   "last": 1263.6922,
+   "last": 1262.105,
    "cls": "stock",
    "since": "2026-10-23",
    "trail": true,
@@ -95,7 +95,7 @@
    "qty": 280,
    "buy": 81.54,
    "stop": 0.2,
-   "last": 79.61,
+   "last": 79.6,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "FR0000120271"
@@ -107,7 +107,7 @@
    "qty": 40,
    "buy": 295.95,
    "stop": 0.2,
-   "last": 291.6263,
+   "last": 291.4943,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US46625H1005"
@@ -119,7 +119,7 @@
    "qty": 30,
    "buy": 373.54,
    "stop": 0.25,
-   "last": 325.9006,
+   "last": 322.3477,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US8740391003",
@@ -133,7 +133,7 @@
    "qty": 45,
    "buy": 256.8,
    "stop": 0.2,
-   "last": 264.2,
+   "last": 263.45,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "DE0007236101",
@@ -146,7 +146,7 @@
    "qty": 22,
    "buy": 262.7,
    "stop": 0.25,
-   "last": 274.2224,
+   "last": 270.7001,
    "cls": "stock",
    "since": "2026-10-29",
    "isin": "US02079K3059",
@@ -160,7 +160,7 @@
    "qty": 135.5541,
    "buy": 72.719,
    "stop": null,
-   "last": 72.24,
+   "last": 72.6,
    "cls": "etf",
    "since": "2026-10-30",
    "dev_alert": "2026-11-20"
@@ -172,7 +172,7 @@
    "qty": 5.0,
    "buy": 449.1835,
    "stop": 0.2,
-   "last": 436.859,
+   "last": 435.7983,
    "cls": "stock",
    "since": "2026-11-28",
    "isin": "US5949181045",
@@ -186,7 +186,7 @@
    "qty": 100.0,
    "buy": 26.96,
    "stop": 0.2,
-   "last": 29.34,
+   "last": 29.35,
    "cls": "stock",
    "since": "2026-12-13",
    "isin": "DE0005557508"
@@ -503,7 +503,7 @@
    "note": "Wochenrate"
   }
  ],
- "last_fx": 1.0681477785110474,
+ "last_fx": 1.067121982574463,
  "orders": [],
  "tax": {
   "year": 2026,
@@ -597,10 +597,10 @@
    "ref_price": 42065.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 45111.1406,
+   "price": 45542.8086,
    "price_src": "Yahoo",
    "price_date": "2026-12-28",
-   "value": 595.47
+   "value": 601.17
   },
   {
    "name": "Ethereum",
@@ -613,10 +613,10 @@
    "ref_price": 1377.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 1434.78,
+   "price": 1443.86,
    "price_src": "Yahoo",
    "price_date": "2026-12-28",
-   "value": 765.18
+   "value": 770.02
   },
   {
    "name": "Katjes International 6,75 % 2028",
@@ -632,10 +632,10 @@
    "maturity": "2028-09",
    "since": "2026-12-16",
    "note": "Depotuebertrag, Nennwert in EUR",
-   "price": 102.875,
+   "price": 103.05,
    "price_src": "Lang & Schwarz",
    "price_date": "2026-12-28",
-   "value": 3905.95
+   "value": 3912.59
   },
   {
    "name": "BMW 4,75 % 2028 (USD)",
@@ -652,7 +652,7 @@
    "since": "2026-12-16",
    "note": "Depotuebertrag, Nennwert als EUR-Gegenwert, Kurs manuell, Dollarkurs live",
    "ref_fx": 1.06689,
-   "value": 2189.78
+   "value": 2191.88
   }
  ],
  "fremd_closed": []
