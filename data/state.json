@@ -67,7 +67,7 @@
    "qty": 19,
    "buy": 1393.2,
    "stop": 0.25,
-   "last": 1306.4,
+   "last": 1294.6,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "NL0010273215",
@@ -80,7 +80,7 @@
    "qty": 19,
    "buy": 1143.57,
    "stop": 0.12,
-   "last": 1273.2828,
+   "last": 1264.721,
    "cls": "stock",
    "since": "2026-10-23",
    "trail": true,
@@ -95,7 +95,7 @@
    "qty": 280,
    "buy": 81.54,
    "stop": 0.2,
-   "last": 80.45,
+   "last": 80.69,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "FR0000120271"
@@ -107,7 +107,7 @@
    "qty": 40,
    "buy": 295.95,
    "stop": 0.2,
-   "last": 293.4211,
+   "last": 290.9609,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US46625H1005"
@@ -119,7 +119,7 @@
    "qty": 30,
    "buy": 373.54,
    "stop": 0.25,
-   "last": 323.0281,
+   "last": 322.4954,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US8740391003",
@@ -146,7 +146,7 @@
    "qty": 22,
    "buy": 262.7,
    "stop": 0.25,
-   "last": 269.2451,
+   "last": 265.8974,
    "cls": "stock",
    "since": "2026-10-29",
    "isin": "US02079K3059",
@@ -172,7 +172,7 @@
    "qty": 5.0,
    "buy": 449.1835,
    "stop": 0.2,
-   "last": 435.4689,
+   "last": 433.9463,
    "cls": "stock",
    "since": "2026-11-28",
    "isin": "US5949181045",
@@ -503,7 +503,7 @@
    "note": "Wochenrate"
   }
  ],
- "last_fx": 1.0605578422546387,
+ "last_fx": 1.0601080656051636,
  "orders": [],
  "tax": {
   "year": 2026,
@@ -597,10 +597,10 @@
    "ref_price": 42065.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 45803.8086,
+   "price": 45603.6406,
    "price_src": "Yahoo",
    "price_date": "2026-12-30",
-   "value": 604.61
+   "value": 601.97
   },
   {
    "name": "Ethereum",
@@ -613,10 +613,10 @@
    "ref_price": 1377.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 1483.99,
+   "price": 1474.49,
    "price_src": "Yahoo",
    "price_date": "2026-12-30",
-   "value": 791.43
+   "value": 786.36
   },
   {
    "name": "Katjes International 6,75 % 2028",
@@ -652,7 +652,7 @@
    "since": "2026-12-16",
    "note": "Depotuebertrag, Nennwert als EUR-Gegenwert, Kurs manuell, Dollarkurs live",
    "ref_fx": 1.06689,
-   "value": 2205.45
+   "value": 2206.39
   }
  ],
  "fremd_closed": []
