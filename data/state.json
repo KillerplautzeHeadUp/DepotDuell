@@ -512,7 +512,7 @@
   "base": -3901.03,
   "paid": 0.0
  },
- "div_checked": "2026-12-29",
+ "div_checked": "2026-12-30",
  "core": {
   "share": 0.5,
   "paused": false,
@@ -597,10 +597,10 @@
    "ref_price": 42065.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 45145.9492,
+   "price": 45287.75,
    "price_src": "Yahoo",
-   "price_date": "2026-12-29",
-   "value": 595.93
+   "price_date": "2026-12-30",
+   "value": 597.8
   },
   {
    "name": "Ethereum",
@@ -613,10 +613,10 @@
    "ref_price": 1377.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 1444.97,
+   "price": 1448.12,
    "price_src": "Yahoo",
-   "price_date": "2026-12-29",
-   "value": 770.62
+   "price_date": "2026-12-30",
+   "value": 772.3
   },
   {
    "name": "Katjes International 6,75 % 2028",
@@ -634,7 +634,7 @@
    "note": "Depotuebertrag, Nennwert in EUR",
    "price": 103.05,
    "price_src": "Lang & Schwarz",
-   "price_date": "2026-12-29",
+   "price_date": "2026-12-30",
    "value": 3912.59
   },
   {
