@@ -80,7 +80,7 @@
    "qty": 19,
    "buy": 1143.57,
    "stop": 0.12,
-   "last": 1258.7571,
+   "last": 1257.342,
    "cls": "stock",
    "since": "2026-10-23",
    "trail": true,
@@ -107,7 +107,7 @@
    "qty": 40,
    "buy": 295.95,
    "stop": 0.2,
-   "last": 289.649,
+   "last": 289.3233,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US46625H1005"
@@ -119,7 +119,7 @@
    "qty": 30,
    "buy": 373.54,
    "stop": 0.25,
-   "last": 321.7173,
+   "last": 321.3556,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US8740391003",
@@ -146,7 +146,7 @@
    "qty": 22,
    "buy": 262.7,
    "stop": 0.25,
-   "last": 266.8406,
+   "last": 266.5406,
    "cls": "stock",
    "since": "2026-10-29",
    "isin": "US02079K3059",
@@ -172,7 +172,7 @@
    "qty": 5.0,
    "buy": 449.1835,
    "stop": 0.2,
-   "last": 433.8805,
+   "last": 433.3927,
    "cls": "stock",
    "since": "2026-11-28",
    "isin": "US5949181045",
@@ -526,7 +526,7 @@
    "note": "Wochenrate"
   }
  ],
- "last_fx": 1.054,
+ "last_fx": 1.0551862716674805,
  "orders": [],
  "tax": {
   "year": 2027,
@@ -620,10 +620,10 @@
    "ref_price": 42065.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 46659.1406,
+   "price": 46855.9609,
    "price_src": "Yahoo",
    "price_date": "2027-01-01",
-   "value": 615.9
+   "value": 618.5
   },
   {
    "name": "Ethereum",
@@ -636,10 +636,10 @@
    "ref_price": 1377.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 1506.15,
+   "price": 1537.0,
    "price_src": "Yahoo",
    "price_date": "2027-01-01",
-   "value": 803.24
+   "value": 819.7
   },
   {
    "name": "Katjes International 6,75 % 2028",
@@ -675,7 +675,7 @@
    "since": "2026-12-16",
    "note": "Depotuebertrag, Nennwert als EUR-Gegenwert, Kurs manuell, Dollarkurs live",
    "ref_fx": 1.06689,
-   "value": 2219.17
+   "value": 2216.68
   }
  ],
  "fremd_closed": []
