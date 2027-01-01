@@ -5,8 +5,8 @@
  "weekly_rate": 365,
  "savings_from": "2026-11-02",
  "fee": 1.0,
- "cash": 11227.98,
- "last_deposit": "2026-12-25",
+ "cash": 11483.48,
+ "last_deposit": "2027-01-01",
  "benchmark": {
   "name": "iShares Core MSCI World",
   "ticker": "EUNL.DE",
@@ -80,7 +80,7 @@
    "qty": 19,
    "buy": 1143.57,
    "stop": 0.12,
-   "last": 1257.2035,
+   "last": 1258.7571,
    "cls": "stock",
    "since": "2026-10-23",
    "trail": true,
@@ -107,7 +107,7 @@
    "qty": 40,
    "buy": 295.95,
    "stop": 0.2,
-   "last": 289.1834,
+   "last": 289.649,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US46625H1005"
@@ -119,7 +119,7 @@
    "qty": 30,
    "buy": 373.54,
    "stop": 0.25,
-   "last": 321.4609,
+   "last": 321.7173,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US8740391003",
@@ -146,7 +146,7 @@
    "qty": 22,
    "buy": 262.7,
    "stop": 0.25,
-   "last": 265.9933,
+   "last": 266.8406,
    "cls": "stock",
    "since": "2026-10-29",
    "isin": "US02079K3059",
@@ -157,8 +157,8 @@
    "ticker": "EUNN.DE",
    "isin": "IE00B4L5YX21",
    "ccy": "EUR",
-   "qty": 135.5541,
-   "buy": 72.719,
+   "qty": 137.0328,
+   "buy": 72.7334,
    "stop": null,
    "last": 74.05,
    "cls": "etf",
@@ -172,7 +172,7 @@
    "qty": 5.0,
    "buy": 449.1835,
    "stop": 0.2,
-   "last": 433.3886,
+   "last": 433.8805,
    "cls": "stock",
    "since": "2026-11-28",
    "isin": "US5949181045",
@@ -453,6 +453,15 @@
    "price": 0.9,
    "fee": 0,
    "note": "Ex-Tag 2026-12-31, brutto 252.00 EUR, Steuer 0.00 EUR"
+  },
+  {
+   "date": "2027-01-01",
+   "side": "Kauf",
+   "name": "iShares Core MSCI Japan IMI",
+   "qty": 1.4787,
+   "price": 74.05,
+   "fee": 0,
+   "note": "Kern-Sparplan"
   }
  ],
  "deposits": [
@@ -510,18 +519,23 @@
    "date": "2026-12-25",
    "amount": 365,
    "note": "Wochenrate"
+  },
+  {
+   "date": "2027-01-01",
+   "amount": 365,
+   "note": "Wochenrate"
   }
  ],
- "last_fx": 1.0542962551116943,
+ "last_fx": 1.054,
  "orders": [],
  "tax": {
-  "year": 2026,
+  "year": 2027,
   "rate": 0.26375,
   "allowance": 1000.0,
-  "base": -3649.03,
+  "base": 0.0,
   "paid": 0.0
  },
- "div_checked": "2026-12-31",
+ "div_checked": "2027-01-01",
  "core": {
   "share": 0.5,
   "paused": false,
@@ -533,7 +547,7 @@
   "effective": 0.3,
   "rule": "Cash-Quote unter 10 %"
  },
- "last_core": "2026-12-25",
+ "last_core": "2027-01-01",
  "last_report": "2026-12-25",
  "report_idx": 97.46,
  "watch_info": {
@@ -606,10 +620,10 @@
    "ref_price": 42065.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 46695.2617,
+   "price": 46659.1406,
    "price_src": "Yahoo",
-   "price_date": "2026-12-31",
-   "value": 616.38
+   "price_date": "2027-01-01",
+   "value": 615.9
   },
   {
    "name": "Ethereum",
@@ -622,10 +636,10 @@
    "ref_price": 1377.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 1503.86,
+   "price": 1506.15,
    "price_src": "Yahoo",
-   "price_date": "2026-12-31",
-   "value": 802.02
+   "price_date": "2027-01-01",
+   "value": 803.24
   },
   {
    "name": "Katjes International 6,75 % 2028",
@@ -643,7 +657,7 @@
    "note": "Depotuebertrag, Nennwert in EUR",
    "price": 103.05,
    "price_src": "Lang & Schwarz",
-   "price_date": "2026-12-31",
+   "price_date": "2027-01-01",
    "value": 3912.59
   },
   {
@@ -661,7 +675,7 @@
    "since": "2026-12-16",
    "note": "Depotuebertrag, Nennwert als EUR-Gegenwert, Kurs manuell, Dollarkurs live",
    "ref_fx": 1.06689,
-   "value": 2218.55
+   "value": 2219.17
   }
  ],
  "fremd_closed": []

@@ -5,9 +5,9 @@
     "name": "Eli Lilly",
     "open": true,
     "invest": 21729,
-    "gain": 2158.04,
+    "gain": 2187.56,
     "etf_gain": 636.65,
-    "diff": 1521.39
+    "diff": 1550.91
    },
    {
     "name": "Siemens",
@@ -37,14 +37,14 @@
     "name": "Alphabet (Klasse A)",
     "open": true,
     "invest": 5780,
-    "gain": 71.45,
+    "gain": 90.09,
     "etf_gain": 73.36,
-    "diff": -1.91
+    "diff": 16.73
    },
    {
     "name": "iShares Core MSCI Japan IMI",
     "open": true,
-    "invest": 9858,
+    "invest": 9968,
     "gain": 179.42,
     "etf_gain": 316.48,
     "diff": -137.06
@@ -53,17 +53,17 @@
     "name": "Microsoft",
     "open": true,
     "invest": 2247,
-    "gain": -79.96,
+    "gain": -77.5,
     "etf_gain": 109.19,
-    "diff": -189.15
+    "diff": -186.69
    },
    {
     "name": "JPMorgan Chase",
     "open": true,
     "invest": 11839,
-    "gain": -271.66,
+    "gain": -253.04,
     "etf_gain": 346.88,
-    "diff": -618.54
+    "diff": -599.92
    },
    {
     "name": "TotalEnergies",
@@ -85,9 +85,9 @@
     "name": "TSMC",
     "open": true,
     "invest": 11207,
-    "gain": -1563.37,
+    "gain": -1555.68,
     "etf_gain": 328.37,
-    "diff": -1891.74
+    "diff": -1884.05
    },
    {
     "name": "Xetra-Gold",
@@ -114,12 +114,12 @@
     "diff": -3944.3
    }
   ],
-  "claude_eur": -4349.25,
+  "claude_eur": -4272.32,
   "etf_eur": 8359.01
  },
- "updated": "31.12.2026 21:46 Uhr",
- "value": 279712.25,
- "cash": 11227.98,
+ "updated": "01.01.2027 02:46 Uhr",
+ "value": 280154.18,
+ "cash": 11483.48,
  "reserve": 30000,
  "rate": 365,
  "series": [
@@ -452,6 +452,12 @@
    "value": 279712.25,
    "idx": 98.45,
    "bench": 102.93
+  },
+  {
+   "date": "2027-01-01",
+   "value": 280154.18,
+   "idx": 98.48,
+   "bench": 102.93
   }
  ],
  "user": [
@@ -701,17 +707,17 @@
    "ticker": "LLY",
    "qty": 19,
    "buy": 1143.57,
-   "price": 1257.2,
-   "pct": 9.94,
-   "value": 23886.87,
+   "price": 1258.76,
+   "pct": 10.07,
+   "value": 23916.39,
    "stop": 0.12,
-   "gain": 2159.04,
+   "gain": 2188.56,
    "region": "USA",
    "sector": "Gesundheit",
    "origin": "eigene Recherche",
    "trail": true,
    "stop_price": 1171.01,
-   "stop_dist": 6.9,
+   "stop_dist": 7.0,
    "weight": 8.5
   },
   {
@@ -730,24 +736,24 @@
    "trail": false,
    "stop_price": 65.23,
    "stop_dist": 18.9,
-   "weight": 8.1
+   "weight": 8.0
   },
   {
    "name": "JPMorgan Chase",
    "ticker": "JPM",
    "qty": 40,
    "buy": 295.95,
-   "price": 289.18,
-   "pct": -2.29,
-   "value": 11567.34,
+   "price": 289.65,
+   "pct": -2.13,
+   "value": 11585.96,
    "stop": 0.2,
-   "gain": -270.66,
+   "gain": -252.04,
    "region": "USA",
    "sector": "Finanzen",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 236.76,
-   "stop_dist": 18.1,
+   "stop_dist": 18.3,
    "weight": 4.1
   },
   {
@@ -755,17 +761,17 @@
    "ticker": "TSM",
    "qty": 30,
    "buy": 373.54,
-   "price": 321.46,
-   "pct": -13.94,
-   "value": 9643.83,
+   "price": 321.72,
+   "pct": -13.87,
+   "value": 9651.52,
    "stop": 0.25,
-   "gain": -1562.37,
+   "gain": -1554.68,
    "region": "Asien",
    "sector": "Technologie",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 280.16,
-   "stop_dist": 12.8,
+   "stop_dist": 12.9,
    "weight": 3.4
   },
   {
@@ -791,27 +797,27 @@
    "ticker": "GOOGL",
    "qty": 22,
    "buy": 262.7,
-   "price": 265.99,
-   "pct": 1.25,
-   "value": 5851.85,
+   "price": 266.84,
+   "pct": 1.58,
+   "value": 5870.49,
    "stop": 0.25,
-   "gain": 72.45,
+   "gain": 91.09,
    "region": "USA",
    "sector": "Technologie",
    "origin": "durch Nutzerthema angestoßen",
    "trail": false,
    "stop_price": 197.02,
-   "stop_dist": 25.9,
+   "stop_dist": 26.2,
    "weight": 2.1
   },
   {
    "name": "iShares Core MSCI Japan IMI",
    "ticker": "EUNN.DE",
-   "qty": 135.5541,
-   "buy": 72.719,
+   "qty": 137.0328,
+   "buy": 72.7334,
    "price": 74.05,
-   "pct": 1.83,
-   "value": 10037.78,
+   "pct": 1.81,
+   "value": 10147.28,
    "stop": null,
    "gain": 180.42,
    "region": "Japan",
@@ -827,17 +833,17 @@
    "ticker": "MSFT",
    "qty": 5.0,
    "buy": 449.1835,
-   "price": 433.39,
-   "pct": -3.52,
-   "value": 2166.94,
+   "price": 433.88,
+   "pct": -3.41,
+   "value": 2169.4,
    "stop": 0.2,
-   "gain": -78.97,
+   "gain": -76.52,
    "region": "USA",
    "sector": "Technologie",
    "origin": "eigene Recherche",
    "trail": false,
    "stop_price": 359.35,
-   "stop_dist": 17.1,
+   "stop_dist": 17.2,
    "weight": 0.8
   },
   {
@@ -856,10 +862,19 @@
    "trail": false,
    "stop_price": 21.57,
    "stop_dist": 26.6,
-   "weight": 1.1
+   "weight": 1.0
   }
  ],
  "trades": [
+  {
+   "date": "2027-01-01",
+   "side": "Kauf",
+   "name": "iShares Core MSCI Japan IMI",
+   "qty": 1.4787,
+   "price": 74.05,
+   "fee": 0,
+   "note": "Kern-Sparplan"
+  },
   {
    "date": "2026-12-31",
    "side": "Dividende",
@@ -1177,6 +1192,11 @@
    "date": "2026-12-25",
    "amount": 365,
    "note": "Wochenrate"
+  },
+  {
+   "date": "2027-01-01",
+   "amount": 365,
+   "note": "Wochenrate"
   }
  ],
  "orders": [],
@@ -1193,33 +1213,33 @@
   "rule": "Cash-Quote unter 10 %"
  },
  "risk": {
-  "n": 55,
+  "n": 56,
   "mdd": -8.95,
   "mdd_b": -7.19,
-  "vol": 19.5,
+  "vol": 19.3,
   "beta": 0.94
  },
  "alloc": {
   "region": {
-   "Cash": 4.0,
+   "Cash": 4.1,
    "Welt": 33.5,
    "Schwellenländer": 9.9,
    "Global": 7.8,
-   "Europa": 22.3,
+   "Europa": 22.1,
    "USA": 15.5,
    "Asien": 3.4,
    "Japan": 3.6
   },
   "sector": {
-   "Cash": 4.0,
+   "Cash": 4.1,
    "ETF breit": 47.0,
    "Gold": 7.8,
    "Technologie": 15.1,
    "Gesundheit": 8.5,
-   "Energie": 8.1,
+   "Energie": 8.0,
    "Finanzen": 4.1,
    "Industrie": 4.3,
-   "Telekommunikation": 1.1
+   "Telekommunikation": 1.0
   }
  },
  "watch": [
@@ -1231,12 +1251,12 @@
    "ccy": "USD",
    "entry": 490.0,
    "entry_note": "Tranche 2 gestrichen, nur beobachten",
-   "to_entry": -6.8,
-   "price": 456.79,
-   "day": -1.03,
-   "below_high": -18.3,
+   "to_entry": -6.7,
+   "price": 457.31,
+   "day": -0.92,
+   "below_high": -18.2,
    "ls_eur": 436.38,
-   "ls_age": 1906
+   "ls_age": 2207
   },
   {
    "ticker": "NVDA",
@@ -1247,11 +1267,11 @@
    "entry": null,
    "entry_note": "Kein Kauf, neu bewerten wenn die Untersuchungen abgeschlossen und Strafen bezifferbar sind",
    "to_entry": null,
-   "price": 134.43,
-   "day": -1.14,
-   "below_high": -44.8,
+   "price": 134.85,
+   "day": -0.83,
+   "below_high": -44.6,
    "ls_eur": 132.66,
-   "ls_age": 1904
+   "ls_age": 2205
   },
   {
    "ticker": "NOVO-B.CO",
@@ -1266,7 +1286,7 @@
    "day": 0.41,
    "below_high": -30.9,
    "ls_eur": 38.02,
-   "ls_age": 1905
+   "ls_age": 2206
   },
   {
    "ticker": "MUV2.DE",
@@ -1281,7 +1301,7 @@
    "day": -0.23,
    "below_high": -0.7,
    "ls_eur": 598.5,
-   "ls_age": 1906
+   "ls_age": 2207
   },
   {
    "ticker": "NESN.SW",
@@ -1296,7 +1316,7 @@
    "day": 0.32,
    "below_high": -2.3,
    "ls_eur": 94.11,
-   "ls_age": 1906
+   "ls_age": 2207
   },
   {
    "ticker": "EOAN.DE",
@@ -1311,7 +1331,7 @@
    "day": 0.08,
    "below_high": -4.9,
    "ls_eur": 19.33,
-   "ls_age": 1907
+   "ls_age": 2207
   },
   {
    "ticker": "LIN",
@@ -1322,45 +1342,30 @@
    "entry": 460.0,
    "entry_note": "Nur bei Ruecksetzer",
    "to_entry": 8.5,
-   "price": 498.97,
-   "day": -1.44,
+   "price": 499.12,
+   "day": -1.41,
    "below_high": -9.0,
    "ls_eur": 481.9,
-   "ls_age": 1905
+   "ls_age": 2205
   }
  ],
  "origin": [
   {
    "name": "eigene Recherche",
    "n": 12,
-   "cost": 263334,
-   "gain": -701.72,
-   "pct": -0.27
+   "cost": 263444,
+   "gain": -643.44,
+   "pct": -0.24
   },
   {
    "name": "durch Nutzerthema angestoßen",
    "n": 1,
    "cost": 5779,
-   "gain": 72.45,
-   "pct": 1.25
+   "gain": 91.09,
+   "pct": 1.58
   }
  ],
  "intraday": [
-  {
-   "t": "2026-12-24 00:50",
-   "v": 97.3,
-   "b": 101.27
-  },
-  {
-   "t": "2026-12-24 14:05",
-   "v": 97.33,
-   "b": 101.27
-  },
-  {
-   "t": "2026-12-24 20:37",
-   "v": 97.48,
-   "b": 101.27
-  },
   {
    "t": "2026-12-25 00:52",
    "v": 97.49,
@@ -1435,6 +1440,11 @@
    "t": "2026-12-31 21:46",
    "v": 98.45,
    "b": 102.93
+  },
+  {
+   "t": "2027-01-01 02:46",
+   "v": 98.48,
+   "b": 102.93
   }
  ],
  "start": 279700,
@@ -1448,12 +1458,12 @@
     "ccy": "EUR",
     "qty": 0.0132,
     "basis": 555.35,
-    "price": 46695.26,
+    "price": 46659.14,
     "unit": "EUR",
     "src": "Yahoo",
-    "value": 616.38,
-    "gain": 61.03,
-    "pct": 10.99,
+    "value": 615.9,
+    "gain": 60.55,
+    "pct": 10.9,
     "coupon": null,
     "maturity": null,
     "since": "2026-12-16",
@@ -1467,12 +1477,12 @@
     "ccy": "EUR",
     "qty": 0.533309,
     "basis": 735.0,
-    "price": 1503.86,
+    "price": 1506.15,
     "unit": "EUR",
     "src": "Yahoo",
-    "value": 802.02,
-    "gain": 67.02,
-    "pct": 9.12,
+    "value": 803.24,
+    "gain": 68.24,
+    "pct": 9.28,
     "coupon": null,
     "maturity": null,
     "since": "2026-12-16",
@@ -1488,7 +1498,7 @@
     "basis": 3918.29,
     "price": 103.05,
     "unit": "%",
-    "src": "Lang & Schwarz (1906 Min.)",
+    "src": "Lang & Schwarz (2206 Min.)",
     "value": 3912.59,
     "gain": -5.7,
     "pct": -0.15,
@@ -1508,16 +1518,16 @@
     "price": 99.7,
     "unit": "%",
     "src": "letzter Kurs (Übertragskurs, 2026-12-16)",
-    "value": 2218.55,
-    "gain": 26.19,
-    "pct": 1.19,
+    "value": 2219.17,
+    "gain": 26.81,
+    "pct": 1.22,
     "coupon": 4.75,
     "maturity": "2028-03",
     "since": "2026-12-16",
     "note": "Depotuebertrag, Nennwert als EUR-Gegenwert, Kurs manuell, Dollarkurs live"
    }
   ],
-  "value": 7549.54,
+  "value": 7550.9,
   "basis": 7401.0
  },
  "warnings": []
