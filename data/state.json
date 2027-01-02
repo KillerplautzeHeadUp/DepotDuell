@@ -80,7 +80,7 @@
    "qty": 19,
    "buy": 1143.57,
    "stop": 0.12,
-   "last": 1257.342,
+   "last": 1258.2796,
    "cls": "stock",
    "since": "2026-10-23",
    "trail": true,
@@ -107,7 +107,7 @@
    "qty": 40,
    "buy": 295.95,
    "stop": 0.2,
-   "last": 289.3233,
+   "last": 289.5391,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US46625H1005"
@@ -119,7 +119,7 @@
    "qty": 30,
    "buy": 373.54,
    "stop": 0.25,
-   "last": 321.3556,
+   "last": 321.5952,
    "cls": "stock",
    "since": "2026-10-23",
    "isin": "US8740391003",
@@ -146,7 +146,7 @@
    "qty": 22,
    "buy": 262.7,
    "stop": 0.25,
-   "last": 266.5406,
+   "last": 266.7394,
    "cls": "stock",
    "since": "2026-10-29",
    "isin": "US02079K3059",
@@ -172,7 +172,7 @@
    "qty": 5.0,
    "buy": 449.1835,
    "stop": 0.2,
-   "last": 433.3927,
+   "last": 433.7159,
    "cls": "stock",
    "since": "2026-11-28",
    "isin": "US5949181045",
@@ -526,7 +526,7 @@
    "note": "Wochenrate"
   }
  ],
- "last_fx": 1.0551862716674805,
+ "last_fx": 1.0544,
  "orders": [],
  "tax": {
   "year": 2027,
@@ -535,7 +535,7 @@
   "base": 0.0,
   "paid": 0.0
  },
- "div_checked": "2027-01-01",
+ "div_checked": "2027-01-02",
  "core": {
   "share": 0.5,
   "paused": false,
@@ -620,10 +620,10 @@
    "ref_price": 42065.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 45310.0312,
+   "price": 44839.3086,
    "price_src": "Yahoo",
-   "price_date": "2027-01-01",
-   "value": 598.09
+   "price_date": "2027-01-02",
+   "value": 591.88
   },
   {
    "name": "Ethereum",
@@ -636,10 +636,10 @@
    "ref_price": 1377.0,
    "since": "2026-12-16",
    "note": "Depotuebertrag",
-   "price": 1485.88,
+   "price": 1470.8,
    "price_src": "Yahoo",
-   "price_date": "2027-01-01",
-   "value": 792.43
+   "price_date": "2027-01-02",
+   "value": 784.39
   },
   {
    "name": "Katjes International 6,75 % 2028",
@@ -657,7 +657,7 @@
    "note": "Depotuebertrag, Nennwert in EUR",
    "price": 103.05,
    "price_src": "Lang & Schwarz",
-   "price_date": "2027-01-01",
+   "price_date": "2027-01-02",
    "value": 3912.59
   },
   {
@@ -675,7 +675,7 @@
    "since": "2026-12-16",
    "note": "Depotuebertrag, Nennwert als EUR-Gegenwert, Kurs manuell, Dollarkurs live",
    "ref_fx": 1.06689,
-   "value": 2216.68
+   "value": 2218.33
   }
  ],
  "fremd_closed": []
